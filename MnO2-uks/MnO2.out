@@ -18,11 +18,12 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 02:17:01.361
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 05:14:08.578
  ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
  **    ****   ******    PROGRAM STARTED BY                                  root
- ***** **    ** ** **   PROGRAM PROCESS ID                                 18238
-  **** **  *******  **  PROGRAM STARTED IN           /root/CP2K/exp7/4c/MnO2-uks
+ ***** **    ** ** **   PROGRAM PROCESS ID                                280182
+  **** **  *******  **  PROGRAM STARTED IN /root/CP2K/exp7/test-hfx-kp-4c/MnO2-u
+                                           ks
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
  CP2K| source code revision number:                                      unknown
@@ -30,7 +31,7 @@
  CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
  CP2K|            blite libvori libbqb hdf5 trexio libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-10 01:44:14
+ CP2K| Program compiled at                                   2026-12-10 04:51:38
  CP2K| Program compiled on                                                 linux
  CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
  CP2K| Program compiled for                                               x86_64
@@ -46,14 +47,14 @@
  GLOBAL| Coordinate file name                                      __STD_INPUT__
  GLOBAL| Method name                                                        CP2K
  GLOBAL| Project name                                                       MnO2
- GLOBAL| Run type                                                         ENERGY
+ GLOBAL| Run type                                                   ENERGY_FORCE
  GLOBAL| FFT library                                                     DEFAULT
  GLOBAL| Diagonalization library                                            ELPA
  GLOBAL| Cholesky decomposition library                                ScaLAPACK
  GLOBAL| DGEMM library                                                      BLAS
  GLOBAL| Minimum matrix order for ELPA usage                                  64
  GLOBAL| Orthonormality check for eigenvectors                          DISABLED
- GLOBAL| Matrix multiplication library                                     COSMA
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
  GLOBAL| All-to-all communication in single precision                          F
  GLOBAL| Grid backend                                                       AUTO
  GLOBAL| Global print level                                                  LOW
@@ -69,12 +70,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal             32303816      32303816      32303816      32303816
- MEMORY| MemFree              22440560      22440560      22440560      22440560
- MEMORY| Buffers                198444        198444        198444        198444
- MEMORY| Cached                4278088       4278088       4278088       4278088
- MEMORY| Slab                   531716        531716        531716        531716
- MEMORY| SReclaimable           249844        249844        249844        249844
- MEMORY| MemLikelyFree        26143900      26143900      26143900      26143900
+ MEMORY| MemFree              22955056      22955056      22955056      22955056
+ MEMORY| Buffers                209852        209852        209852        209852
+ MEMORY| Cached                5356168       5356168       5356168       5356168
+ MEMORY| Slab                   564684        564684        564684        564684
+ MEMORY| SReclaimable           272772        272772        272772        272772
+ MEMORY| MemLikelyFree        27937528      27937528      27937528      27937528
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   F
@@ -179,40 +180,40 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1012
-  HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1047
+  HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        777
   HFX_MEM_INFO| Number of density matrix images:                            1041
   HFX_MEM_INFO| Number of retained atom-pair images:                         977
   HFX_MEM_INFO| Number of cart. primitive ERI's calculated:          63630346658
   HFX_MEM_INFO| Number of sph. ERI's calculated:                      8002121208
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                  2533301575
-  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:           5468819633
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                  2679857584
+  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:           5322263624
   HFX_MEM_INFO| ERI storage mode:                                PARTIAL IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                      29708.159
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                  29708.159
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                   21802
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                      31708.159
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                  31708.159
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                   23042
 
-     1 NoMix/Diag. 0.40E+00   29.4     0.04372280      -136.0972779736 -1.36E+02
-     2 Broy./Diag. 0.40E+00   18.1     0.01732119      -136.7372888783 -6.40E-01
-     3 Broy./Diag. 0.40E+00   18.6     0.01058381      -136.3041084320  4.33E-01
-     4 Broy./Diag. 0.40E+00   18.7     0.00375664      -136.1063073937  1.98E-01
-     5 Broy./Diag. 0.40E+00   19.1     0.00847669      -136.1262406272 -1.99E-02
-     6 Broy./Diag. 0.40E+00   19.7     0.00059446      -136.1857455231 -5.95E-02
-     7 Broy./Diag. 0.40E+00   19.7     0.00435311      -136.1522470362  3.35E-02
-     8 Broy./Diag. 0.40E+00   19.6     0.00083817      -136.0945485784  5.77E-02
-     9 Broy./Diag. 0.40E+00   19.4     0.00106714      -136.1008807770 -6.33E-03
-    10 Broy./Diag. 0.40E+00   19.7     0.00048406      -136.0915869180  9.29E-03
-    11 Broy./Diag. 0.40E+00   20.2     0.00057072      -136.0987981382 -7.21E-03
-    12 Broy./Diag. 0.40E+00   20.2     0.00023855      -136.1084635529 -9.67E-03
-    13 Broy./Diag. 0.40E+00   20.4     0.00020592      -136.1106986676 -2.24E-03
-    14 Broy./Diag. 0.40E+00   20.3     0.00016794      -136.1071397212  3.56E-03
-    15 Broy./Diag. 0.40E+00   20.3     0.00003241      -136.1047895595  2.35E-03
-    16 Broy./Diag. 0.40E+00   20.2     0.00005346      -136.1054073857 -6.18E-04
-    17 Broy./Diag. 0.40E+00   19.9     0.00001372      -136.1061881517 -7.81E-04
-    18 Broy./Diag. 0.40E+00   20.2     0.00000949      -136.1062731899 -8.50E-05
-    19 Broy./Diag. 0.40E+00   20.5     0.00000511      -136.1060954773  1.78E-04
-    20 Broy./Diag. 0.40E+00   20.7     0.00000185      -136.1060243930  7.11E-05
+     1 NoMix/Diag. 0.40E+00   30.8     0.04372280      -136.0972779736 -1.36E+02
+     2 Broy./Diag. 0.40E+00   18.6     0.01732119      -136.7372888783 -6.40E-01
+     3 Broy./Diag. 0.40E+00   18.5     0.01058381      -136.3041084320  4.33E-01
+     4 Broy./Diag. 0.40E+00   18.6     0.00375664      -136.1063073937  1.98E-01
+     5 Broy./Diag. 0.40E+00   18.6     0.00847669      -136.1262406272 -1.99E-02
+     6 Broy./Diag. 0.40E+00   18.6     0.00059446      -136.1857455231 -5.95E-02
+     7 Broy./Diag. 0.40E+00   18.7     0.00435311      -136.1522470362  3.35E-02
+     8 Broy./Diag. 0.40E+00   18.7     0.00083817      -136.0945485784  5.77E-02
+     9 Broy./Diag. 0.40E+00   18.7     0.00106714      -136.1008807770 -6.33E-03
+    10 Broy./Diag. 0.40E+00   18.7     0.00048406      -136.0915869180  9.29E-03
+    11 Broy./Diag. 0.40E+00   18.7     0.00057072      -136.0987981382 -7.21E-03
+    12 Broy./Diag. 0.40E+00   18.8     0.00023855      -136.1084635529 -9.67E-03
+    13 Broy./Diag. 0.40E+00   18.8     0.00020592      -136.1106986676 -2.24E-03
+    14 Broy./Diag. 0.40E+00   18.8     0.00016794      -136.1071397212  3.56E-03
+    15 Broy./Diag. 0.40E+00   18.8     0.00003241      -136.1047895595  2.35E-03
+    16 Broy./Diag. 0.40E+00   18.9     0.00005346      -136.1054073857 -6.18E-04
+    17 Broy./Diag. 0.40E+00   18.7     0.00001372      -136.1061881517 -7.81E-04
+    18 Broy./Diag. 0.40E+00   18.8     0.00000949      -136.1062731899 -8.50E-05
+    19 Broy./Diag. 0.40E+00   18.9     0.00000511      -136.1060954773  1.78E-04
+    20 Broy./Diag. 0.40E+00   18.8     0.00000185      -136.1060243930  7.11E-05
 
   *** SCF run converged in    20 steps ***
 
@@ -224,18 +225,33 @@
 
   Overlap energy of the core charge distribution:               0.00000000000004
   Self energy of the core charge distribution:               -256.94646388162130
-  Core Hamiltonian energy:                                     71.18460277520973
-  Hartree energy:                                              68.11980045535188
-  Exchange-correlation energy:                                -14.34279242421605
-  Hartree-Fock Exchange energy:                                -4.12117131776671
+  Core Hamiltonian energy:                                     71.18460277520971
+  Hartree energy:                                              68.11980045535189
+  Exchange-correlation energy:                                -14.34279242421604
+  Hartree-Fock Exchange energy:                                -4.12117131776672
 
-  Total energy:                                              -136.10602439304239
+  Total energy:                                              -136.10602439304236
 
   Integrated spin density:                                          3.0000000023
   Integrated absolute spin density:                                 3.2950200638
   Ideal and single determinant S**2 :                    3.750000       3.824767
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -136.106024393042389
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -136.106060763020054
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x        5.81818475114E+03   3.68339721738E+01  -7.84228216052E+00
+ STRESS|      y        3.68339721738E+01   5.92513474555E+03   4.66637171638E+01
+ STRESS|      z       -7.84228216052E+00   4.66637171638E+01  -1.07173166200E+03
+ STRESS| 1/3 Trace                                             3.55719594490E+03
+ STRESS| Determinant                                          -3.69579785401E+10
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -1.07205235291E+03   5.80679270639E+03   5.93684748121E+03
+ STRESS|      x           0.001173829999      0.955160477354      0.296086279021
+ STRESS|      y          -0.006674951179     -0.296072402922      0.955142176461
+ STRESS|      z           0.999977033311     -0.003097535998      0.006028110886
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -267,20 +283,23 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  LP    KERNEL             BACKEND                              COUNT     PERCENT
- 5     collocate general  CPU                                 103556       8.75%
- 5     integrate general  CPU                                  98960       8.36%
- 4     collocate general  CPU                                  98358       8.31%
- 1     collocate general  CPU                                  96240       8.13%
- 1     integrate general  CPU                                  96240       8.13%
- 4     integrate general  CPU                                  94440       7.98%
- 0     collocate general  CPU                                  84083       7.10%
- 0     integrate general  CPU                                  84080       7.10%
- 2     collocate general  CPU                                  82440       6.96%
- 2     integrate general  CPU                                  82440       6.96%
- 6     collocate general  CPU                                  81060       6.85%
- 6     integrate general  CPU                                  77280       6.53%
- 3     collocate general  CPU                                  52320       4.42%
- 3     integrate general  CPU                                  52320       4.42%
+ 5     collocate general  CPU                                 103908       8.45%
+ 5     integrate general  CPU                                 103082       8.38%
+ 1     collocate general  CPU                                 101052       8.21%
+ 4     integrate general  CPU                                  99252       8.07%
+ 4     collocate general  CPU                                  99162       8.06%
+ 1     integrate general  CPU                                  96240       7.82%
+ 0     collocate general  CPU                                  88287       7.18%
+ 2     collocate general  CPU                                  86562       7.04%
+ 0     integrate general  CPU                                  84080       6.84%
+ 2     integrate general  CPU                                  82440       6.70%
+ 6     collocate general  CPU                                  81144       6.60%
+ 6     integrate general  CPU                                  79896       6.50%
+ 3     integrate general  CPU                                  56527       4.60%
+ 3     collocate general  CPU                                  54936       4.47%
+ 8     integrate general  CPU                                   4948       0.40%
+ 7     integrate general  CPU                                   4722       0.38%
+ 9     integrate general  CPU                                   3864       0.31%
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -289,25 +308,25 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           1365     0.000     0.000     0.111     0.111
- 3d_local                          1349     0.001     0.001     0.110     0.110
- 3d_l_fw_i_54_36_36                 403     0.039     0.039     0.039     0.039
- 3d_l_bw_i_54_36_36                 460     0.038     0.038     0.038     0.038
- 3d_l_fw_i_30_20_20                  82     0.008     0.008     0.008     0.008
- 3d_l_fw_i_9_8_8                     82     0.007     0.007     0.007     0.007
- 3d_l_bw_i_9_8_8                     80     0.007     0.007     0.007     0.007
- 3d_l_bw_i_30_20_20                  80     0.005     0.005     0.005     0.005
- 3d_l_fw_i_18_12_12                  82     0.003     0.003     0.003     0.003
- 3d_l_bw_i_18_12_12                  80     0.002     0.002     0.002     0.002
+ library                           1420     0.000     0.000     0.120     0.120
+ 3d_local                          1404     0.001     0.001     0.120     0.120
+ 3d_l_bw_i_54_36_36                 479     0.045     0.045     0.045     0.045
+ 3d_l_fw_i_54_36_36                 421     0.045     0.045     0.045     0.045
+ 3d_l_bw_i_9_8_8                     84     0.009     0.009     0.009     0.009
+ 3d_l_fw_i_9_8_8                     84     0.007     0.007     0.007     0.007
+ 3d_l_bw_i_30_20_20                  84     0.005     0.005     0.005     0.005
+ 3d_l_fw_i_30_20_20                  84     0.004     0.004     0.004     0.004
+ 3d_l_fw_i_18_12_12                  84     0.002     0.002     0.002     0.002
+ 3d_l_bw_i_18_12_12                  84     0.002     0.002     0.002     0.002
  register_3d_local                   16     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_54_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_30_20_20          1     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_54_36_36          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_54_36_36          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_54_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_9_8_8             1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_30_20_20          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_30_20_20          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_54_36_36          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_54_36_36          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_54_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_30_20_20          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_18_12_12          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_18_12_12          1     0.000     0.000     0.000     0.000
@@ -327,7 +346,7 @@
  Host                                                  8          15          15
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                               21992
+ MEMORY| Estimated peak process memory [MiB]                               23293
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -337,10 +356,10 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                4
- MP_Bcast             1863                   8312.
- MP_Allreduce        43635                  13296.
+ MP_Bcast             1864                   9615.
+ MP_Allreduce        43722                  13931.
  MP_Sync                 4
- MP_Alltoall            44                     32.
+ MP_Alltoall            46                     32.
  -------------------------------------------------------------------------------
 
 
@@ -476,24 +495,28 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.283    0.283  405.925  405.925
- qs_energies                          1  2.0    0.002    0.002  405.553  405.553
- scf_env_do_scf                       1  3.0    0.000    0.000  404.691  404.691
- scf_env_do_scf_inner_loop           20  4.0    0.013    0.013  404.691  404.691
- qs_ks_update_qs_env                 20  5.0    0.000    0.000  400.713  400.713
- rebuild_ks_matrix                   20  6.0    0.000    0.000  400.006  400.006
- qs_ks_build_kohn_sham_matrix        20  7.0    0.012    0.012  400.006  400.006
- hfx_ks_matrix_kp                    20  8.0    0.040    0.040  377.425  377.425
- four_center_exchange_kp             20  9.0  373.745  373.745  374.121  374.121
- admm_mo_merge_ks_matrix             20  8.0    0.000    0.000   16.013   16.013
- merge_ks_matrix_none_kp             20  9.0    8.372    8.372   16.013   16.013
+ CP2K                                 1  1.0    0.287    0.287  706.588  706.588
+ qs_forces                            1  2.0    0.000    0.000  706.219  706.219
+ rebuild_ks_matrix                   21  6.9    0.000    0.000  699.913  699.913
+ qs_ks_build_kohn_sham_matrix        21  7.9    0.012    0.012  699.913  699.913
+ hfx_ks_matrix_kp                    21  8.9    0.038    0.038  677.307  677.307
+ four_center_exchange_kp             21  9.9  375.841  375.841  674.054  674.054
+ qs_energies                          1  3.0    0.003    0.003  387.426  387.426
+ scf_env_do_scf                       1  4.0    0.000    0.000  386.539  386.539
+ scf_env_do_scf_inner_loop           20  5.0    0.012    0.012  386.539  386.539
+ qs_ks_update_qs_env                 20  6.0    0.000    0.000  382.744  382.744
+ qs_ks_update_qs_env_forces           1  3.0    0.000    0.000  317.976  317.976
+ four_center_derivatives_kp           1  8.0  297.838  297.838  297.838  297.838
+ admm_mo_merge_ks_matrix             21  8.9    0.000    0.000   14.877   14.877
+ merge_ks_matrix_none_kp             21  9.9    8.354    8.354   14.877   14.877
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 1
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 02:23:47.649
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 05:25:55.534
  ***** ** ***  *** **   PROGRAM RAN ON                                     linux
  **    ****   ******    PROGRAM RAN BY                                      root
- ***** **    ** ** **   PROGRAM PROCESS ID                                 18238
-  **** **  *******  **  PROGRAM STOPPED IN           /root/CP2K/exp7/4c/MnO2-uks
+ ***** **    ** ** **   PROGRAM PROCESS ID                                280182
+  **** **  *******  **  PROGRAM STOPPED IN /root/CP2K/exp7/test-hfx-kp-4c/MnO2-u
+                                           ks
