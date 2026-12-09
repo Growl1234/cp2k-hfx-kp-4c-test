@@ -1,0 +1,60 @@
+# CIF file created by CP2K particle_methods:write_final_structure
+data_Li-gapw-opt
+_audit_creation_date                  2026-12-10
+_audit_creation_method
+;
+CP2K version 2026.2 (Development Version) (revision unknown)
+Project name Li-gapw-opt
+submitted by root@linux
+processed in /root/CP2K/exp7/test-hfx-kp-4c/Li-gapw/cell_opt
+generated at 2026-12-10 03:59:51.015
+  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
+ WARNING| the lines enclosed in between -*WARNING*- contain metadata
+ WARNING| provided in a tentative format for the newly implemented
+ WARNING| CIF output from CP2K version 2026.2, which may be unstable
+ WARNING| and subject to overhaul in a future release. Contact the
+ WARNING| developers in case a stabilized format is needed for some
+ WARNING| downstream CIF parser with text pattern matchers (regexp).
+ - Optimization type: CELL_OPT
+ - Optimization converged: TRUE
+ - Requested initial cell symmetry: NONE
+ - Cell is numerically orthorhombic: FALSE
+ - Periodicity of cell: T T T
+ - Cell is subject to optimization: TRUE
+ - Cell has constraint on direction: NONE
+ - Keep angles between the cell vectors during optimization: FALSE
+ - Keep initial cell symmetry during optimization: FALSE
+ - Keep initial cell volume during optimization: FALSE
+ - Final cell vectors A, B, C by rows [angstrom]:
+          3.2461072663        0.0000000000        0.0000000000
+          0.0000000000        3.2461072663        0.0000000000
+          0.0000000000        0.0000000000        3.2461072663
+ -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- 
+;
+
+_symmetry_space_group_name_H-M             'P 1'
+_cell_length_a                        3.24610727
+_cell_length_b                        3.24610727
+_cell_length_c                        3.24610727
+_cell_angle_alpha                    90.00000000
+_cell_angle_beta                     90.00000000
+_cell_angle_gamma                    90.00000000
+_symmetry_Int_Tables_number                    1
+_chemical_formula_structural       'Li1'
+_chemical_formula_sum              'Li2'
+_cell_volume                         34.20492169
+_cell_formula_units_Z                          2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li    Li1       1    1.00000000    1.00000000    1.00000000    1.00
+  Li    Li2       1    0.50000000    0.50000000    0.50000000    1.00

@@ -1,0 +1,1158 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             68 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               4
+ DBCSR| OMP: Current number of threads                                         6
+ DBCSR| OMP: Max number of threads                                             6
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 03:58:57.877
+ ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
+ **    ****   ******    PROGRAM STARTED BY                                  root
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1273562
+  **** **  *******  **  PROGRAM STARTED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
+                                           w/cell_opt
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                      unknown
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu elpa parallel scalapack mpi_f
+ CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
+ CP2K|            blite libvori libbqb hdf5 trexio libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-10 03:45:21
+ CP2K| Program compiled on                                                 linux
+ CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in                          /opt/software/cp2k-dev/build
+ CP2K| Program executable           /opt/software/cp2k-dev/install/bin/cp2k.psmp
+ CP2K| Data directory path                           /opt/software/cp2k-dev/data
+ CP2K| Input file name                                       Li-gapw-pbe-opt.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_pob
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                            Li-gapw-pbe-opt
+ GLOBAL| Run type                                                       CELL_OPT
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                            ELPA
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Minimum matrix order for ELPA usage                                  64
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                     COSMA
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             4
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    6
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                      1000M
+ GLOBAL| CPU model name                             Intel(R) Core(TM) i9-14900HX
+ GLOBAL| CPUID                                                              1002
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal             32303816      32303816      32303816      32303816
+ MEMORY| MemFree              15901996      15901996      15901996      15901996
+ MEMORY| Buffers                227532        227532        227532        227532
+ MEMORY| Cached                7524832       7524832       7524832       7524832
+ MEMORY| Slab                   587360        587360        587360        587360
+ MEMORY| SReclaimable           286656        286656        286656        286656
+ MEMORY| MemLikelyFree        23055924      23055924      23055924      23055924
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   F
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2026)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+ *** WARNING in qs_environment.F:2424 :: More added MOs requested than     ***
+ *** available. The full set of unoccupied MOs will be used. Use           ***
+ *** 'ADDED_MOS -1' to always use all available MOs and to get rid of this ***
+ *** warning.                                                              ***
+
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   1
+                             - Atoms:                                          2
+                             - Shell sets:                                    10
+                             - Shells:                                        10
+                             - Primitive Cartesian functions:                 22
+                             - Cartesian basis functions:                     14
+                             - Spherical basis functions:                     14
+
+  Maximum angular momentum of the orbital basis functions:                     1
+
+
+ SCF PARAMETERS         Density guess:                                   RESTART
+                        --------------------------------------------------------
+                        max_scf:                                             128
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        5.00E-06
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        SCF update method:                                MIXING
+                        added MOs                                        11    0
+                        --------------------------------------------------------
+                        Mixing method:                            BROYDEN_MIXING
+                                                charge density mixing in g-space
+                        --------------------------------------------------------
+                        Smear method:                                FERMI_DIRAC
+                        Electronic temperature [K]:                        300.0
+                        Electronic temperature [a.u.]:                  9.50E-04
+                        Accuracy threshold:                             1.00E-10
+                        --------------------------------------------------------
+                        No outer SCF
+
+ CELL_OPT| Pressure tolerance [bar]:                                       100.0
+ CELL_OPT| Keep volume of cell:                                               NO
+ CELL_OPT| Keep angles between the cell vectors:                              NO
+ CELL_OPT| Keep cell symmetry:                                                NO
+ CELL_OPT| Constraint:                                                      NONE
+
+ BFGS| Matrix update method: INVERSE
+
+ BFGS| Use rational function optimization for step estimation:                NO
+ BFGS| Use model Hessian for initial guess:                                   NO
+ BFGS| Restart Hessian:                                                       NO
+ BFGS| Trust radius:                                                       0.378
+
+ *******************************************************************************
+ ***                     STARTING   CELL   OPTIMIZATION                      ***
+ ***                                   BFGS                                  ***
+ *******************************************************************************
+
+ CELL| Volume [angstrom^3]:                                            42.545100
+ CELL| Vector a [angstrom]:       3.491     0.000     0.000   |a| =     3.491000
+ CELL| Vector b [angstrom]:       0.000     3.491     0.000   |b| =     3.491000
+ CELL| Vector c [angstrom]:       0.000     0.000     3.491   |c| =     3.491000
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                             YES
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 NoMix/Diag. 0.40E+00    0.0     0.00000116       -15.0319120360 -1.50E+01
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:         -4.7861692638        1.2138307362
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5110028890       -4.2971721604
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999923
+  Total charge density (r-space):               0.0000000077
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000000425
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.52835937782957
+  Hartree energy:                                               3.10089930765660
+  Exchange-correlation energy:                                 -2.07514169619835
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64526804930399
+  GAPW| local Eh = 1 center integrals:                         -2.24641844573179
+  Electronic entropic energy:                                  -0.00007690054969
+  Fermi energy:                                                 0.02723695371162
+
+  Total energy:                                               -15.03191203599509
+  Total energy (extrapolated to T->0):                        -15.03187358572024
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031912035998602
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x       -4.15612950066E+03   3.77368356498E-05   3.77362881393E-05
+ STRESS|      y        3.77368356498E-05  -4.15612950067E+03   3.77364890117E-05
+ STRESS|      z        3.77362881393E-05   3.77364890117E-05  -4.15612950066E+03
+ STRESS| 1/3 Trace                                            -4.15612950066E+03
+ STRESS| Determinant                                          -7.17905389618E+10
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -4.15612953840E+03  -4.15612953839E+03  -4.15612942519E+03
+ STRESS|      x          -0.364764558040     -0.730466218970      0.577378489504
+ STRESS|      y           0.815029265618      0.049332812662      0.577315831916
+ STRESS|      z          -0.450193417749      0.681164720563      0.577356484398
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              0
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319120360
+ OPT| Internal pressure [bar]                                   -4156.1295006603
+ OPT| Used time [s]                                                        0.080
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory [MiB]                                    220
+
+ --------------------------
+ OPTIMIZATION STEP:      1
+ --------------------------
+
+ CELL| Volume [angstrom^3]:                                            42.533203
+ CELL| Vector a [angstrom]:       3.491     0.000     0.000   |a| =     3.490675
+ CELL| Vector b [angstrom]:       0.000     3.491     0.000   |b| =     3.490675
+ CELL| Vector c [angstrom]:       0.000     0.000     3.491   |c| =     3.490675
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 NoMix/Diag. 0.40E+00    0.0     0.00003881       -15.0319131631 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.0     0.00000089       -15.0319125330  6.30E-07
+
+  *** SCF run converged in     2 steps ***
+
+
+  Electronic density on regular grids:         -4.7861647524        1.2138352476
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5112921538       -4.2974594517
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999974545
+  Total charge density (r-space):               0.0000025455
+  Total Rho_soft + Rho0_soft (g-space):         0.0000024952
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.52842755035366
+  Hartree energy:                                               3.10086155218840
+  Exchange-correlation energy:                                 -2.07517638593045
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64527183577396
+  GAPW| local Eh = 1 center integrals:                         -2.24641089236155
+  Electronic entropic energy:                                  -0.00007689171999
+  Fermi energy:                                                 0.02726673085193
+
+  Total energy:                                               -15.03191253298215
+  Total energy (extrapolated to T->0):                        -15.03187408712216
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031913163625605
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x       -4.10921648660E+03  -4.94737586721E-08  -4.50720015390E-08
+ STRESS|      y       -4.94737586721E-08  -4.10921648660E+03  -4.86202569861E-08
+ STRESS|      z       -4.50720015390E-08  -4.86202569861E-08  -4.10921648660E+03
+ STRESS| 1/3 Trace                                            -4.10921648660E+03
+ STRESS| Determinant                                          -6.93868330087E+10
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -4.10921648660E+03  -4.10921648660E+03  -4.10921648660E+03
+ STRESS|      x           0.000000000000      1.000000000000      0.000000000000
+ STRESS|      y           1.000000000000      0.000000000000      0.000000000000
+ STRESS|      z           0.000000000000      0.000000000000      1.000000000000
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              1
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319131636
+ OPT| Internal pressure [bar]                                   -4109.2164865999
+ OPT| Effective energy change [hartree]                            -0.0000011276
+ OPT| Predicted energy change [hartree]                            -0.0000005672
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0006149429
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        0.087
+ OPT|
+ OPT| Maximum step size                                             0.0006149429
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                         YES
+ OPT|
+ OPT| RMS step size                                                 0.0003074714
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                             YES
+ OPT|
+ OPT| Maximum gradient                                              0.0006078900
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                           NO
+ OPT|
+ OPT| RMS gradient                                                  0.0003039450
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                               NO
+ OPT|
+ OPT| Pressure deviation [bar]                                  -4110.2297365999
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                   NO
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                    223
+
+ --------------------------
+ OPTIMIZATION STEP:      2
+ --------------------------
+ BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.0115 (threshold 0.2)
+
+ CELL| Volume [angstrom^3]:                                            42.474436
+ CELL| Vector a [angstrom]:       3.489     0.000     0.000   |a| =     3.489066
+ CELL| Vector b [angstrom]:       0.000     3.489     0.000   |b| =     3.489066
+ CELL| Vector c [angstrom]:       0.000     0.000     3.489   |c| =     3.489066
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.40E+00    0.0     0.00019201       -15.0319185323 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.0     0.00000412       -15.0319156609  2.87E-06
+
+  *** SCF run converged in     2 steps ***
+
+
+  Electronic density on regular grids:         -4.7861497410        1.2138502590
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5127252174       -4.2988867255
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999882328
+  Total charge density (r-space):               0.0000117672
+  Total Rho_soft + Rho0_soft (g-space):         0.0000117159
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.52875718237918
+  Hartree energy:                                               3.10068426998114
+  Exchange-correlation energy:                                 -2.07534934028722
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64528396004210
+  GAPW| local Eh = 1 center integrals:                         -2.24638133532231
+  Electronic entropic energy:                                  -0.00007684822023
+  Fermi energy:                                                 0.02741402560690
+
+  Total energy:                                               -15.03191566094339
+  Total energy (extrapolated to T->0):                        -15.03187723683327
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031918546042158
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x       -3.87706209400E+03  -4.17494636888E-08  -4.45058150255E-08
+ STRESS|      y       -4.17494636888E-08  -3.87706209401E+03  -4.09864814229E-08
+ STRESS|      z       -4.45058150255E-08  -4.09864814229E-08  -3.87706209400E+03
+ STRESS| 1/3 Trace                                            -3.87706209401E+03
+ STRESS| Determinant                                          -5.82784872069E+10
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -3.87706209401E+03  -3.87706209400E+03  -3.87706209400E+03
+ STRESS|      x           0.000000000000      1.000000000000      0.000000000000
+ STRESS|      y           1.000000000000      0.000000000000      0.000000000000
+ STRESS|      z           0.000000000000      0.000000000000      1.000000000000
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              2
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319185460
+ OPT| Internal pressure [bar]                                   -3877.0620940059
+ OPT| Effective energy change [hartree]                            -0.0000053824
+ OPT| Predicted energy change [hartree]                            -0.0000027715
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0030394498
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        0.105
+ OPT|
+ OPT| Maximum step size                                             0.0030394498
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                          NO
+ OPT|
+ OPT| RMS step size                                                 0.0015197249
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                              NO
+ OPT|
+ OPT| Maximum gradient                                              0.0005730266
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                           NO
+ OPT|
+ OPT| RMS gradient                                                  0.0002865133
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                              YES
+ OPT|
+ OPT| Pressure deviation [bar]                                  -3878.0753440059
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                   NO
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                    224
+
+ --------------------------
+ OPTIMIZATION STEP:      3
+ --------------------------
+ BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.0574 (threshold 0.2)
+
+ CELL| Volume [angstrom^3]:                                            42.198180
+ CELL| Vector a [angstrom]:       3.481     0.000     0.000   |a| =     3.481485
+ CELL| Vector b [angstrom]:       0.000     3.481     0.000   |b| =     3.481485
+ CELL| Vector c [angstrom]:       0.000     0.000     3.481   |c| =     3.481485
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.40E+00    0.0     0.00091046       -15.0319393127 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.0     0.00001969       -15.0319268984  1.24E-05
+     3 Broy./Diag. 0.40E+00    0.0     0.00000581       -15.0319337841 -6.89E-06
+     4 Broy./Diag. 0.40E+00    0.0     0.00000068       -15.0319399911 -6.21E-06
+
+  *** SCF run converged in     4 steps ***
+
+
+  Electronic density on regular grids:         -4.7861160949        1.2138839051
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5195660306       -4.3056837442
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999983813
+  Total charge density (r-space):               0.0000016187
+  Total Rho_soft + Rho0_soft (g-space):         0.0000015748
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.53035235554479
+  Hartree energy:                                               3.09980595032418
+  Exchange-correlation energy:                                 -2.07617673945694
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64536833254050
+  GAPW| local Eh = 1 center integrals:                         -2.24621095061385
+  Electronic entropic energy:                                  -0.00007664433377
+  Fermi energy:                                                 0.02811200744309
+
+  Total energy:                                               -15.03193999107720
+  Total energy (extrapolated to T->0):                        -15.03190166891032
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031939621013340
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x       -2.77200441373E+03  -3.44989351357E-08  -3.55043849051E-08
+ STRESS|      y       -3.44989351357E-08  -2.77200441373E+03  -3.45177537143E-08
+ STRESS|      z       -3.55043849051E-08  -3.45177537143E-08  -2.77200441374E+03
+ STRESS| 1/3 Trace                                            -2.77200441373E+03
+ STRESS| Determinant                                          -2.13001053933E+10
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -2.77200441374E+03  -2.77200441373E+03  -2.77200441373E+03
+ STRESS|      x           0.000000000000      0.000000000000      1.000000000000
+ STRESS|      y           0.000000000000      1.000000000000      0.000000000000
+ STRESS|      z           1.000000000000      0.000000000000      0.000000000000
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              3
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319396210
+ OPT| Internal pressure [bar]                                   -2772.0044137329
+ OPT| Effective energy change [hartree]                            -0.0000210750
+ OPT| Predicted energy change [hartree]                            -0.0000123135
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0143256657
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        0.170
+ OPT|
+ OPT| Maximum step size                                             0.0143256657
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                          NO
+ OPT|
+ OPT| RMS step size                                                 0.0071628329
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                              NO
+ OPT|
+ OPT| Maximum gradient                                              0.0004079641
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                          YES
+ OPT|
+ OPT| RMS gradient                                                  0.0002039820
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                              YES
+ OPT|
+ OPT| Pressure deviation [bar]                                  -2773.0176637329
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                   NO
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                    225
+
+ --------------------------
+ OPTIMIZATION STEP:      4
+ --------------------------
+
+ CELL| Volume [angstrom^3]:                                            41.520538
+ CELL| Vector a [angstrom]:       3.463     0.000     0.000   |a| =     3.462749
+ CELL| Vector b [angstrom]:       0.000     3.463     0.000   |b| =     3.462749
+ CELL| Vector c [angstrom]:       0.000     0.000     3.463   |c| =     3.462749
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.40E+00    0.0     0.00229187       -15.0319591737 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.0     0.00005028       -15.0319355271  2.36E-05
+     3 Broy./Diag. 0.40E+00    0.0     0.00001454       -15.0319489793 -1.35E-05
+     4 Broy./Diag. 0.40E+00    0.0     0.00000182       -15.0319623306 -1.34E-05
+
+  *** SCF run converged in     4 steps ***
+
+
+  Electronic density on regular grids:         -4.7860112334        1.2139887666
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5370437329       -4.3230588049
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999961614
+  Total charge density (r-space):               0.0000038386
+  Total Rho_soft + Rho0_soft (g-space):         0.0000037906
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.53436283692322
+  Hartree energy:                                               3.09761703291458
+  Exchange-correlation energy:                                 -2.07823549123851
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64556801046321
+  GAPW| local Eh = 1 center integrals:                         -2.24579690946525
+  Electronic entropic energy:                                  -0.00007615901735
+  Fermi energy:                                                 0.02986614739987
+
+  Total energy:                                               -15.03196233060282
+  Total energy (extrapolated to T->0):                        -15.03192425109414
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031961115423050
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x        2.79849513017E+01  -8.40137794176E-08  -8.67123260199E-08
+ STRESS|      y       -8.40137794176E-08   2.79849513092E+01  -8.51458392984E-08
+ STRESS|      z       -8.67123260199E-08  -8.51458392984E-08   2.79849513111E+01
+ STRESS| 1/3 Trace                                             2.79849513073E+01
+ STRESS| Determinant                                           2.19166244944E+04
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues   2.79849511367E+01   2.79849513893E+01   2.79849513960E+01
+ STRESS|      x           0.592862593608     -0.759424879631     -0.267932449132
+ STRESS|      y           0.567122148764      0.629941217657     -0.530609584043
+ STRESS|      z           0.571739812749      0.162628147913      0.804155253682
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              4
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319611154
+ OPT| Internal pressure [bar]                                      27.9849513073
+ OPT| Effective energy change [hartree]                            -0.0000214944
+ OPT| Predicted energy change [hartree]                            -0.0000216671
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0354069249
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        0.152
+ OPT|
+ OPT| Maximum step size                                             0.0354069249
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                          NO
+ OPT|
+ OPT| RMS step size                                                 0.0177034624
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                              NO
+ OPT|
+ OPT| Maximum gradient                                              0.0000039255
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                          YES
+ OPT|
+ OPT| RMS gradient                                                  0.0000019627
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                              YES
+ OPT|
+ OPT| Pressure deviation [bar]                                     26.9717013073
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                  YES
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                    226
+
+ --------------------------
+ OPTIMIZATION STEP:      5
+ --------------------------
+
+ CELL| Volume [angstrom^3]:                                            41.526962
+ CELL| Vector a [angstrom]:       3.463     0.000     0.000   |a| =     3.462927
+ CELL| Vector b [angstrom]:       0.000     3.463     0.000   |b| =     3.462927
+ CELL| Vector c [angstrom]:       0.000     0.000     3.463   |c| =     3.462927
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.40E+00    0.0     0.00002214       -15.0319611174 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.0     0.00000037       -15.0319615486 -4.31E-07
+
+  *** SCF run converged in     2 steps ***
+
+
+  Electronic density on regular grids:         -4.7860140831        1.2139859169
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5368724860       -4.3228854993
+  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000010698
+  Total charge density (r-space):              -0.0000010698
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000011177
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.53432862670857
+  Hartree energy:                                               3.09763413112956
+  Exchange-correlation energy:                                 -2.07821529549324
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64557095356851
+  GAPW| local Eh = 1 center integrals:                         -2.24579626416777
+  Electronic entropic energy:                                  -0.00007616339861
+  Fermi energy:                                                 0.02984922776663
+
+  Total energy:                                               -15.03196154864453
+  Total energy (extrapolated to T->0):                        -15.03192346694522
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031961117563025
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x        9.66138137487E-01  -8.47456602572E-08  -8.39297561946E-08
+ STRESS|      y       -8.47456602572E-08   9.66138141217E-01  -8.27996926435E-08
+ STRESS|      z       -8.39297561946E-08  -8.27996926435E-08   9.66138126297E-01
+ STRESS| 1/3 Trace                                             9.66138135000E-01
+ STRESS| Determinant                                           9.01815455813E-01
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues   9.66137967212E-01   9.66138213655E-01   9.66138224134E-01
+ STRESS|      x           0.573511322573     -0.452059527596     -0.683174169879
+ STRESS|      y           0.562643838793     -0.388772128591      0.729580799294
+ STRESS|      z           0.595413027695      0.802806586632     -0.031383290322
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              5
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0319611176
+ OPT| Internal pressure [bar]                                       0.9661381350
+ OPT| Effective energy change [hartree]                            -0.0000000021
+ OPT| Predicted energy change [hartree]                            -0.0000000020
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0003374410
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        0.132
+ OPT|
+ OPT| Maximum step size                                             0.0003374410
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                         YES
+ OPT|
+ OPT| RMS step size                                                 0.0001687205
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                             YES
+ OPT|
+ OPT| Maximum gradient                                              0.0000000069
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                          YES
+ OPT|
+ OPT| RMS gradient                                                  0.0000000034
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                              YES
+ OPT|
+ OPT| Pressure deviation [bar]                                     -0.0471118650
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                  YES
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                    227
+
+ *******************************************************************************
+ ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***
+ *******************************************************************************
+
+ write_final_structure: Optimization converged, writing XYZ file gladly:
+  Li-gapw-pbe-opt-FINAL-1_5.xyz
+
+ write_final_structure: Optimization converged, writing CIF file gladly:
+  Li-gapw-pbe-opt-FINAL-1_5.cif
+
+ write_final_structure: Done!
+
+                    Reevaluating energy at the minimum
+
+ CELL| Volume [angstrom^3]:                                            41.526962
+ CELL| Vector a [angstrom]:       3.463     0.000     0.000   |a| =     3.462927
+ CELL| Vector b [angstrom]:       0.000     3.463     0.000   |b| =     3.462927
+ CELL| Vector c [angstrom]:       0.000     0.000     3.463   |c| =     3.462927
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                14
+
+ Number of orbital functions:                                                 14
+ Number of independent orbital functions:                                     14
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.40E+00    0.0     0.00000013       -15.0319611176 -1.50E+01
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:         -4.7860134141        1.2139865859
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.5368724501       -4.3228858720
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999922
+  Total charge density (r-space):               0.0000000078
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000000401
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.53432784718762
+  Hartree energy:                                               3.09763520855956
+  Exchange-correlation energy:                                 -2.07821505774592
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.64557027737705
+  GAPW| local Eh = 1 center integrals:                         -2.24579704496356
+  Electronic entropic energy:                                  -0.00007616342576
+  Fermi energy:                                                 0.02984923411545
+
+  Total energy:                                               -15.03196111756248
+  Total energy (extrapolated to T->0):                        -15.03192303584960
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.031961117562481
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                         0.000000E+00       0.0%      0.0%      0.0%
+ flops max/rank                      0.000000E+00       0.0%      0.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                                  0       0.0%      0.0%      0.0%
+ number of processed stacks                     0       0.0%      0.0%      0.0%
+ average stack size                                     0.0       0.0       0.0
+ marketing flops                     0.000000E+00
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast                1                     12.
+ MP_Allreduce           19                     21.
+ MP_Alltoall           994                    240.
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GRID STATISTICS                              -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ LP    KERNEL             BACKEND                              COUNT     PERCENT
+ 1     collocate general  CPU                                  24816      21.97%
+ 0     collocate general  CPU                                  20724      18.35%
+ 1     integrate general  CPU                                  17712      15.68%
+ 0     integrate general  CPU                                  14796      13.10%
+ 2     collocate general  CPU                                   7406       6.56%
+ 4     integrate general  CPU                                   5872       5.20%
+ 2     integrate general  CPU                                   5282       4.68%
+ 3     integrate general  CPU                                   4916       4.35%
+ 1     collocate ortho    CPU                                   2272       2.01%
+ 0     collocate ortho    CPU                                   1928       1.71%
+ 5     integrate general  CPU                                   1742       1.54%
+ 1     integrate ortho    CPU                                   1136       1.01%
+ 4     integrate ortho    CPU                                   1136       1.01%
+ 0     integrate ortho    CPU                                    964       0.85%
+ 3     integrate ortho    CPU                                    964       0.85%
+ 2     collocate ortho    CPU                                    644       0.57%
+ 2     integrate ortho    CPU                                    322       0.29%
+ 5     integrate ortho    CPU                                    322       0.29%
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ library                            916     0.000     0.000     0.031     0.031
+ 2d_local                           410     0.000     0.000     0.023     0.023
+ 2d_l_bw_o_40_40_10                 142     0.016     0.016     0.016     0.016
+ 1d_local                           410     0.000     0.000     0.007     0.008
+ 2d_l_fw_o_40_40_10                 133     0.005     0.005     0.005     0.005
+ 1d_l_bw_o_40_400                   142     0.003     0.003     0.003     0.003
+ 1d_l_fw_o_40_400                   133     0.003     0.003     0.003     0.003
+ 2d_l_bw_o_24_24_6                   22     0.001     0.001     0.001     0.001
+ 2d_l_bw_o_15_15_4                   22     0.000     0.000     0.000     0.000
+ 2d_l_fw_o_24_24_6                   23     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_24_145                    22     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_24_145                    23     0.000     0.000     0.000     0.000
+ 2d_l_fw_o_15_15_4                   23     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_15_57                     22     0.000     0.000     0.000     0.000
+ register_2d_local                   48     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_8_17                      22     0.000     0.000     0.000     0.000
+ 2d_l_fw_o_8_8_2                     23     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_15_57                     23     0.000     0.000     0.000     0.000
+ 2d_l_bw_o_8_8_2                     22     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_40_40_10          6     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_8_17                      23     0.000     0.000     0.000     0.000
+ register_1d_local                   48     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_40_400            6     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_15_57             6     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_24_24_6           6     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_15_57             6     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_24_24_6           6     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_8_8_2             6     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_8_17              6     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_15_15_4           6     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_8_17              6     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_24_145            6     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_15_15_4           6     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_8_8_2             6     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_40_400            6     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_24_145            6     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_40_40_10          6     0.000     0.000     0.000     0.000
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                 11           1           1
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 227
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group               47
+ MP_Bcast             1159                  16427.
+ MP_Allreduce         3785                   1299.
+ MP_Sync                24
+ MP_Alltoall           497                 602500.
+ MP_SendRecv           386                  52638.
+ MP_ISendRecv          330                  58374.
+ MP_Wait               330
+ MP_comm_split           2
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ A. Heinecke, G. Henry, M. Hutchinson, H. Pabst.
+ Proceedings of Intl. Supercomputing Conference, 981-991 (2016).
+ LIBXSMM: Accelerating Small Matrix Multiplications by Runtime Code Generation.
+ https://doi.org/10.1109/SC.2016.83
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ A. Marek, V. Blum, R. Johanni, V. Havu, B. Lang, T. Auckenthaler, A. Heinecke, 
+ H. Bungartz, H. Lederer.
+ J. Phys. Condens. Matter 26, 213201 (2014).
+ The ELPA library: scalable parallel eigenvalue solutions for electronic 
+ structure theory and computational science.
+ https://doi.org/10.1088/0953-8984/26/21/213201
+
+ T. D. Kühne, M. Krack, F. R. Mohamed, M. Parrinello.
+ Phys. Rev. Lett. 98, 066401 (2007).
+ Efficient and accurate Car-Parrinello-like approach to Born-Oppenheimer 
+ molecular dynamics.
+ https://doi.org/10.1103/PhysRevLett.98.066401
+
+ J. Kolafa.
+ J. Comput. Chem. 25, 335-342 (2004).
+ Time-reversible always stable predictor-corrector method for molecular dynamics 
+ of polarizable molecules.
+ https://doi.org/10.1002/jcc.10385
+
+ M. Krack, M. Parrinello.
+ Phys. Chem. Chem. Phys. 2, 2105-2112 (2000).
+ All-electron ab-initio molecular dynamics.
+ https://doi.org/10.1039/b001167n
+
+ G. Lippert, J. Hutter, M. Parrinello.
+ Theor. Chem. Acc. 103, 124-140 (1999).
+ The Gaussian and augmented-plane-wave density functional method for ab initio 
+ molecular dynamics simulations.
+ https://doi.org/10.1007/s002140050523
+
+ J. P. Perdew, K. Burke, M. Ernzerhof.
+ Phys. Rev. Lett. 77, 3865-3868 (1996).
+ Generalized gradient approximation made simple.
+ https://doi.org/10.1103/PhysRevLett.77.3865
+
+ N. D. Mermin.
+ Phys. Rev. 137, A1441-A1443 (1965).
+ Thermal Properties of the Inhomogeneous Electron Gas.
+ https://doi.org/10.1103/PhysRev.137.A1441
+
+ C. G. Broyden.
+ Math. Comput. 19, 577-593 (1965).
+ A class of methods for solving nonlinear simultaneous equations.
+ https://doi.org/10.1090/S0025-5718-1965-0198670-6
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.008    0.008    0.844    0.844
+ cp_cell_opt                          1  2.0    0.000    0.000    0.800    0.800
+ geoopt_bfgs                          1  3.0    0.000    0.000    0.800    0.800
+ cp_eval_at                           7  4.0    0.001    0.001    0.797    0.797
+ qs_forces                            6  5.0    0.000    0.000    0.722    0.722
+ qs_energies                          7  5.9    0.002    0.002    0.654    0.654
+ scf_env_do_scf                       7  6.9    0.000    0.000    0.407    0.407
+ scf_env_do_scf_inner_loop           16  7.9    0.001    0.001    0.407    0.407
+ rebuild_ks_matrix                   22  9.1    0.000    0.000    0.237    0.243
+ qs_ks_build_kohn_sham_matrix        22 10.1    0.004    0.004    0.237    0.243
+ qs_ks_update_qs_env                 16  8.9    0.000    0.000    0.180    0.183
+ init_scf_run                         7  6.9    0.000    0.000    0.172    0.175
+ scf_env_initial_rho_setup            7  7.9    0.000    0.000    0.172    0.175
+ wfi_extrapolate                      7  8.9    0.000    0.000    0.146    0.149
+ wfi_extrapolate_ps_aspc_kp           6  9.8    0.002    0.002    0.146    0.149
+ qs_rho_update_rho_low               23  9.7    0.000    0.000    0.122    0.123
+ qs_scf_new_mos_kp                   16  8.9    0.000    0.000    0.098    0.104
+ do_general_diag_kp                  16  9.9    0.003    0.004    0.098    0.104
+ calculate_rho_elec                  23 10.7    0.001    0.001    0.101    0.102
+ fft_wrap_pw1pw2                    410 13.4    0.001    0.001    0.097    0.098
+ sum_up_and_integrate                22 11.1    0.000    0.000    0.092    0.093
+ integrate_v_rspace                  22 12.1    0.000    0.000    0.091    0.092
+ parallel_gemm_cfm                 3456 11.0    0.001    0.001    0.086    0.091
+ parallel_gemm_cfm_cosma           3456 12.0    0.085    0.089    0.085    0.089
+ qs_ks_update_qs_env_forces           6  6.0    0.000    0.000    0.084    0.088
+ fft_wrap_pw1pw2_180                275 14.4    0.004    0.004    0.082    0.083
+ wfi_use_prev_wf_kp                   6 10.8    0.001    0.001    0.077    0.082
+ fft3d_ps                           410 15.4    0.040    0.041    0.079    0.080
+ qs_vxc_create                       22 11.1    0.000    0.000    0.071    0.071
+ xc_vxc_pw_create                    22 12.1    0.008    0.008    0.071    0.071
+ grid_integrate_task_list            22 13.1    0.063    0.066    0.063    0.066
+ grid_collocate_task_list            23 11.7    0.063    0.065    0.063    0.065
+ kpoint_density_transform            28 10.5    0.000    0.001    0.051    0.059
+ kpoint_density_transform_batch      28 11.5    0.001    0.001    0.050    0.058
+ kpoint_set_mo_occupation            22 11.2    0.037    0.051    0.041    0.055
+ qs_energies_init_hamiltonians        7  6.9    0.000    0.000    0.048    0.048
+ kp_density_plan                     28 12.5    0.001    0.001    0.037    0.045
+ mp_allgather_i                      28 13.5    0.034    0.042    0.034    0.042
+ density_rs2pw                       23 11.7    0.000    0.000    0.035    0.039
+ build_core_hamiltonian_matrix_       6  6.0    0.001    0.002    0.029    0.038
+ cp_dbcsr_alloc_block_from_nbl     9947  8.5    0.021    0.026    0.030    0.037
+ xc_rho_set_and_dset_create          22 13.1    0.003    0.004    0.037    0.037
+ self_consistency_check              16  8.9    0.001    0.001    0.034    0.034
+ build_core_hamiltonian_matrix        7  7.9    0.001    0.002    0.029    0.033
+ cp_sm_mix                         2377  9.9    0.018    0.019    0.032    0.032
+ kpoint_operator_prepare             29 11.3    0.005    0.005    0.021    0.031
+ mp_sum_d                           816  5.7    0.023    0.029    0.023    0.029
+ evaluate_core_matrix_traces         22  9.1    0.000    0.000    0.026    0.026
+ calculate_ptrace_kp                 44 10.1    0.000    0.000    0.026    0.026
+ dbcsr_dot_batch                     44 11.1    0.007    0.008    0.026    0.026
+ mp_alltoall_z22v                   410 17.4    0.023    0.026    0.023    0.026
+ mp_sum_dv                          150 11.5    0.012    0.025    0.012    0.025
+ xc_pw_divergence                    22 13.1    0.001    0.001    0.025    0.025
+ create_qs_kind_set                   1  2.0    0.000    0.000    0.025    0.025
+ read_qs_kind                         1  3.0    0.011    0.013    0.025    0.025
+ mp_min_i                            88 12.2    0.012    0.022    0.012    0.022
+ potential_pw2rs                     22 13.1    0.000    0.000    0.021    0.022
+ calculate_ecore_overlap             13  7.0    0.000    0.000    0.010    0.022
+ calculate_rho_atom_coeff            23 10.7    0.014    0.020    0.021    0.021
+ yz_to_x                            202 16.4    0.006    0.006    0.019    0.021
+ build_kinetic_matrix_low            13  8.0    0.007    0.008    0.017    0.020
+ qs_env_update_s_mstruct              7  7.9    0.000    0.000    0.016    0.020
+ build_overlap_matrix_low            13  8.0    0.006    0.007    0.017    0.019
+ transfer_rs2pw                     114 12.8    0.000    0.000    0.015    0.019
+ update_ks_atom                      22 11.1    0.013    0.019    0.013    0.019
+ x_to_yz                            208 16.5    0.008    0.008    0.018    0.019
+ dbcsr_create_new                 16608  9.5    0.012    0.014    0.017    0.018
+ qs_env_rebuild_pw_env               14  6.3    0.000    0.000    0.017    0.018
+ pw_env_rebuild                       6  6.7    0.000    0.000    0.017    0.017
+ prepare_gapw_den                    22 11.1    0.000    0.000    0.017    0.017
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 1
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 03:58:59.113
+ ***** ** ***  *** **   PROGRAM RAN ON                                     linux
+ **    ****   ******    PROGRAM RAN BY                                      root
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1273562
+  **** **  *******  **  PROGRAM STOPPED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
+                                           w/cell_opt
