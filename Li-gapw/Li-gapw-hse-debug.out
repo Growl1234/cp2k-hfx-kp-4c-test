@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 10:34:31.241
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-11 02:20:02.881
  ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
  **    ****   ******    PROGRAM STARTED BY                                  root
- ***** **    ** ** **   PROGRAM PROCESS ID                               1796814
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1560556
   **** **  *******  **  PROGRAM STARTED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
                                            w
 
@@ -31,7 +31,7 @@
  CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
  CP2K|            blite libvori libbqb hdf5 trexio libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-10 09:38:10
+ CP2K| Program compiled at                                   2026-12-11 02:15:28
  CP2K| Program compiled on                                                 linux
  CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
  CP2K| Program compiled for                                               x86_64
@@ -69,13 +69,13 @@
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal             32303816      32303816      32303816      32303816
- MEMORY| MemFree              22266916      22266916      22266916      22266916
- MEMORY| Buffers                203556        203556        203556        203556
- MEMORY| Cached                4509152       4509152       4509152       4509152
- MEMORY| Slab                   762084        762084        762084        762084
- MEMORY| SReclaimable           427372        427372        427372        427372
- MEMORY| MemLikelyFree        26464944      26464944      26464944      26464944
+ MEMORY| MemTotal             32303768      32303768      32303768      32303768
+ MEMORY| MemFree              23670248      23670248      23670248      23670248
+ MEMORY| Buffers                297232        297232        297232        297232
+ MEMORY| Cached                5137996       5137996       5137996       5137996
+ MEMORY| Slab                   465824        465824        465824        465824
+ MEMORY| SReclaimable           226376        226376        226376        226376
+ MEMORY| MemLikelyFree        28787156      28787156      28787156      28787156
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   F
@@ -103,7 +103,7 @@
  **                                                                           **
  *******************************************************************************
 
- *** WARNING in qs_environment.F:2426 :: More added MOs requested than     ***
+ *** WARNING in qs_environment.F:2429 :: More added MOs requested than     ***
  *** available. The full set of unoccupied MOs will be used. Use           ***
  *** 'ADDED_MOS -1' to always use all available MOs and to get rid of this ***
  *** warning.                                                              ***
@@ -156,7 +156,7 @@
                         --------------------------------------------------------
                         No outer SCF
 
- *** WARNING in hfx_types.F:773 :: Periodic Hartree Fock calculation       ***
+ *** WARNING in hfx_types.F:776 :: Periodic Hartree Fock calculation       ***
  *** requested with the use of a shortrange potential erfc(omega*r)/r.     ***
  *** Given omega =  0.110 and EPS_SCHWARZ =  1.0E-08, the requested cutoff ***
  *** radius  6.000 A is smaller than what is necessary to satisfy          ***
@@ -187,69 +187,69 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     406
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     313
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778413710
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188983268
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188983268
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            794659882
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203148322
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203148322
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3043.869
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3043.869
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2868
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3273.742
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3273.742
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2965
 
-     1 NoMix/Diag. 0.40E+00    1.8     0.01196108       -15.0424749364 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00061244       -15.0410980766  1.38E-03
-     3 Broy./Diag. 0.40E+00    0.2     0.00009808       -15.0423342173 -1.24E-03
-     4 Broy./Diag. 0.40E+00    0.2     0.00001439       -15.0427338797 -4.00E-04
-     5 Broy./Diag. 0.40E+00    0.2     0.00000619       -15.0426846489  4.92E-05
-     6 Broy./Diag. 0.40E+00    0.2     0.00000121       -15.0426890141 -4.37E-06
-     7 Broy./Diag. 0.40E+00    0.2     0.00000024       -15.0426867070  2.31E-06
+     1 NoMix/Diag. 0.40E+00    1.8     0.01196112       -15.0424749388 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00061245       -15.0410980889  1.38E-03
+     3 Broy./Diag. 0.40E+00    0.2     0.00009808       -15.0423342387 -1.24E-03
+     4 Broy./Diag. 0.40E+00    0.2     0.00001439       -15.0427338994 -4.00E-04
+     5 Broy./Diag. 0.40E+00    0.2     0.00000619       -15.0426846686  4.92E-05
+     6 Broy./Diag. 0.40E+00    0.2     0.00000121       -15.0426890336 -4.37E-06
+     7 Broy./Diag. 0.40E+00    0.2     0.00000024       -15.0426867265  2.31E-06
 
   *** SCF run converged in     7 steps ***
 
 
-  Electronic density on regular grids:         -4.7819226049        1.2180773951
+  Electronic density on regular grids:         -4.7819226028        1.2180773972
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124181562       -4.2943385678
+  Hard and soft densities (Lebedev):           -5.5124181620       -4.2943385716
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000021932
   Total charge density (r-space):              -0.0000021932
   Total Rho_soft + Rho0_soft (g-space):        -0.0000022434
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838736502100
-  Hartree energy:                                               3.08884502967442
-  Exchange-correlation energy:                                 -1.63944873942352
-  Hartree-Fock Exchange energy:                                -0.80559830747716
+  Core Hamiltonian energy:                                      0.53838737134263
+  Hartree energy:                                               3.08884502095984
+  Exchange-correlation energy:                                 -1.63944873984236
+  Hartree-Fock Exchange energy:                                -0.80559832865343
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387377719108
-  GAPW| local Eh = 1 center integrals:                         -2.23665875323686
-  Electronic entropic energy:                                  -0.00007389451462
-  Fermi energy:                                                 0.02955459775937
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387377990881
+  GAPW| local Eh = 1 center integrals:                         -2.23665874717658
+  Electronic entropic energy:                                  -0.00007389342931
+  Fermi energy:                                                 0.02955455901452
 
-  Total energy:                                               -15.04268670695473
-  Total energy (extrapolated to T->0):                        -15.04264975969742
+  Total energy:                                               -15.04268672651492
+  Total energy (extrapolated to T->0):                        -15.04264977980026
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939902196
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685959466946
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x       -5.67004577969E+03   4.36823400540E-07   3.48667152700E-07
- STRESS|      y        4.36823400540E-07  -5.67004577969E+03   5.69116582419E-07
- STRESS|      z        3.48667152700E-07   5.69116582419E-07  -5.67004577970E+03
- STRESS| 1/3 Trace                                            -5.67004577969E+03
- STRESS| Determinant                                          -1.82288678336E+11
+ STRESS|      x       -5.67038874071E+03   2.53434428715E-08   3.81984690502E-07
+ STRESS|      y        2.53434428715E-08  -5.67038874057E+03   4.48164358715E-07
+ STRESS|      z        3.81984690502E-07   4.48164358715E-07  -5.67038874050E+03
+ STRESS| 1/3 Trace                                            -5.67038874059E+03
+ STRESS| Determinant                                          -1.82321758318E+11
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -5.67004578018E+03  -5.67004578010E+03  -5.67004577880E+03
- STRESS|      x           0.673962368182     -0.592349855178      0.441470695908
- STRESS|      y          -0.671159648441     -0.241202768479      0.700975000113
- STRESS|      z           0.308738485744      0.768728088175      0.560122909611
+ STRESS| Eigenvalues  -5.67038874071E+03  -5.67038874057E+03  -5.67038874050E+03
+ STRESS|      x           1.000000000000      0.000000000000      0.000000000000
+ STRESS|      y           0.000000000000      1.000000000000      0.000000000000
+ STRESS|      z           0.000000000000      0.000000000000      1.000000000000
 
  **************************** NUMERICAL STRESS ********************************
 
@@ -269,49 +269,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    2778
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    2791
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            777307262
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188907876
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188907876
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            791941386
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203067522
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203067522
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.318
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.318
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3404
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3289.587
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3289.587
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3610
 
-     1 Broy./Diag. 0.40E+00    1.8     0.00001972       -15.0426850968 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000063       -15.0426856854 -5.89E-07
+     1 Broy./Diag. 0.40E+00    1.8     0.00001972       -15.0426851150 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000063       -15.0426857033 -5.88E-07
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819218005        1.2180781995
+  Electronic density on regular grids:         -4.7819217985        1.2180782015
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5122616132       -4.2941824245
-  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000009892
-  Total charge density (r-space):              -0.0000009892
-  Total Rho_soft + Rho0_soft (g-space):        -0.0000010393
+  Hard and soft densities (Lebedev):           -5.5122616197       -4.2941824291
+  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000009891
+  Total charge density (r-space):              -0.0000009891
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000010391
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53835162091470
-  Hartree energy:                                               3.08886396372786
-  Exchange-correlation energy:                                 -1.63943270096673
-  Hartree-Fock Exchange energy:                                -0.80559358547258
+  Core Hamiltonian energy:                                      0.53835162732342
+  Hartree energy:                                               3.08886395536078
+  Exchange-correlation energy:                                 -1.63943270134359
+  Hartree-Fock Exchange energy:                                -0.80559360515145
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387384082187
-  GAPW| local Eh = 1 center integrals:                         -2.23666161388285
-  Electronic entropic energy:                                  -0.00007389924638
-  Fermi energy:                                                 0.02953896724713
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387384329494
+  GAPW| local Eh = 1 center integrals:                         -2.23666160842099
+  Electronic entropic energy:                                  -0.00007389816091
+  Fermi energy:                                                 0.02953893093948
 
-  Total energy:                                               -15.04268568539447
-  Total energy (extrapolated to T->0):                        -15.04264873577128
+  Total energy:                                               -15.04268570333424
+  Total energy (extrapolated to T->0):                        -15.04264875425378
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685097812029
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685115987171
 
  Extrapolation method: GEXT_PROJ
 
@@ -328,53 +328,53 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3453
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3638
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778523774
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189086404
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189086404
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793468474
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203385666
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203385666
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3038.670
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3038.670
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3746
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3292.049
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3292.049
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3987
 
-     1 Broy./Diag. 0.40E+00    1.8     0.00003940       -15.0426867698 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000124       -15.0426854472  1.32E-06
-     3 Broy./Diag. 0.40E+00    0.2     0.00000013       -15.0426865114 -1.06E-06
+     1 Broy./Diag. 0.40E+00    1.8     0.00003940       -15.0426867895 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000124       -15.0426854675  1.32E-06
+     3 Broy./Diag. 0.40E+00    0.2     0.00000013       -15.0426865311 -1.06E-06
 
   *** SCF run converged in     3 steps ***
 
 
-  Electronic density on regular grids:         -4.7819186815        1.2180813185
+  Electronic density on regular grids:         -4.7819186794        1.2180813206
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5125747835       -4.2944937719
-  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996930
-  Total charge density (r-space):               0.0000003070
-  Total Rho_soft + Rho0_soft (g-space):         0.0000002567
+  Hard and soft densities (Lebedev):           -5.5125747892       -4.2944937758
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996928
+  Total charge density (r-space):               0.0000003072
+  Total Rho_soft + Rho0_soft (g-space):         0.0000002570
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53842490086441
-  Hartree energy:                                               3.08882420917391
-  Exchange-correlation energy:                                 -1.63946354395919
-  Hartree-Fock Exchange energy:                                -0.80560336192028
+  Core Hamiltonian energy:                                      0.53842490635217
+  Hartree energy:                                               3.08882420150093
+  Exchange-correlation energy:                                 -1.63946354420500
+  Hartree-Fock Exchange energy:                                -0.80560338303105
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508450887
-  GAPW| local Eh = 1 center integrals:                         -2.23665411050876
-  Electronic entropic energy:                                  -0.00007389063392
-  Fermi energy:                                                 0.02957028853304
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508685808
+  GAPW| local Eh = 1 center integrals:                         -2.23665410542270
+  Electronic entropic energy:                                  -0.00007388953005
+  Fermi energy:                                                 0.02957024921217
 
-  Total energy:                                               -15.04268651135648
-  Total energy (extrapolated to T->0):                        -15.04264956603952
+  Total energy:                                               -15.04268653105756
+  Total energy (extrapolated to T->0):                        -15.04264958629254
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686773927446
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686793599987
 
  DEBUG|           E(xx + 0.0010)           E(xx - 0.0010)           f(numerical)
- DEBUG|             -15.04268510             -15.04268677             0.00083806
+ DEBUG|             -15.04268512             -15.04268679             0.00083881
 
  Extrapolation method: GEXT_PROJ
 
@@ -391,51 +391,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3752
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3931
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.146
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.146
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3921
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3296.801
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3296.801
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4179
 
-     1 Broy./Diag. 0.40E+00    1.8     0.00002305       -15.0426859354 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000467       -15.0426866203 -6.85E-07
-     3 Broy./Diag. 0.40E+00    0.2     0.00000108       -15.0426851632  1.46E-06
-     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426858718 -7.09E-07
+     1 Broy./Diag. 0.40E+00    1.8     0.00002305       -15.0426859547 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000467       -15.0426866394 -6.85E-07
+     3 Broy./Diag. 0.40E+00    0.2     0.00000108       -15.0426851826  1.46E-06
+     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426858910 -7.08E-07
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200698        1.2180799302
+  Electronic density on regular grids:         -4.7819200680        1.2180799320
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182141       -4.2943382506
+  Hard and soft densities (Lebedev):           -5.5124182201       -4.2943382548
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000334
   Total charge density (r-space):              -0.0000000334
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000835
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838806331749
-  Hartree energy:                                               3.08884443128032
-  Exchange-correlation energy:                                 -1.63944806379321
-  Hartree-Fock Exchange energy:                                -0.80559843934053
+  Core Hamiltonian energy:                                      0.53838806910595
+  Hartree energy:                                               3.08884442337006
+  Exchange-correlation energy:                                 -1.63944806411650
+  Hartree-Fock Exchange energy:                                -0.80559846003231
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387427837971
-  GAPW| local Eh = 1 center integrals:                         -2.23665806296707
-  Electronic entropic energy:                                  -0.00007389199571
-  Fermi energy:                                                 0.02955458621072
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387428078152
+  GAPW| local Eh = 1 center integrals:                         -2.23665805775196
+  Electronic entropic energy:                                  -0.00007389090587
+  Fermi energy:                                                 0.02955454800074
 
-  Total energy:                                               -15.04268587175614
-  Total energy (extrapolated to T->0):                        -15.04264892575828
+  Total energy:                                               -15.04268589098984
+  Total energy (extrapolated to T->0):                        -15.04264894553690
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439782
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670594
 
  Extrapolation method: GEXT_PROJ
 
@@ -452,54 +452,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3802
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4124
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3046.736
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3046.736
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3891
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3287.486
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3287.486
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4302
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00004351       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859418 -1.43E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859369  4.84E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859412 -4.24E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00004351       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859610 -1.43E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859561  4.84E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859604 -4.24E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200709        1.2180799291
+  Electronic density on regular grids:         -4.7819200691        1.2180799309
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182005       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999953
   Total charge density (r-space):               0.0000000047
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000454
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796145972
-  Hartree energy:                                               3.08884449840095
-  Exchange-correlation energy:                                 -1.63944806964848
-  Hartree-Fock Exchange energy:                                -0.80559841964613
+  Core Hamiltonian energy:                                      0.53838796726318
+  Hartree energy:                                               3.08884449047620
+  Exchange-correlation energy:                                 -1.63944806997214
+  Hartree-Fock Exchange energy:                                -0.80559844034056
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422753475
-  GAPW| local Eh = 1 center integrals:                         -2.23665816228579
-  Electronic entropic energy:                                  -0.00007389201809
-  Fermi energy:                                                 0.02955458720275
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422994606
+  GAPW| local Eh = 1 center integrals:                         -2.23665815705737
+  Electronic entropic energy:                                  -0.00007389092824
+  Fermi energy:                                                 0.02955454899248
 
-  Total energy:                                               -15.04268594115471
-  Total energy (extrapolated to T->0):                        -15.04264899514566
+  Total energy:                                               -15.04268596038712
+  Total energy (extrapolated to T->0):                        -15.04264901492300
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439625
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670528
 
  DEBUG|           E(xy + 0.0010)           E(xy - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594            -0.00000000
+ DEBUG|             -15.04268596             -15.04268596            -0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -516,51 +516,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3862
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4315
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3052.307
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3052.307
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    3990
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3297.745
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3297.745
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4481
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859335 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859398 -6.35E-09
-     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859390  8.53E-10
-     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859398 -8.48E-10
+     1 Broy./Diag. 0.40E+00    1.8     0.00002708       -15.0426859527 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859591 -6.35E-09
+     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859582  8.55E-10
+     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859591 -8.50E-10
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200673        1.2180799327
+  Electronic density on regular grids:         -4.7819200655        1.2180799345
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999917
   Total charge density (r-space):               0.0000000083
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000418
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796121401
-  Hartree energy:                                               3.08884449909109
-  Exchange-correlation energy:                                 -1.63944806867154
-  Hartree-Fock Exchange energy:                                -0.80559841962047
+  Core Hamiltonian energy:                                      0.53838796701855
+  Hartree energy:                                               3.08884449116638
+  Exchange-correlation energy:                                 -1.63944806899472
+  Hartree-Fock Exchange energy:                                -0.80559844031505
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422752310
-  GAPW| local Eh = 1 center integrals:                         -2.23665816246064
-  Electronic entropic energy:                                  -0.00007389200168
-  Fermi energy:                                                 0.02955458687499
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422993447
+  GAPW| local Eh = 1 center integrals:                         -2.23665815723215
+  Electronic entropic energy:                                  -0.00007389091184
+  Fermi energy:                                                 0.02955454866504
 
-  Total energy:                                               -15.04268593982584
-  Total energy (extrapolated to T->0):                        -15.04264899382500
+  Total energy:                                               -15.04268595905680
+  Total energy (extrapolated to T->0):                        -15.04264901360088
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439821
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670473
 
  Extrapolation method: GEXT_PROJ
 
@@ -577,54 +577,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3946
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4086
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3032.984
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3032.984
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4089
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3280.272
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3280.272
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4169
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00004350       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859406 -1.31E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859378  2.80E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859407 -2.93E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00004350       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859598 -1.31E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859570  2.80E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859600 -2.93E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200676        1.2180799324
+  Electronic density on regular grids:         -4.7819200657        1.2180799343
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182064       -4.2943382802
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999919
   Total charge density (r-space):               0.0000000081
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000421
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796131423
-  Hartree energy:                                               3.08884449826898
-  Exchange-correlation energy:                                 -1.63944806884267
-  Hartree-Fock Exchange energy:                                -0.80559841961717
+  Core Hamiltonian energy:                                      0.53838796711821
+  Hartree energy:                                               3.08884449034441
+  Exchange-correlation energy:                                 -1.63944806916724
+  Hartree-Fock Exchange energy:                                -0.80559844031167
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754397
-  GAPW| local Eh = 1 center integrals:                         -2.23665816241613
-  Electronic entropic energy:                                  -0.00007389201801
-  Fermi energy:                                                 0.02955458725570
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995530
+  GAPW| local Eh = 1 center integrals:                         -2.23665815718768
+  Electronic entropic energy:                                  -0.00007389092816
+  Fermi energy:                                                 0.02955454904537
 
-  Total energy:                                               -15.04268594073677
-  Total energy (extrapolated to T->0):                        -15.04264899472777
+  Total energy:                                               -15.04268595996945
+  Total energy (extrapolated to T->0):                        -15.04264901450537
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439634
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670493
 
  DEBUG|           E(xz + 0.0010)           E(xz - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594            -0.00000000
+ DEBUG|             -15.04268596             -15.04268596             0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -641,51 +641,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3994
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4088
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.059
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.059
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4095
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3297.185
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3297.185
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4309
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859335 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859400 -6.47E-09
-     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859388  1.20E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859400 -1.22E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859527 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859592 -6.47E-09
+     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859580  1.20E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859592 -1.22E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200673        1.2180799327
+  Electronic density on regular grids:         -4.7819200655        1.2180799345
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999917
   Total charge density (r-space):               0.0000000083
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000418
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796123707
-  Hartree energy:                                               3.08884449896300
-  Exchange-correlation energy:                                 -1.63944806871153
-  Hartree-Fock Exchange energy:                                -0.80559841962472
+  Core Hamiltonian energy:                                      0.53838796704018
+  Hartree energy:                                               3.08884449103826
+  Exchange-correlation energy:                                 -1.63944806903502
+  Hartree-Fock Exchange energy:                                -0.80559844031909
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754013
-  GAPW| local Eh = 1 center integrals:                         -2.23665816243891
-  Electronic entropic energy:                                  -0.00007389200168
-  Fermi energy:                                                 0.02955458687473
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995146
+  GAPW| local Eh = 1 center integrals:                         -2.23665815721050
+  Electronic entropic energy:                                  -0.00007389091182
+  Fermi energy:                                                 0.02955454866432
 
-  Total energy:                                               -15.04268593997042
-  Total energy (extrapolated to T->0):                        -15.04264899396958
+  Total energy:                                               -15.04268595920297
+  Total energy (extrapolated to T->0):                        -15.04264901374706
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439682
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670756
 
  Extrapolation method: GEXT_PROJ
 
@@ -702,54 +702,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    3938
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4272
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3046.761
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3046.761
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4051
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3291.267
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3291.267
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4456
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00004350       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859406 -1.31E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859378  2.80E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859407 -2.93E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00004350       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859598 -1.31E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859570  2.80E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859600 -2.94E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200676        1.2180799324
+  Electronic density on regular grids:         -4.7819200657        1.2180799343
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182064       -4.2943382802
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999919
   Total charge density (r-space):               0.0000000081
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000421
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796131469
-  Hartree energy:                                               3.08884449826882
-  Exchange-correlation energy:                                 -1.63944806884442
-  Hartree-Fock Exchange energy:                                -0.80559841961725
+  Core Hamiltonian energy:                                      0.53838796711844
+  Hartree energy:                                               3.08884449034412
+  Exchange-correlation energy:                                 -1.63944806916768
+  Hartree-Fock Exchange energy:                                -0.80559844031172
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754401
-  GAPW| local Eh = 1 center integrals:                         -2.23665816241581
-  Electronic entropic energy:                                  -0.00007389201801
-  Fermi energy:                                                 0.02955458725560
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995536
+  GAPW| local Eh = 1 center integrals:                         -2.23665815718735
+  Electronic entropic energy:                                  -0.00007389092816
+  Fermi energy:                                                 0.02955454904527
 
-  Total energy:                                               -15.04268594073802
-  Total energy (extrapolated to T->0):                        -15.04264899472902
+  Total energy:                                               -15.04268595996973
+  Total energy (extrapolated to T->0):                        -15.04264901450565
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439599
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670541
 
  DEBUG|           E(yx + 0.0010)           E(yx - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594            -0.00000000
+ DEBUG|             -15.04268596             -15.04268596            -0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -766,51 +766,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4074
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4419
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            777307262
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188907876
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188907876
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            791941386
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203067522
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203067522
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3036.059
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3036.059
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4172
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3281.554
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3281.554
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4507
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002288       -15.0426850938 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000464       -15.0426857550 -6.61E-07
-     3 Broy./Diag. 0.40E+00    0.2     0.00000107       -15.0426843404  1.41E-06
-     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426850295 -6.89E-07
+     1 Broy./Diag. 0.40E+00    1.8     0.00002288       -15.0426851120 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000464       -15.0426857728 -6.61E-07
+     3 Broy./Diag. 0.40E+00    0.2     0.00000107       -15.0426843590  1.41E-06
+     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426850477 -6.89E-07
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819210385        1.2180789615
+  Electronic density on regular grids:         -4.7819210366        1.2180789634
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5122617615       -4.2941827675
+  Hard and soft densities (Lebedev):           -5.5122617680       -4.2941827722
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000324
   Total charge density (r-space):              -0.0000000324
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000824
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53835140427618
-  Hartree energy:                                               3.08886454400152
-  Exchange-correlation energy:                                 -1.63943246387379
-  Hartree-Fock Exchange energy:                                -0.80559354473876
+  Core Hamiltonian energy:                                      0.53835141066342
+  Hartree energy:                                               3.08886453545222
+  Exchange-correlation energy:                                 -1.63943246425497
+  Hartree-Fock Exchange energy:                                -0.80559356441141
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387357627908
-  GAPW| local Eh = 1 center integrals:                         -2.23666186379355
-  Electronic entropic energy:                                  -0.00007389927276
-  Fermi energy:                                                 0.02953896699545
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387357876887
+  GAPW| local Eh = 1 center integrals:                         -2.23666185836162
+  Electronic entropic energy:                                  -0.00007389818728
+  Fermi energy:                                                 0.02953893070423
 
-  Total energy:                                               -15.04268502952129
-  Total energy (extrapolated to T->0):                        -15.04264807988492
+  Total energy:                                               -15.04268504770958
+  Total energy (extrapolated to T->0):                        -15.04264809861594
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685097811930
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685115987108
 
  Extrapolation method: GEXT_PROJ
 
@@ -827,53 +827,53 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4185
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4428
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778523774
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189086404
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189086404
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793468474
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203385666
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203385666
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3031.474
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3031.474
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4267
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3301.194
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3301.194
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4554
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00003944       -15.0426867698 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000124       -15.0426854600  1.31E-06
-     3 Broy./Diag. 0.40E+00    0.2     0.00000013       -15.0426865134 -1.05E-06
+     1 Broy./Diag. 0.40E+00    1.8     0.00003944       -15.0426867895 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000124       -15.0426854802  1.31E-06
+     3 Broy./Diag. 0.40E+00    0.2     0.00000013       -15.0426865331 -1.05E-06
 
   *** SCF run converged in     3 steps ***
 
 
-  Electronic density on regular grids:         -4.7819186721        1.2180813279
+  Electronic density on regular grids:         -4.7819186701        1.2180813299
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5125747837       -4.2944937716
-  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996843
-  Total charge density (r-space):               0.0000003157
-  Total Rho_soft + Rho0_soft (g-space):         0.0000002654
+  Hard and soft densities (Lebedev):           -5.5125747894       -4.2944937755
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996841
+  Total charge density (r-space):               0.0000003159
+  Total Rho_soft + Rho0_soft (g-space):         0.0000002657
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53842490278178
-  Hartree energy:                                               3.08882420370151
-  Exchange-correlation energy:                                 -1.63946354316321
-  Hartree-Fock Exchange energy:                                -0.80560336229252
+  Core Hamiltonian energy:                                      0.53842490827323
+  Hartree energy:                                               3.08882419602618
+  Exchange-correlation energy:                                 -1.63946354340994
+  Hartree-Fock Exchange energy:                                -0.80560338340389
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508526949
-  GAPW| local Eh = 1 center integrals:                         -2.23665410865294
-  Electronic entropic energy:                                  -0.00007389063397
-  Fermi energy:                                                 0.02957028861116
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508762037
+  GAPW| local Eh = 1 center integrals:                         -2.23665410356472
+  Electronic entropic energy:                                  -0.00007388953011
+  Fermi energy:                                                 0.02957024929050
 
-  Total energy:                                               -15.04268651339282
-  Total energy (extrapolated to T->0):                        -15.04264956807584
+  Total energy:                                               -15.04268653309361
+  Total energy (extrapolated to T->0):                        -15.04264958832856
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686773927661
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686793599934
 
  DEBUG|           E(yy + 0.0010)           E(yy - 0.0010)           f(numerical)
- DEBUG|             -15.04268510             -15.04268677             0.00083806
+ DEBUG|             -15.04268512             -15.04268679             0.00083881
 
  Extrapolation method: GEXT_PROJ
 
@@ -890,51 +890,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4195
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4568
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.208
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.208
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4248
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3297.743
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3297.743
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4646
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002305       -15.0426859354 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000467       -15.0426866208 -6.85E-07
-     3 Broy./Diag. 0.40E+00    0.2     0.00000108       -15.0426851626  1.46E-06
-     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426858717 -7.09E-07
+     1 Broy./Diag. 0.40E+00    1.9     0.00002305       -15.0426859547 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000467       -15.0426866399 -6.85E-07
+     3 Broy./Diag. 0.40E+00    0.2     0.00000108       -15.0426851819  1.46E-06
+     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426858910 -7.09E-07
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200698        1.2180799302
+  Electronic density on regular grids:         -4.7819200680        1.2180799320
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182141       -4.2943382506
+  Hard and soft densities (Lebedev):           -5.5124182201       -4.2943382548
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000334
   Total charge density (r-space):              -0.0000000334
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000835
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838806338466
-  Hartree energy:                                               3.08884443121759
-  Exchange-correlation energy:                                 -1.63944806378598
-  Hartree-Fock Exchange energy:                                -0.80559843935315
+  Core Hamiltonian energy:                                      0.53838806917450
+  Hartree energy:                                               3.08884442330676
+  Exchange-correlation energy:                                 -1.63944806410779
+  Hartree-Fock Exchange energy:                                -0.80559846004513
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387427842808
-  GAPW| local Eh = 1 center integrals:                         -2.23665806290012
-  Electronic entropic energy:                                  -0.00007389199572
-  Fermi energy:                                                 0.02955458621038
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387428083001
+  GAPW| local Eh = 1 center integrals:                         -2.23665805768488
+  Electronic entropic energy:                                  -0.00007389090586
+  Fermi energy:                                                 0.02955454800010
 
-  Total energy:                                               -15.04268587173850
-  Total energy (extrapolated to T->0):                        -15.04264892574064
+  Total energy:                                               -15.04268589097012
+  Total energy (extrapolated to T->0):                        -15.04264894551719
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439695
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670859
 
  Extrapolation method: GEXT_PROJ
 
@@ -951,54 +951,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4210
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4665
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3044.795
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3044.795
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4263
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3299.308
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3299.308
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4758
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00004351       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859418 -1.43E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859369  4.85E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859412 -4.24E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00004351       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859610 -1.43E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859561  4.84E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859604 -4.24E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200709        1.2180799291
+  Electronic density on regular grids:         -4.7819200691        1.2180799309
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182005       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999953
   Total charge density (r-space):               0.0000000047
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000454
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796145905
-  Hartree energy:                                               3.08884449840071
-  Exchange-correlation energy:                                 -1.63944806964989
-  Hartree-Fock Exchange energy:                                -0.80559841964604
+  Core Hamiltonian energy:                                      0.53838796726346
+  Hartree energy:                                               3.08884449047572
+  Exchange-correlation energy:                                 -1.63944806997214
+  Hartree-Fock Exchange energy:                                -0.80559844034061
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422753478
-  GAPW| local Eh = 1 center integrals:                         -2.23665816228563
-  Electronic entropic energy:                                  -0.00007389201809
-  Fermi energy:                                                 0.02955458720251
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422994611
+  GAPW| local Eh = 1 center integrals:                         -2.23665815705716
+  Electronic entropic energy:                                  -0.00007389092825
+  Fermi energy:                                                 0.02955454899288
 
-  Total energy:                                               -15.04268594115681
-  Total energy (extrapolated to T->0):                        -15.04264899514776
+  Total energy:                                               -15.04268596038722
+  Total energy (extrapolated to T->0):                        -15.04264901492309
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439753
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670290
 
  DEBUG|           E(yz + 0.0010)           E(yz - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594             0.00000000
+ DEBUG|             -15.04268596             -15.04268596            -0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -1015,51 +1015,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4220
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4623
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3052.169
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3052.169
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4330
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3297.792
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3297.792
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4641
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859335 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859398 -6.35E-09
-     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859390  8.53E-10
-     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859398 -8.47E-10
+     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859527 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859591 -6.35E-09
+     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859582  8.57E-10
+     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859591 -8.53E-10
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200673        1.2180799327
+  Electronic density on regular grids:         -4.7819200655        1.2180799345
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999917
   Total charge density (r-space):               0.0000000083
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000418
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796121375
-  Hartree energy:                                               3.08884449909114
-  Exchange-correlation energy:                                 -1.63944806867055
-  Hartree-Fock Exchange energy:                                -0.80559841962043
+  Core Hamiltonian energy:                                      0.53838796701737
+  Hartree energy:                                               3.08884449116685
+  Exchange-correlation energy:                                 -1.63944806899599
+  Hartree-Fock Exchange energy:                                -0.80559844031487
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422752308
-  GAPW| local Eh = 1 center integrals:                         -2.23665816246066
-  Electronic entropic energy:                                  -0.00007389200168
-  Fermi energy:                                                 0.02955458687520
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422993441
+  GAPW| local Eh = 1 center integrals:                         -2.23665815723225
+  Electronic entropic energy:                                  -0.00007389091184
+  Fermi energy:                                                 0.02955454866481
 
-  Total energy:                                               -15.04268593982503
-  Total energy (extrapolated to T->0):                        -15.04264899382419
+  Total energy:                                               -15.04268595905865
+  Total energy (extrapolated to T->0):                        -15.04264901360273
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439734
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670514
 
  Extrapolation method: GEXT_PROJ
 
@@ -1076,54 +1076,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4276
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4575
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3038.509
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3038.509
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4290
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3279.762
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3279.762
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4623
 
-     1 Broy./Diag. 0.40E+00    2.0     0.00004350       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859406 -1.31E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859378  2.80E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859407 -2.93E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00004349       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859598 -1.31E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859570  2.80E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859600 -2.93E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200676        1.2180799324
+  Electronic density on regular grids:         -4.7819200657        1.2180799343
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999919
   Total charge density (r-space):               0.0000000081
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000421
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796131418
-  Hartree energy:                                               3.08884449826914
-  Exchange-correlation energy:                                 -1.63944806884323
-  Hartree-Fock Exchange energy:                                -0.80559841961716
+  Core Hamiltonian energy:                                      0.53838796711898
+  Hartree energy:                                               3.08884449034434
+  Exchange-correlation energy:                                 -1.63944806916624
+  Hartree-Fock Exchange energy:                                -0.80559844031179
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754397
-  GAPW| local Eh = 1 center integrals:                         -2.23665816241613
-  Electronic entropic energy:                                  -0.00007389201801
-  Fermi energy:                                                 0.02955458725559
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995530
+  GAPW| local Eh = 1 center integrals:                         -2.23665815718764
+  Electronic entropic energy:                                  -0.00007389092816
+  Fermi energy:                                                 0.02955454904536
 
-  Total energy:                                               -15.04268594073721
-  Total energy (extrapolated to T->0):                        -15.04264899472820
+  Total energy:                                               -15.04268595996783
+  Total energy (extrapolated to T->0):                        -15.04264901450375
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439629
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670532
 
  DEBUG|           E(zx + 0.0010)           E(zx - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594            -0.00000000
+ DEBUG|             -15.04268596             -15.04268596             0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -1140,51 +1140,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4266
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4599
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3044.939
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3044.939
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4281
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3297.234
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3297.234
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4659
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002708       -15.0426859335 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859400 -6.47E-09
-     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859388  1.20E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859400 -1.22E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00002708       -15.0426859527 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000520       -15.0426859592 -6.47E-09
+     3 Broy./Diag. 0.40E+00    0.2     0.00000125       -15.0426859580  1.20E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000039       -15.0426859592 -1.21E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200673        1.2180799327
+  Electronic density on regular grids:         -4.7819200655        1.2180799345
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999917
   Total charge density (r-space):               0.0000000083
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000418
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796123633
-  Hartree energy:                                               3.08884449896254
-  Exchange-correlation energy:                                 -1.63944806871173
-  Hartree-Fock Exchange energy:                                -0.80559841962460
+  Core Hamiltonian energy:                                      0.53838796704153
+  Hartree energy:                                               3.08884449103772
+  Exchange-correlation energy:                                 -1.63944806903364
+  Hartree-Fock Exchange energy:                                -0.80559844031928
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754011
-  GAPW| local Eh = 1 center integrals:                         -2.23665816243895
-  Electronic entropic energy:                                  -0.00007389200169
-  Fermi energy:                                                 0.02955458687510
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995146
+  GAPW| local Eh = 1 center integrals:                         -2.23665815721044
+  Electronic entropic energy:                                  -0.00007389091183
+  Fermi energy:                                                 0.02955454866470
 
-  Total energy:                                               -15.04268593997172
-  Total energy (extrapolated to T->0):                        -15.04264899397088
+  Total energy:                                               -15.04268595920092
+  Total energy (extrapolated to T->0):                        -15.04264901374501
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439620
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670715
 
  Extrapolation method: GEXT_PROJ
 
@@ -1201,54 +1201,54 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4210
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4671
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778417918
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189000808
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189000808
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793226810
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203239646
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203239646
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3050.350
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3050.350
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4275
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3298.773
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3298.773
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4740
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00004350       -15.0426859275 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859406 -1.31E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859378  2.81E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859407 -2.93E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00004349       -15.0426859467 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000921       -15.0426859598 -1.31E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000215       -15.0426859570  2.80E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000049       -15.0426859600 -2.94E-09
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200676        1.2180799324
+  Electronic density on regular grids:         -4.7819200657        1.2180799343
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182004       -4.2943382761
+  Hard and soft densities (Lebedev):           -5.5124182065       -4.2943382803
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999919
   Total charge density (r-space):               0.0000000081
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000421
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796131552
-  Hartree energy:                                               3.08884449826910
-  Exchange-correlation energy:                                 -1.63944806884503
-  Hartree-Fock Exchange energy:                                -0.80559841961738
+  Core Hamiltonian energy:                                      0.53838796711921
+  Hartree energy:                                               3.08884449034420
+  Exchange-correlation energy:                                 -1.63944806916822
+  Hartree-Fock Exchange energy:                                -0.80559844031184
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422754404
-  GAPW| local Eh = 1 center integrals:                         -2.23665816241576
-  Electronic entropic energy:                                  -0.00007389201801
-  Fermi energy:                                                 0.02955458725540
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422995539
+  GAPW| local Eh = 1 center integrals:                         -2.23665815718731
+  Electronic entropic energy:                                  -0.00007389092816
+  Fermi energy:                                                 0.02955454904520
 
-  Total energy:                                               -15.04268594073763
-  Total energy (extrapolated to T->0):                        -15.04264899472863
+  Total energy:                                               -15.04268595996952
+  Total energy (extrapolated to T->0):                        -15.04264901450544
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939439600
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685958670518
 
  DEBUG|           E(zy + 0.0010)           E(zy - 0.0010)           f(numerical)
- DEBUG|             -15.04268594             -15.04268594            -0.00000000
+ DEBUG|             -15.04268596             -15.04268596            -0.00000000
 
  Extrapolation method: GEXT_PROJ
 
@@ -1265,51 +1265,51 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4234
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4685
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            777307262
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188907876
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188907876
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            791941386
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203067522
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203067522
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3050.358
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3050.358
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4303
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3286.996
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3286.996
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4730
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00002288       -15.0426850938 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000464       -15.0426857550 -6.61E-07
-     3 Broy./Diag. 0.40E+00    0.2     0.00000107       -15.0426843404  1.41E-06
-     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426850295 -6.89E-07
+     1 Broy./Diag. 0.40E+00    1.9     0.00002288       -15.0426851120 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000464       -15.0426857728 -6.61E-07
+     3 Broy./Diag. 0.40E+00    0.2     0.00000107       -15.0426843590  1.41E-06
+     4 Broy./Diag. 0.40E+00    0.2     0.00000020       -15.0426850477 -6.89E-07
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.7819210385        1.2180789615
+  Electronic density on regular grids:         -4.7819210366        1.2180789634
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5122617615       -4.2941827675
+  Hard and soft densities (Lebedev):           -5.5122617680       -4.2941827722
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000324
   Total charge density (r-space):              -0.0000000324
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000824
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53835140427666
-  Hartree energy:                                               3.08886454400174
-  Exchange-correlation energy:                                 -1.63943246387379
-  Hartree-Fock Exchange energy:                                -0.80559354473882
+  Core Hamiltonian energy:                                      0.53835141066279
+  Hartree energy:                                               3.08886453545225
+  Exchange-correlation energy:                                 -1.63943246425505
+  Hartree-Fock Exchange energy:                                -0.80559356441132
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387357627901
-  GAPW| local Eh = 1 center integrals:                         -2.23666186379373
-  Electronic entropic energy:                                  -0.00007389927276
-  Fermi energy:                                                 0.02953896699563
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387357876889
+  GAPW| local Eh = 1 center integrals:                         -2.23666185836156
+  Electronic entropic energy:                                  -0.00007389818728
+  Fermi energy:                                                 0.02953893070422
 
-  Total energy:                                               -15.04268502952076
-  Total energy (extrapolated to T->0):                        -15.04264807988438
+  Total energy:                                               -15.04268504771014
+  Total energy (extrapolated to T->0):                        -15.04264809861650
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685097811754
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685115987128
 
  Extrapolation method: GEXT_PROJ
 
@@ -1326,53 +1326,53 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4320
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4741
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778523774
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189086404
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189086404
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793468474
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203385666
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203385666
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3047.310
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3047.310
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4387
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3307.255
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3307.255
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4758
 
-     1 Broy./Diag. 0.40E+00    1.9     0.00003944       -15.0426867698 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000124       -15.0426854600  1.31E-06
-     3 Broy./Diag. 0.40E+00    0.3     0.00000013       -15.0426865134 -1.05E-06
+     1 Broy./Diag. 0.40E+00    1.8     0.00003944       -15.0426867895 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000124       -15.0426854802  1.31E-06
+     3 Broy./Diag. 0.40E+00    0.2     0.00000013       -15.0426865331 -1.05E-06
 
   *** SCF run converged in     3 steps ***
 
 
-  Electronic density on regular grids:         -4.7819186721        1.2180813279
+  Electronic density on regular grids:         -4.7819186701        1.2180813299
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5125747838       -4.2944937716
-  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996843
-  Total charge density (r-space):               0.0000003157
-  Total Rho_soft + Rho0_soft (g-space):         0.0000002654
+  Hard and soft densities (Lebedev):           -5.5125747894       -4.2944937755
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999996841
+  Total charge density (r-space):               0.0000003159
+  Total Rho_soft + Rho0_soft (g-space):         0.0000002657
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53842490278217
-  Hartree energy:                                               3.08882420370180
-  Exchange-correlation energy:                                 -1.63946354316345
-  Hartree-Fock Exchange energy:                                -0.80560336229258
+  Core Hamiltonian energy:                                      0.53842490827266
+  Hartree energy:                                               3.08882419602651
+  Exchange-correlation energy:                                 -1.63946354340903
+  Hartree-Fock Exchange energy:                                -0.80560338340381
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508526950
-  GAPW| local Eh = 1 center integrals:                         -2.23665410865292
-  Electronic entropic energy:                                  -0.00007389063398
-  Fermi energy:                                                 0.02957028861150
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387508762036
+  GAPW| local Eh = 1 center integrals:                         -2.23665410356475
+  Electronic entropic energy:                                  -0.00007388953010
+  Fermi energy:                                                 0.02957024929033
 
-  Total energy:                                               -15.04268651339243
-  Total energy (extrapolated to T->0):                        -15.04264956807545
+  Total energy:                                               -15.04268653309287
+  Total energy (extrapolated to T->0):                        -15.04264958832782
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686773927349
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042686793600126
 
  DEBUG|           E(zz + 0.0010)           E(zz - 0.0010)           f(numerical)
- DEBUG|             -15.04268510             -15.04268677             0.00083806
+ DEBUG|             -15.04268512             -15.04268679             0.00083881
 
  Extrapolation method: GEXT_PROJ
 
@@ -1389,88 +1389,88 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4329
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4760
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778413710
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188983268
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188983268
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793142218
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203150626
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203150626
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3043.869
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3043.869
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4348
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3289.895
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3289.895
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4800
 
-     1 Broy./Diag. 0.40E+00    2.0     0.00001972       -15.0426859389 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000062       -15.0426866209 -6.82E-07
+     1 Broy./Diag. 0.40E+00    1.9     0.00001972       -15.0426859585 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000062       -15.0426866406 -6.82E-07
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819208724        1.2180791276
+  Electronic density on regular grids:         -4.7819208706        1.2180791294
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124180534       -4.2943378888
+  Hard and soft densities (Lebedev):           -5.5124180593       -4.2943378928
   Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000010371
   Total charge density (r-space):              -0.0000010371
   Total Rho_soft + Rho0_soft (g-space):        -0.0000010872
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838829141376
-  Hartree energy:                                               3.08884377911585
-  Exchange-correlation energy:                                 -1.63944833151759
-  Hartree-Fock Exchange energy:                                -0.80559848124496
+  Core Hamiltonian energy:                                      0.53838829697329
+  Hartree energy:                                               3.08884377147221
+  Exchange-correlation energy:                                 -1.63944833181863
+  Hartree-Fock Exchange energy:                                -0.80559850230809
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387455123495
-  GAPW| local Eh = 1 center integrals:                         -2.23665780329212
-  Electronic entropic energy:                                  -0.00007389449610
-  Fermi energy:                                                 0.02955464404233
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387455359436
+  GAPW| local Eh = 1 center integrals:                         -2.23665779817796
+  Electronic entropic energy:                                  -0.00007389341153
+  Fermi energy:                                                 0.02955460546251
 
-  Total energy:                                               -15.04268662094863
-  Total energy (extrapolated to T->0):                        -15.04264967370059
+  Total energy:                                               -15.04268664055727
+  Total energy (extrapolated to T->0):                        -15.04264969385150
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939901602
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685959522226
 
  STRESS| Numerical stress tensor [hartree/bohr]
  STRESS|                        x                   y                   z
- STRESS|      x       -1.92564616748E-05   1.37754740862E-12   1.67346500010E-12
- STRESS|      y        1.37754740862E-12  -1.92564652870E-05  -2.24489207330E-13
- STRESS|      z        1.67346500010E-12  -2.24489207330E-13  -1.92564637156E-05
- STRESS| 1/3 Trace                                            -1.92564635591E-05
- STRESS| Determinant                                          -7.14051599580E-15
+ STRESS|      x       -1.92736649154E-05   1.61224067083E-12  -2.14285152452E-13
+ STRESS|      y        1.61224067083E-12  -1.92736650174E-05   4.39794765270E-12
+ STRESS|      z       -2.14285152452E-13   4.39794765270E-12  -1.92736669970E-05
+ STRESS| 1/3 Trace                                            -1.92736656433E-05
+ STRESS| Determinant                                          -7.15966928167E-15
 
  STRESS| Eigenvectors and eigenvalues of the numerical stress tensor [hartree/bohr]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -1.92564660528E-05  -1.92564641468E-05  -1.92564604778E-05
- STRESS|      x          -0.404548370527     -0.278413624150      0.871106462949
- STRESS|      y           0.836310283226     -0.498044433187      0.229209189915
- STRESS|      z           0.370034763332      0.821241497039      0.434323240762
+ STRESS| Eigenvalues  -1.92736707569E-05  -1.92736650232E-05  -1.92736611497E-05
+ STRESS|      x           0.201635277333     -0.935779332632      0.289240826221
+ STRESS|      y          -0.630642953038      0.101913200232      0.769352432505
+ STRESS|      z           0.749421564087      0.337536279882      0.569593345331
 
  **************************** NUMERICAL STRESS END *****************************
 
  DEBUG| Numerical pv_virial [a.u.]
- DEBUG|                  -0.005528695139      0.000000000396      0.000000000480
- DEBUG|                   0.000000000396     -0.005528696176     -0.000000000064
- DEBUG|                   0.000000000480     -0.000000000064     -0.005528695725
+ DEBUG|                  -0.005533634336      0.000000000463     -0.000000000062
+ DEBUG|                   0.000000000463     -0.005533634366      0.000000001263
+ DEBUG|                  -0.000000000062      0.000000001263     -0.005533634934
 
  DEBUG| Analytical pv_virial [a.u.]
- DEBUG|                  -0.005533184214      0.000000000000      0.000000000000
- DEBUG|                   0.000000000000     -0.005533184214      0.000000000001
- DEBUG|                   0.000000000000      0.000000000001     -0.005533184214
+ DEBUG|                  -0.005533518896      0.000000000000      0.000000000000
+ DEBUG|                   0.000000000000     -0.005533518896      0.000000000000
+ DEBUG|                   0.000000000000      0.000000000000     -0.005533518896
 
  DEBUG| Difference pv_virial [a.u.]
- DEBUG|                   0.000004489075      0.000000000395      0.000000000480
- DEBUG|                   0.000000000395      0.000004488038     -0.000000000065
- DEBUG|                   0.000000000480     -0.000000000065      0.000004488489
- DEBUG| Sum of differences                                        0.000013467482
+ DEBUG|                  -0.000000115440      0.000000000463     -0.000000000062
+ DEBUG|                   0.000000000463     -0.000000115470      0.000000001262
+ DEBUG|                  -0.000000000062      0.000000001262     -0.000000116038
+ DEBUG| Sum of differences                                        0.000000350522
 
  DEBUG| Relative error pv_virial
  DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
- DEBUG|                          -0.08 %                 - %                 - %
- DEBUG|                              - %             -0.08 %                 - %
- DEBUG|                              - %                 - %             -0.08 %
+ DEBUG|                           0.00 %                 - %                 - %
+ DEBUG|                              - %              0.00 %                 - %
+ DEBUG|                              - %                 - %              0.00 %
  DEBUG| Maximum accepted error                                            0.20 %
 
  Extrapolation method: GEXT_PROJ
@@ -1488,48 +1488,48 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4335
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4763
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778413710
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       188983268
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   188983268
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793142218
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203150626
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203150626
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3043.869
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3043.869
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4365
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3289.895
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3289.895
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4791
 
-     1 Broy./Diag. 0.40E+00    2.0     0.00000008       -15.0426859399 -1.50E+01
+     1 Broy./Diag. 0.40E+00    1.8     0.00000008       -15.0426859595 -1.50E+01
 
   *** SCF run converged in     1 steps ***
 
 
-  Electronic density on regular grids:         -4.7819201289        1.2180798711
+  Electronic density on regular grids:         -4.7819201271        1.2180798729
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124181668       -4.2943383042
+  Hard and soft densities (Lebedev):           -5.5124181727       -4.2943383082
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838782785154
-  Hartree energy:                                               3.08884466327445
-  Exchange-correlation energy:                                 -1.63944807353828
-  Hartree-Fock Exchange energy:                                -0.80559839338663
+  Core Hamiltonian energy:                                      0.53838783341255
+  Hartree energy:                                               3.08884465562061
+  Exchange-correlation energy:                                 -1.63944807384184
+  Hartree-Fock Exchange energy:                                -0.80559841445000
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387414586550
-  GAPW| local Eh = 1 center integrals:                         -2.23665829391658
-  Electronic entropic energy:                                  -0.00007389452031
-  Fermi energy:                                                 0.02955464422011
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387414822588
+  GAPW| local Eh = 1 center integrals:                         -2.23665828880162
+  Electronic entropic energy:                                  -0.00007389343573
+  Fermi energy:                                                 0.02955460564057
 
-  Total energy:                                               -15.04268593990160
-  Total energy (extrapolated to T->0):                        -15.04264899264145
+  Total energy:                                               -15.04268595952223
+  Total energy (extrapolated to T->0):                        -15.04264901280436
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685939901949
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685959523110
 
  Extrapolation method: GEXT_PROJ
 
@@ -1546,49 +1546,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4340
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4797
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3040.282
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3040.282
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4398
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3277.635
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3277.635
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4815
 
-     1 Broy./Diag. 0.40E+00    2.4     0.00001945       -15.0426859298 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000086       -15.0426859272  2.59E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00001945       -15.0426859494 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000086       -15.0426859468  2.59E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200594        1.2180799406
+  Electronic density on regular grids:         -4.7819200576        1.2180799424
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182644       -4.2943383424
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383465
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999814
   Total charge density (r-space):               0.0000000186
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000316
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838796895697
-  Hartree energy:                                               3.08884450259266
-  Exchange-correlation energy:                                 -1.63944806738670
-  Hartree-Fock Exchange energy:                                -0.80559841723013
+  Core Hamiltonian energy:                                      0.53838797452229
+  Hartree energy:                                               3.08884449493464
+  Exchange-correlation energy:                                 -1.63944806768712
+  Hartree-Fock Exchange energy:                                -0.80559843828973
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422436082
-  GAPW| local Eh = 1 center integrals:                         -2.23665816544340
-  Electronic entropic energy:                                  -0.00007389452121
-  Fermi energy:                                                 0.02955464528660
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422672317
+  GAPW| local Eh = 1 center integrals:                         -2.23665816032510
+  Electronic entropic energy:                                  -0.00007389343685
+  Fermi energy:                                                 0.02955460672273
 
-  Total energy:                                               -15.04268592721690
-  Total energy (extrapolated to T->0):                        -15.04264897995630
+  Total energy:                                               -15.04268594682931
+  Total energy (extrapolated to T->0):                        -15.04264900011089
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931359314
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950976118
 
  Extrapolation method: GEXT_PROJ
 
@@ -1605,55 +1605,55 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4339
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4766
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3043.567
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3043.567
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4389
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3298.138
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3298.138
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4780
 
-     1 Broy./Diag. 0.40E+00    2.3     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859364 -1.16E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859312  5.28E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -2.88E-10
-     5 Broy./Diag. 0.40E+00    0.3     0.00000019       -15.0426859316 -1.56E-10
+     1 Broy./Diag. 0.40E+00    1.8     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859561 -1.16E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859508  5.28E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859511 -2.89E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000019       -15.0426859512 -1.54E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797319997
-  Hartree energy:                                               3.08884449636727
-  Exchange-correlation energy:                                 -1.63944806971362
-  Hartree-Fock Exchange energy:                                -0.80559841799458
+  Core Hamiltonian energy:                                      0.53838797876416
+  Hartree energy:                                               3.08884448870738
+  Exchange-correlation energy:                                 -1.63944807001476
+  Hartree-Fock Exchange energy:                                -0.80559843905397
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422770951
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140739
-  Electronic entropic energy:                                  -0.00007389452109
-  Fermi energy:                                                 0.02955464485901
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007127
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628986
+  Electronic entropic energy:                                  -0.00007389343675
+  Fermi energy:                                                 0.02955460629549
 
-  Total energy:                                               -15.04268593160347
-  Total energy (extrapolated to T->0):                        -15.04264898434292
+  Total energy:                                               -15.04268595121959
+  Total energy (extrapolated to T->0):                        -15.04264900450121
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931367973
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984550
 
  DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    1     -15.04268593     -15.04268593      -0.00000000       0.00000001
+ DEBUG|    1     -15.04268595     -15.04268595      -0.00000000       0.00000001
 
  Extrapolation method: GEXT_PROJ
 
@@ -1670,49 +1670,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4353
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4772
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3052.985
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3052.985
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4378
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3296.197
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3296.197
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4813
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00003642       -15.0426859282 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859337 -5.47E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00003642       -15.0426859479 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859533 -5.47E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200671        1.2180799329
+  Electronic density on regular grids:         -4.7819200653        1.2180799347
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182645       -4.2943383400
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383441
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000417
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797277392
-  Hartree energy:                                               3.08884449529637
-  Exchange-correlation energy:                                 -1.63944807023127
-  Hartree-Fock Exchange energy:                                -0.80559841794063
+  Core Hamiltonian energy:                                      0.53838797833671
+  Hartree energy:                                               3.08884448763670
+  Exchange-correlation energy:                                 -1.63944807053328
+  Hartree-Fock Exchange energy:                                -0.80559843899982
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422767754
-  GAPW| local Eh = 1 center integrals:                         -2.23665816157989
-  Electronic entropic energy:                                  -0.00007389452103
-  Fermi energy:                                                 0.02955464514637
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423003925
+  GAPW| local Eh = 1 center integrals:                         -2.23665815646247
+  Electronic entropic energy:                                  -0.00007389343667
+  Fermi energy:                                                 0.02955460658252
 
-  Total energy:                                               -15.04268593370444
-  Total energy (extrapolated to T->0):                        -15.04264898644392
+  Total energy:                                               -15.04268595332248
+  Total energy (extrapolated to T->0):                        -15.04264900660414
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931350507
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950967325
 
  Extrapolation method: GEXT_PROJ
 
@@ -1729,55 +1729,55 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4377
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4760
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3044.211
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3044.211
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4430
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3290.347
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3290.347
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4770
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000187       -15.0426859364 -1.15E-08
-     3 Broy./Diag. 0.40E+00    0.3     0.00000682       -15.0426859312  5.14E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -1.79E-10
-     5 Broy./Diag. 0.40E+00    0.3     0.00000018       -15.0426859316 -1.85E-10
+     1 Broy./Diag. 0.40E+00    1.8     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859560 -1.15E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859509  5.14E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859510 -1.78E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859512 -1.85E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797320435
-  Hartree energy:                                               3.08884449636713
-  Exchange-correlation energy:                                 -1.63944806971271
-  Hartree-Fock Exchange energy:                                -0.80559841799528
+  Core Hamiltonian energy:                                      0.53838797876988
+  Hartree energy:                                               3.08884448870736
+  Exchange-correlation energy:                                 -1.63944807001483
+  Hartree-Fock Exchange energy:                                -0.80559843905486
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422771325
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140360
-  Electronic entropic energy:                                  -0.00007389452109
-  Fermi energy:                                                 0.02955464485869
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007505
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628600
+  Electronic entropic energy:                                  -0.00007389343674
+  Fermi energy:                                                 0.02955460629512
 
-  Total energy:                                               -15.04268593159896
-  Total energy (extrapolated to T->0):                        -15.04264898433842
+  Total energy:                                               -15.04268595121475
+  Total energy (extrapolated to T->0):                        -15.04264900449638
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931368135
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984591
 
  DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    1     -15.04268593     -15.04268593      -0.00000001      -0.00000022
+ DEBUG|    1     -15.04268595     -15.04268595      -0.00000001       0.00000001
 
  Extrapolation method: GEXT_PROJ
 
@@ -1794,49 +1794,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4439
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4761
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3053.402
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3053.402
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4445
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3282.778
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3282.778
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4763
 
-     1 Broy./Diag. 0.40E+00    2.3     0.00003643       -15.0426859282 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859337 -5.47E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00003643       -15.0426859479 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859533 -5.47E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200671        1.2180799329
+  Electronic density on regular grids:         -4.7819200653        1.2180799347
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182645       -4.2943383400
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383441
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000417
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797277199
-  Hartree energy:                                               3.08884449529644
-  Exchange-correlation energy:                                 -1.63944807022989
-  Hartree-Fock Exchange energy:                                -0.80559841794035
+  Core Hamiltonian energy:                                      0.53838797833546
+  Hartree energy:                                               3.08884448763687
+  Exchange-correlation energy:                                 -1.63944807053266
+  Hartree-Fock Exchange energy:                                -0.80559843899964
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422767752
-  GAPW| local Eh = 1 center integrals:                         -2.23665816157997
-  Electronic entropic energy:                                  -0.00007389452103
-  Fermi energy:                                                 0.02955464514661
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423003925
+  GAPW| local Eh = 1 center integrals:                         -2.23665815646250
+  Electronic entropic energy:                                  -0.00007389343668
+  Fermi energy:                                                 0.02955460658296
 
-  Total energy:                                               -15.04268593370471
-  Total energy (extrapolated to T->0):                        -15.04264898644419
+  Total energy:                                               -15.04268595332278
+  Total energy (extrapolated to T->0):                        -15.04264900660444
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931350555
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950967105
 
  Extrapolation method: GEXT_PROJ
 
@@ -1853,60 +1853,60 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4399
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4763
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.109
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.109
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4415
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3292.429
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3292.429
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4765
 
-     1 Broy./Diag. 0.40E+00    2.3     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000187       -15.0426859364 -1.15E-08
-     3 Broy./Diag. 0.40E+00    0.3     0.00000682       -15.0426859312  5.14E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -1.79E-10
-     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859316 -1.85E-10
+     1 Broy./Diag. 0.40E+00    1.9     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859560 -1.15E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859509  5.14E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859510 -1.79E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859512 -1.84E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797320402
-  Hartree energy:                                               3.08884449636710
-  Exchange-correlation energy:                                 -1.63944806971244
-  Hartree-Fock Exchange energy:                                -0.80559841799523
+  Core Hamiltonian energy:                                      0.53838797876966
+  Hartree energy:                                               3.08884448870739
+  Exchange-correlation energy:                                 -1.63944807001496
+  Hartree-Fock Exchange energy:                                -0.80559843905483
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422771324
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140362
-  Electronic entropic energy:                                  -0.00007389452110
-  Fermi energy:                                                 0.02955464485920
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007504
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628601
+  Electronic entropic energy:                                  -0.00007389343674
+  Fermi energy:                                                 0.02955460629509
 
-  Total energy:                                               -15.04268593159902
-  Total energy (extrapolated to T->0):                        -15.04264898433847
+  Total energy:                                               -15.04268595121504
+  Total energy (extrapolated to T->0):                        -15.04264900449667
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931367796
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984612
 
  DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    1     -15.04268593     -15.04268593      -0.00000001       0.00000012
+ DEBUG|    1     -15.04268595     -15.04268595      -0.00000001       0.00000001
 
  DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
- DEBUG|    1      x         -0.00000000      0.00000001   0.00000002           -
- DEBUG|    1      y         -0.00000001     -0.00000022  -0.00000021           -
- DEBUG|    1      z         -0.00000001      0.00000012   0.00000013           -
+ DEBUG|    1      x         -0.00000000      0.00000001   0.00000001           -
+ DEBUG|    1      y         -0.00000001      0.00000001   0.00000002           -
+ DEBUG|    1      z         -0.00000001      0.00000001   0.00000002           -
 
  Extrapolation method: GEXT_PROJ
 
@@ -1923,49 +1923,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4409
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4755
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3043.567
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3043.567
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4422
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3298.138
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3298.138
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4801
 
-     1 Broy./Diag. 0.40E+00    2.3     0.00003643       -15.0426859282 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.3     0.00000087       -15.0426859337 -5.47E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00003643       -15.0426859479 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859533 -5.47E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200671        1.2180799329
+  Electronic density on regular grids:         -4.7819200653        1.2180799347
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182645       -4.2943383400
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383441
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000417
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797277259
-  Hartree energy:                                               3.08884449529674
-  Exchange-correlation energy:                                 -1.63944807023169
-  Hartree-Fock Exchange energy:                                -0.80559841794044
+  Core Hamiltonian energy:                                      0.53838797833692
+  Hartree energy:                                               3.08884448763685
+  Exchange-correlation energy:                                 -1.63944807053295
+  Hartree-Fock Exchange energy:                                -0.80559843899985
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422767753
-  GAPW| local Eh = 1 center integrals:                         -2.23665816157994
-  Electronic entropic energy:                                  -0.00007389452103
-  Fermi energy:                                                 0.02955464514649
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423003930
+  GAPW| local Eh = 1 center integrals:                         -2.23665815646241
+  Electronic entropic energy:                                  -0.00007389343667
+  Fermi energy:                                                 0.02955460658246
 
-  Total energy:                                               -15.04268593370567
-  Total energy (extrapolated to T->0):                        -15.04264898644516
+  Total energy:                                               -15.04268595332180
+  Total energy (extrapolated to T->0):                        -15.04264900660346
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931350443
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950967384
 
  Extrapolation method: GEXT_PROJ
 
@@ -1982,55 +1982,55 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4430
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4795
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3040.282
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3040.282
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4432
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3277.635
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3277.635
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4820
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859364 -1.15E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859312  5.14E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -1.79E-10
-     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859316 -1.85E-10
+     1 Broy./Diag. 0.40E+00    1.9     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859560 -1.15E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859509  5.14E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859510 -1.79E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859512 -1.84E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797320456
-  Hartree energy:                                               3.08884449636716
-  Exchange-correlation energy:                                 -1.63944806971296
-  Hartree-Fock Exchange energy:                                -0.80559841799531
+  Core Hamiltonian energy:                                      0.53838797876926
+  Hartree energy:                                               3.08884448870734
+  Exchange-correlation energy:                                 -1.63944807001466
+  Hartree-Fock Exchange energy:                                -0.80559843905477
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422771326
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140358
-  Electronic entropic energy:                                  -0.00007389452109
-  Fermi energy:                                                 0.02955464485868
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007505
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628602
+  Electronic entropic energy:                                  -0.00007389343674
+  Fermi energy:                                                 0.02955460629513
 
-  Total energy:                                               -15.04268593159900
-  Total energy (extrapolated to T->0):                        -15.04264898433845
+  Total energy:                                               -15.04268595121516
+  Total energy (extrapolated to T->0):                        -15.04264900449679
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931368103
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984630
 
  DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    2     -15.04268593     -15.04268593      -0.00000001       0.00000001
+ DEBUG|    2     -15.04268595     -15.04268595      -0.00000001      -0.00000012
 
  Extrapolation method: GEXT_PROJ
 
@@ -2047,49 +2047,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4434
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4820
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3044.211
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3044.211
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4434
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3290.347
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3290.347
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4843
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00003643       -15.0426859282 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859337 -5.47E-09
+     1 Broy./Diag. 0.40E+00    1.9     0.00003643       -15.0426859479 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859533 -5.47E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200671        1.2180799329
+  Electronic density on regular grids:         -4.7819200653        1.2180799347
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182645       -4.2943383400
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383441
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000417
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797277220
-  Hartree energy:                                               3.08884449529645
-  Exchange-correlation energy:                                 -1.63944807023007
-  Hartree-Fock Exchange energy:                                -0.80559841794038
+  Core Hamiltonian energy:                                      0.53838797833678
+  Hartree energy:                                               3.08884448763684
+  Exchange-correlation energy:                                 -1.63944807053281
+  Hartree-Fock Exchange energy:                                -0.80559843899983
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422767753
-  GAPW| local Eh = 1 center integrals:                         -2.23665816157994
-  Electronic entropic energy:                                  -0.00007389452103
-  Fermi energy:                                                 0.02955464514661
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423003930
+  GAPW| local Eh = 1 center integrals:                         -2.23665815646242
+  Electronic entropic energy:                                  -0.00007389343668
+  Fermi energy:                                                 0.02955460658272
 
-  Total energy:                                               -15.04268593370469
-  Total energy (extrapolated to T->0):                        -15.04264898644417
+  Total energy:                                               -15.04268595332180
+  Total energy (extrapolated to T->0):                        -15.04264900660346
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931350530
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950967204
 
  Extrapolation method: GEXT_PROJ
 
@@ -2106,55 +2106,55 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4438
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4844
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3052.985
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3052.985
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4464
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3296.197
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3296.197
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4844
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859364 -1.15E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859312  5.14E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -1.79E-10
-     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859316 -1.85E-10
+     1 Broy./Diag. 0.40E+00    1.9     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859560 -1.15E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859509  5.14E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859510 -1.79E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859512 -1.84E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797320438
-  Hartree energy:                                               3.08884449636712
-  Exchange-correlation energy:                                 -1.63944806971272
-  Hartree-Fock Exchange energy:                                -0.80559841799528
+  Core Hamiltonian energy:                                      0.53838797876921
+  Hartree energy:                                               3.08884448870727
+  Exchange-correlation energy:                                 -1.63944807001409
+  Hartree-Fock Exchange energy:                                -0.80559843905476
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422771326
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140359
-  Electronic entropic energy:                                  -0.00007389452109
-  Fermi energy:                                                 0.02955464485870
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007504
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628604
+  Electronic entropic energy:                                  -0.00007389343674
+  Fermi energy:                                                 0.02955460629517
 
-  Total energy:                                               -15.04268593159896
-  Total energy (extrapolated to T->0):                        -15.04264898433841
+  Total energy:                                               -15.04268595121471
+  Total energy (extrapolated to T->0):                        -15.04264900449634
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931368123
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984671
 
  DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    2     -15.04268593     -15.04268593      -0.00000001       0.00000004
+ DEBUG|    2     -15.04268595     -15.04268595      -0.00000001      -0.00000032
 
  Extrapolation method: GEXT_PROJ
 
@@ -2171,49 +2171,49 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4418
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4776
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3045.109
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3045.109
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4418
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3292.429
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3292.429
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4830
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00003643       -15.0426859282 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859337 -5.47E-09
+     1 Broy./Diag. 0.40E+00    1.8     0.00003643       -15.0426859479 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000087       -15.0426859533 -5.47E-09
 
   *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200671        1.2180799329
+  Electronic density on regular grids:         -4.7819200653        1.2180799347
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182645       -4.2943383400
+  Hard and soft densities (Lebedev):           -5.5124182703       -4.2943383441
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000417
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797277205
-  Hartree energy:                                               3.08884449529644
-  Exchange-correlation energy:                                 -1.63944807022993
-  Hartree-Fock Exchange energy:                                -0.80559841794036
+  Core Hamiltonian energy:                                      0.53838797833810
+  Hartree energy:                                               3.08884448763683
+  Exchange-correlation energy:                                 -1.63944807053299
+  Hartree-Fock Exchange energy:                                -0.80559843900002
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422767753
-  GAPW| local Eh = 1 center integrals:                         -2.23665816157996
-  Electronic entropic energy:                                  -0.00007389452103
-  Fermi energy:                                                 0.02955464514661
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423003934
+  GAPW| local Eh = 1 center integrals:                         -2.23665815646234
+  Electronic entropic energy:                                  -0.00007389343668
+  Fermi energy:                                                 0.02955460658246
 
-  Total energy:                                               -15.04268593370469
-  Total energy (extrapolated to T->0):                        -15.04264898644418
+  Total energy:                                               -15.04268595332084
+  Total energy (extrapolated to T->0):                        -15.04264900660250
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931350553
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950967321
 
  Extrapolation method: GEXT_PROJ
 
@@ -2230,70 +2230,70 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4418
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    4842
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        565
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        667
   HFX_MEM_INFO| Number of density matrix images:                             495
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            778425070
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                       189006436
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   189006436
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            793191162
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                       203209010
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                   203209010
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3053.402
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3053.402
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4418
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       3282.778
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   3282.778
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    4866
 
-     1 Broy./Diag. 0.40E+00    2.2     0.00004154       -15.0426859249 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859364 -1.15E-08
-     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859312  5.14E-09
-     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859314 -1.79E-10
-     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859316 -1.85E-10
+     1 Broy./Diag. 0.40E+00    1.9     0.00004154       -15.0426859445 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000187       -15.0426859560 -1.15E-08
+     3 Broy./Diag. 0.40E+00    0.2     0.00000682       -15.0426859509  5.14E-09
+     4 Broy./Diag. 0.40E+00    0.2     0.00000193       -15.0426859510 -1.78E-10
+     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0426859512 -1.85E-10
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.7819200670        1.2180799330
+  Electronic density on regular grids:         -4.7819200652        1.2180799348
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5124182658       -4.2943383413
+  Hard and soft densities (Lebedev):           -5.5124182716       -4.2943383453
   Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999915
   Total charge density (r-space):               0.0000000085
   Total Rho_soft + Rho0_soft (g-space):        -0.0000000416
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.53838797320423
-  Hartree energy:                                               3.08884449636711
-  Exchange-correlation energy:                                 -1.63944806971259
-  Hartree-Fock Exchange energy:                                -0.80559841799526
+  Core Hamiltonian energy:                                      0.53838797876992
+  Hartree energy:                                               3.08884448870737
+  Exchange-correlation energy:                                 -1.63944807001487
+  Hartree-Fock Exchange energy:                                -0.80559843905487
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.29387422771325
-  GAPW| local Eh = 1 center integrals:                         -2.23665816140361
-  Electronic entropic energy:                                  -0.00007389452109
-  Fermi energy:                                                 0.02955464485871
+  GAPW| Exc from hard and soft atomic rho1:                    -1.29387423007504
+  GAPW| local Eh = 1 center integrals:                         -2.23665815628601
+  Electronic entropic energy:                                  -0.00007389343674
+  Fermi energy:                                                 0.02955460629511
 
-  Total energy:                                               -15.04268593159898
-  Total energy (extrapolated to T->0):                        -15.04264898433843
+  Total energy:                                               -15.04268595121475
+  Total energy (extrapolated to T->0):                        -15.04264900449638
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685931368140
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.042685950984596
 
  DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
- DEBUG|    2     -15.04268593     -15.04268593      -0.00000001      -0.00000000
+ DEBUG|    2     -15.04268595     -15.04268595      -0.00000001       0.00000014
 
  DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
- DEBUG|    2      x         -0.00000001      0.00000001   0.00000002           -
- DEBUG|    2      y         -0.00000001      0.00000004   0.00000005           -
- DEBUG|    2      z         -0.00000001     -0.00000000   0.00000001           -
+ DEBUG|    2      x         -0.00000001     -0.00000012  -0.00000011           -
+ DEBUG|    2      y         -0.00000001     -0.00000032  -0.00000031           -
+ DEBUG|    2      z         -0.00000001      0.00000014   0.00000015           -
 
  DEBUG|======================== BEGIN OF SUMMARY ===============================
  DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
- DEBUG|    1      x         -0.00000000      0.00000001   0.00000002           -
- DEBUG|    1      y         -0.00000001     -0.00000022  -0.00000021           -
- DEBUG|    1      z         -0.00000001      0.00000012   0.00000013           -
- DEBUG|    2      x         -0.00000001      0.00000001   0.00000002           -
- DEBUG|    2      y         -0.00000001      0.00000004   0.00000005           -
- DEBUG|    2      z         -0.00000001     -0.00000000   0.00000001           -
- DEBUG| Sum of differences:                               0.00000045        0.00
+ DEBUG|    1      x         -0.00000000      0.00000001   0.00000001           -
+ DEBUG|    1      y         -0.00000001      0.00000001   0.00000002           -
+ DEBUG|    1      z         -0.00000001      0.00000001   0.00000002           -
+ DEBUG|    2      x         -0.00000001     -0.00000012  -0.00000011           -
+ DEBUG|    2      y         -0.00000001     -0.00000032  -0.00000031           -
+ DEBUG|    2      z         -0.00000001      0.00000014   0.00000015           -
+ DEBUG| Sum of differences:                               0.00000063        0.00
  DEBUG|======================== END OF SUMMARY =================================
 
  -------------------------------------------------------------------------------
@@ -2351,17 +2351,17 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           5574     0.000     0.000     0.305     0.305
- 3d_local                          5254     0.005     0.005     0.304     0.304
- 3d_l_fw_i_40_40_40                1672     0.136     0.136     0.136     0.136
- 3d_l_bw_i_40_40_40                1758     0.122     0.122     0.122     0.122
- 3d_l_fw_i_24_24_24                 304     0.023     0.023     0.023     0.023
- 3d_l_bw_i_24_24_24                 304     0.011     0.011     0.011     0.011
- 3d_l_fw_i_15_15_15                 304     0.003     0.003     0.003     0.003
- 3d_l_bw_i_15_15_15                 304     0.003     0.003     0.003     0.003
+ library                           5574     0.000     0.000     0.274     0.274
+ 3d_local                          5254     0.004     0.004     0.274     0.274
+ 3d_l_fw_i_40_40_40                1672     0.134     0.134     0.134     0.134
+ 3d_l_bw_i_40_40_40                1758     0.103     0.103     0.103     0.103
+ 3d_l_fw_i_24_24_24                 304     0.017     0.017     0.017     0.017
+ 3d_l_bw_i_24_24_24                 304     0.010     0.010     0.010     0.010
+ 3d_l_fw_i_15_15_15                 304     0.002     0.002     0.002     0.002
+ 3d_l_bw_i_15_15_15                 304     0.002     0.002     0.002     0.002
  register_3d_local                  320     0.000     0.000     0.001     0.001
  3d_l_fw_i_8_8_8                    304     0.001     0.001     0.001     0.001
- 3d_l_bw_i_8_8_8                    304     0.001     0.001     0.001     0.001
+ 3d_l_bw_i_8_8_8                    304     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_40_40_40         20     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_40_40_40         20     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_40_40_40         20     0.000     0.000     0.000     0.000
@@ -2373,11 +2373,11 @@
  register_3d_l_fw_i_15_15_15         20     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_8_8_8            20     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_15_15_15         20     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_8_8_8            20     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_15_15_15         20     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_15_15_15         20     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_8_8_8            20     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_8_8_8            20     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_8_8_8            20     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_15_15_15         20     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -2389,7 +2389,7 @@
  Host                                                 11           2           2
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                4470
+ MEMORY| Estimated peak process memory [MiB]                                4868
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -2515,36 +2515,36 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.017    0.017  110.239  110.239
- rebuild_ks_matrix                  152  5.6    0.001    0.001  102.179  102.179
- qs_ks_build_kohn_sham_matrix       152  6.6    0.037    0.037  102.178  102.178
- qs_energies                         33  2.1    0.015    0.015   96.107   96.107
- qs_ks_update_qs_env                150  4.6    0.001    0.001   89.595   89.595
- scf_env_do_scf                      33  3.1    0.001    0.001   86.705   86.705
- scf_env_do_scf_inner_loop          119  4.1    0.025    0.025   86.704   86.704
- hfx_ks_matrix_kp                   152  7.6    0.081    0.081   82.488   82.488
- four_center_exchange_kp            152  8.6   62.554   62.554   75.968   75.968
- qs_forces                            2  2.0    0.000    0.000   19.300   19.300
- qs_ks_update_qs_env_forces           2  3.0    0.000    0.000   14.010   14.010
- four_center_derivatives_kp           2  8.0   13.363   13.363   13.363   13.363
- dbcsr_add_d                     451440  8.8    0.181    0.181   12.267   12.267
- dbcsr_add_anytype               451440  9.8    0.502    0.502   12.086   12.086
- dbcsr_scale_anytype             453420 10.8    2.710    2.710   11.736   11.736
- dbcsr_iterator_start            362271  9.6    6.502    6.502    6.586    6.586
- cp_dbcsr_alloc_block_from_nbl   309341  8.2    5.700    5.700    6.082    6.082
- admm_update_ks_atom                152  7.6    0.044    0.044    6.060    6.060
- admm_mo_merge_ks_matrix            152  7.6    0.001    0.001    4.818    4.818
- merge_ks_matrix_none_kp            152  8.6    1.735    1.735    4.817    4.817
- dbcsr_iterator_stop             362271  9.6    3.817    3.817    3.853    3.853
- hfx_admm_init                      152  7.6    0.392    0.392    3.603    3.603
+ CP2K                                 1  1.0    0.016    0.016   98.180   98.180
+ rebuild_ks_matrix                  152  5.6    0.000    0.000   90.841   90.841
+ qs_ks_build_kohn_sham_matrix       152  6.6    0.031    0.031   90.840   90.840
+ qs_energies                         33  2.1    0.013    0.013   87.127   87.127
+ qs_ks_update_qs_env                150  4.6    0.001    0.001   81.243   81.243
+ scf_env_do_scf                      33  3.1    0.001    0.001   78.636   78.636
+ scf_env_do_scf_inner_loop          119  4.1    0.020    0.020   78.636   78.636
+ hfx_ks_matrix_kp                   152  7.6    0.070    0.070   73.261   73.261
+ four_center_exchange_kp            152  8.6   57.328   57.328   67.695   67.695
+ qs_forces                            2  2.0    0.000    0.000   16.044   16.044
+ qs_ks_update_qs_env_forces           2  3.0    0.000    0.000   10.950   10.950
+ dbcsr_add_d                     451440  8.8    0.151    0.151   10.812   10.812
+ dbcsr_add_anytype               451440  9.8    0.410    0.410   10.660   10.660
+ dbcsr_scale_anytype             453420 10.8    2.331    2.331   10.383   10.383
+ four_center_derivatives_kp           2  8.0   10.347   10.347   10.350   10.350
+ dbcsr_iterator_start            362271  9.6    5.803    5.803    5.866    5.866
+ admm_update_ks_atom                152  7.6    0.038    0.038    5.521    5.521
+ cp_dbcsr_alloc_block_from_nbl   309341  8.2    4.589    4.589    4.923    4.923
+ admm_mo_merge_ks_matrix            152  7.6    0.000    0.000    4.054    4.054
+ merge_ks_matrix_none_kp            152  8.6    1.550    1.550    4.054    4.054
+ dbcsr_iterator_stop             362271  9.6    3.508    3.508    3.539    3.539
+ hfx_admm_init                      152  7.6    0.314    0.314    3.005    3.005
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 2
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 10:36:21.845
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-11 02:21:41.589
  ***** ** ***  *** **   PROGRAM RAN ON                                     linux
  **    ****   ******    PROGRAM RAN BY                                      root
- ***** **    ** ** **   PROGRAM PROCESS ID                               1796814
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1560556
   **** **  *******  **  PROGRAM STOPPED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
                                            w

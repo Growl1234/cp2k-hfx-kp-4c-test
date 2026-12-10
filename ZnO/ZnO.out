@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 20:39:57.030
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-11 01:42:54.768
  ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
  **    ****   ******    PROGRAM STARTED BY                                  root
- ***** **    ** ** **   PROGRAM PROCESS ID                               3859205
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1319794
   **** **  *******  **  PROGRAM STARTED IN    /root/CP2K/exp7/test-hfx-kp-4c/ZnO
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -30,7 +30,7 @@
  CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
  CP2K|            blite libvori libbqb hdf5 trexio libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-10 19:36:33
+ CP2K| Program compiled at                                   2026-12-11 00:48:49
  CP2K| Program compiled on                                                 linux
  CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
  CP2K| Program compiled for                                               x86_64
@@ -68,13 +68,13 @@
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal             32303816      32303816      32303816      32303816
- MEMORY| MemFree              25032792      25032792      25032792      25032792
- MEMORY| Buffers                119524        119524        119524        119524
- MEMORY| Cached                3438160       3438160       3438160       3438160
- MEMORY| Slab                   631204        631204        631204        631204
- MEMORY| SReclaimable           307388        307388        307388        307388
- MEMORY| MemLikelyFree        27995032      27995032      27995032      27995032
+ MEMORY| MemTotal             32303768      32303768      32303768      32303768
+ MEMORY| MemFree              28571176      28571176      28571176      28571176
+ MEMORY| Buffers                 36680         36680         36680         36680
+ MEMORY| Cached                 981612        981612        981612        981612
+ MEMORY| Slab                   307924        307924        307924        307924
+ MEMORY| SReclaimable            76644         76644         76644         76644
+ MEMORY| MemLikelyFree        29190760      29190760      29190760      29190760
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   F
@@ -167,31 +167,31 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1113
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1104
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       32000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        971
   HFX_MEM_INFO| Number of density matrix images:                             993
   HFX_MEM_INFO| Number of retained atom-pair images:                        2036
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:         149813718304
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                     24204040314
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                  2843510568
-  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:          21360529746
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:         140470289778
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                     23831631406
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                  2801523524
+  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:          21030107882
   HFX_MEM_INFO| ERI storage mode:                                PARTIAL IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                      31774.282
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                  31774.282
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                   23976
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                      31775.292
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                  31775.292
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                   23756
 
-     1 NoMix/Diag. 0.40E+00   74.4     0.06695851      -152.2082483498 -1.52E+02
-     2 Broy./Diag. 0.40E+00   59.9     0.01480278      -152.6174053243 -4.09E-01
-     3 Broy./Diag. 0.40E+00   60.2     0.01046252      -152.3097218518  3.08E-01
-     4 Broy./Diag. 0.40E+00   60.6     0.00280955      -152.2167843268  9.29E-02
-     5 Broy./Diag. 0.40E+00   60.3     0.00061522      -152.2308316421 -1.40E-02
-     6 Broy./Diag. 0.40E+00   60.7     0.00088433      -152.2223935717  8.44E-03
-     7 Broy./Diag. 0.40E+00   60.3     0.00009638      -152.2128368779  9.56E-03
-     8 Broy./Diag. 0.40E+00   60.3     0.00002249      -152.2121973014  6.40E-04
-     9 Broy./Diag. 0.40E+00   60.6     0.00003211      -152.2125516168 -3.54E-04
-    10 Broy./Diag. 0.40E+00   60.4     0.00001700      -152.2131181822 -5.67E-04
-    11 Broy./Diag. 0.40E+00   60.6     0.00000438      -152.2132139986 -9.58E-05
+     1 NoMix/Diag. 0.40E+00   67.2     0.06698367      -152.2082456261 -1.52E+02
+     2 Broy./Diag. 0.40E+00   53.5     0.01480267      -152.6173665330 -4.09E-01
+     3 Broy./Diag. 0.40E+00   54.0     0.01046268      -152.3097191252  3.08E-01
+     4 Broy./Diag. 0.40E+00   54.5     0.00281111      -152.2167971266  9.29E-02
+     5 Broy./Diag. 0.40E+00   54.6     0.00061538      -152.2308406119 -1.40E-02
+     6 Broy./Diag. 0.40E+00   54.5     0.00088439      -152.2223865393  8.45E-03
+     7 Broy./Diag. 0.40E+00   54.6     0.00009625      -152.2128338223  9.55E-03
+     8 Broy./Diag. 0.40E+00   54.8     0.00002249      -152.2121971661  6.37E-04
+     9 Broy./Diag. 0.40E+00   54.7     0.00003204      -152.2125505950 -3.53E-04
+    10 Broy./Diag. 0.40E+00   54.9     0.00001700      -152.2131157874 -5.65E-04
+    11 Broy./Diag. 0.40E+00   54.9     0.00000437      -152.2132119498 -9.62E-05
 
   *** SCF run converged in    11 steps ***
 
@@ -203,14 +203,14 @@
 
   Overlap energy of the core charge distribution:               0.00000000648621
   Self energy of the core charge distribution:               -242.35300245383482
-  Core Hamiltonian energy:                                     74.57598992460638
-  Hartree energy:                                              39.69334006876744
-  Exchange-correlation energy:                                -19.31952805885713
-  Hartree-Fock Exchange energy:                                -4.81001348578774
+  Core Hamiltonian energy:                                     74.57600241140788
+  Hartree energy:                                              39.69333288955483
+  Exchange-correlation energy:                                -19.31953147076193
+  Hartree-Fock Exchange energy:                                -4.81001333263141
 
-  Total energy:                                              -152.21321399861964
+  Total energy:                                              -152.21321194977924
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -152.213213998619636
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -152.213211949779236
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -264,33 +264,33 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                            395     0.000     0.000     0.039     0.039
- 3d_local                           379     0.000     0.000     0.039     0.039
- 3d_l_fw_i_60_40_40                 112     0.018     0.018     0.018     0.018
+ library                            395     0.000     0.000     0.035     0.035
+ 3d_local                           379     0.000     0.000     0.033     0.033
+ 3d_l_fw_i_60_40_40                 112     0.013     0.013     0.013     0.013
  3d_l_bw_i_60_40_40                 132     0.011     0.011     0.011     0.011
  3d_l_bw_i_12_8_8                    22     0.003     0.003     0.003     0.003
  3d_l_fw_i_12_8_8                    23     0.002     0.002     0.002     0.002
- 3d_l_fw_i_36_24_24                  23     0.001     0.001     0.001     0.001
+ register_3d_local                   16     0.000     0.000     0.002     0.002
+ register_3d_l_fw_i_12_8_8            1     0.002     0.002     0.002     0.002
  3d_l_bw_i_36_24_24                  22     0.001     0.001     0.001     0.001
+ 3d_l_fw_i_36_24_24                  23     0.001     0.001     0.001     0.001
  3d_l_fw_i_20_15_15                  23     0.001     0.001     0.001     0.001
  3d_l_bw_i_20_15_15                  22     0.001     0.001     0.001     0.001
- register_3d_local                   16     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_60_40_40          1     0.000     0.000     0.000     0.000
- register_3d_l_fw_i_12_8_8            1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_36_24_24          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_36_24_24          1     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_36_24_24          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_36_24_24          1     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_60_40_40          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_60_40_40          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_20_15_15          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_36_24_24          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_60_40_40          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_36_24_24          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_60_40_40          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_60_40_40          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_36_24_24          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_20_15_15          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_20_15_15          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_20_15_15          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_12_8_8            1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_12_8_8            1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_12_8_8            1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_12_8_8            1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -302,7 +302,7 @@
  Host                                                  8          28          28
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                               24154
+ MEMORY| Estimated peak process memory [MiB]                               23993
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -451,22 +451,22 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.445    0.445  679.417  679.417
- qs_energies                          1  2.0    0.001    0.001  678.910  678.910
- scf_env_do_scf                       1  3.0    0.000    0.000  678.349  678.349
- scf_env_do_scf_inner_loop           11  4.0    0.004    0.004  678.349  678.349
- qs_ks_update_qs_env                 11  5.0    0.000    0.000  676.387  676.387
- rebuild_ks_matrix                   11  6.0    0.000    0.000  676.180  676.180
- qs_ks_build_kohn_sham_matrix        11  7.0    0.004    0.004  676.180  676.180
- hfx_ks_matrix_kp                    11  8.0    0.010    0.010  663.178  663.178
- four_center_exchange_kp             11  9.0  662.273  662.273  662.305  662.305
+ CP2K                                 1  1.0    0.153    0.153  612.988  612.988
+ qs_energies                          1  2.0    0.001    0.001  612.780  612.780
+ scf_env_do_scf                       1  3.0    0.000    0.000  612.198  612.198
+ scf_env_do_scf_inner_loop           11  4.0    0.003    0.003  612.198  612.198
+ qs_ks_update_qs_env                 11  5.0    0.000    0.000  610.339  610.339
+ rebuild_ks_matrix                   11  6.0    0.000    0.000  610.126  610.126
+ qs_ks_build_kohn_sham_matrix        11  7.0    0.004    0.004  610.126  610.126
+ hfx_ks_matrix_kp                    11  8.0    0.009    0.009  595.646  595.646
+ four_center_exchange_kp             11  9.0  594.799  594.799  594.802  594.802
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 20:51:16.884
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-11 01:53:08.352
  ***** ** ***  *** **   PROGRAM RAN ON                                     linux
  **    ****   ******    PROGRAM RAN BY                                      root
- ***** **    ** ** **   PROGRAM PROCESS ID                               3859205
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1319794
   **** **  *******  **  PROGRAM STOPPED IN    /root/CP2K/exp7/test-hfx-kp-4c/ZnO
