@@ -2,7 +2,7 @@
 &GLOBAL
   PROJECT MnO2-hse
   PRINT_LEVEL LOW
-  RUN_TYPE ENERGY_FORCE
+  RUN_TYPE ENERGY
   &FM
     TYPE_OF_MATRIX_MULTIPLICATION SCALAPACK
   &END FM
@@ -24,29 +24,29 @@
     &END COORD
     &KIND Mn
       ELEMENT Mn
-      BASIS_SET DZVP-MOLOPT-SR-GTH-q15
+      BASIS_SET TZVP-MOLOPT-PBE0-GTH-q15
       BASIS_SET AUX_FIT admm-dzp-q15
-      POTENTIAL GTH-PBE
+      POTENTIAL GTH-PBE0
       MAGNETIZATION 3.00
     &END KIND
     &KIND O
       ELEMENT O
-      BASIS_SET DZVP-MOLOPT-SR-GTH-q6
+      BASIS_SET TZVP-MOLOPT-PBE0-GTH-q6
       BASIS_SET AUX_FIT admm-dzp-q6
-      POTENTIAL GTH-PBE
+      POTENTIAL GTH-PBE0
     &END KIND
   &END SUBSYS
 
   &DFT
-    BASIS_SET_FILE_NAME  BASIS_MOLOPT
+    BASIS_SET_FILE_NAME  BASIS_MOLOPT_UZH
     BASIS_SET_FILE_NAME  BASIS_ADMM_UZH
-    POTENTIAL_FILE_NAME  POTENTIAL
+    POTENTIAL_FILE_NAME  POTENTIAL_UZH
     WFN_RESTART_FILE_NAME MnO2-pbe-RESTART.kp
     CHARGE    0 #Net charge
     MULTIPLICITY    4 #Spin multiplicity
     UKS
     &KPOINTS
-      SCHEME MONKHORST-PACK  8  8  6
+      SCHEME MONKHORST-PACK 12 12  8
     &END KPOINTS
     &QS
       EPS_DEFAULT 1.0E-12 #Set all EPS_xxx to values such that the energy will be correct up to this value
@@ -83,7 +83,7 @@
         &INTERACTION_POTENTIAL
           POTENTIAL_TYPE SHORTRANGE
           OMEGA 0.11
-          CUTOFF_RADIUS 6.0 #Cutoff radius (Angstrom) for 1/r Coulomb operator
+          CUTOFF_RADIUS 8.0 #Cutoff radius (Angstrom) for 1/r Coulomb operator
         &END INTERACTION_POTENTIAL
         &MEMORY
           MAX_MEMORY 32000 #Memory(MB) per MPI process for calculating HF exchange
@@ -96,6 +96,7 @@
       REL_CUTOFF  55
     &END MGRID
     &SCF
+      ADDED_MOS 30 30
       MAX_SCF 128
       EPS_SCF 1.0E-06 #Convergence threshold of density matrix of inner SCF
       SCF_GUESS RESTART #Use wavefunction from WFN_RESTART_FILE_NAME file as initial guess
@@ -122,9 +123,4 @@
       &END TREXIO
     &END PRINT
   &END DFT
-  STRESS_TENSOR ANALYTICAL
-  &PRINT
-    &STRESS_TENSOR
-    &END STRESS_TENSOR
-  &END PRINT
 &END FORCE_EVAL
