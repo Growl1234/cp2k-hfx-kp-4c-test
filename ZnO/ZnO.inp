@@ -76,7 +76,7 @@
           CUTOFF_RADIUS 6.0 #Cutoff radius (Angstrom) for 1/r Coulomb operator
         &END INTERACTION_POTENTIAL
         &MEMORY
-          MAX_MEMORY 30000 #Memory(MB) per MPI process for calculating HF exchange
+          MAX_MEMORY 32000 #Memory(MB) per MPI process for calculating HF exchange
           EPS_STORAGE_SCALING 0.1
         &END MEMORY
       &END HF

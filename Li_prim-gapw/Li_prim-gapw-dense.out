@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 02:47:26.592
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-10 20:14:00.008
  ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
  **    ****   ******    PROGRAM STARTED BY                                  root
- ***** **    ** ** **   PROGRAM PROCESS ID                                911121
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3492637
   **** **  *******  **  PROGRAM STARTED IN /root/CP2K/exp7/test-hfx-kp-4c/Li_pri
                                            m-gapw
 
@@ -31,7 +31,7 @@
  CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
  CP2K|            blite libvori libbqb hdf5 trexio libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-10 01:44:14
+ CP2K| Program compiled at                                   2026-12-10 19:36:33
  CP2K| Program compiled on                                                 linux
  CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
  CP2K| Program compiled for                                               x86_64
@@ -70,12 +70,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal             32303816      32303816      32303816      32303816
- MEMORY| MemFree              22021184      22021184      22021184      22021184
- MEMORY| Buffers                178204        178204        178204        178204
- MEMORY| Cached                3707368       3707368       3707368       3707368
- MEMORY| Slab                   537832        537832        537832        537832
- MEMORY| SReclaimable           246800        246800        246800        246800
- MEMORY| MemLikelyFree        25331728      25331728      25331728      25331728
+ MEMORY| MemFree              23512500      23512500      23512500      23512500
+ MEMORY| Buffers                 72116         72116         72116         72116
+ MEMORY| Cached                4879600       4879600       4879600       4879600
+ MEMORY| Slab                   654488        654488        654488        654488
+ MEMORY| SReclaimable           328040        328040        328040        328040
+ MEMORY| MemLikelyFree        27817344      27817344      27817344      27817344
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   F
@@ -103,11 +103,11 @@
  **                                                                           **
  *******************************************************************************
 
- *** WARNING in qs_environment.F:2405 :: More ADDED_MOs requested for beta ***
+ *** WARNING in qs_environment.F:2407 :: More ADDED_MOs requested for beta ***
  *** spin than available.                                                  ***
 
 
- *** WARNING in qs_environment.F:2424 :: More added MOs requested than     ***
+ *** WARNING in qs_environment.F:2426 :: More added MOs requested than     ***
  *** available. The full set of unoccupied MOs will be used. Use           ***
  *** 'ADDED_MOS -1' to always use all available MOs and to get rid of this ***
  *** warning.                                                              ***
@@ -190,22 +190,22 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     762
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     672
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        881
   HFX_MEM_INFO| Number of density matrix images:                             869
   HFX_MEM_INFO| Number of retained atom-pair images:                         113
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            167946710
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:             93632814
   HFX_MEM_INFO| Number of sph. ERI's calculated:                        21872592
   HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    21872592
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
   HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        349.263
   HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    349.263
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                     966
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                     881
 
      1 NoMix/Diag. 0.40E+00    3.3     0.00783271        -7.5179887138 -7.52E+00
-     2 Broy./Diag. 0.40E+00    1.4     0.00054291        -7.5160355564  1.95E-03
+     2 Broy./Diag. 0.40E+00    1.3     0.00054291        -7.5160355564  1.95E-03
      3 Broy./Diag. 0.40E+00    1.4     0.00003765        -7.5178721780 -1.84E-03
      4 Broy./Diag. 0.40E+00    1.4     0.00000253        -7.5180031950 -1.31E-04
 
@@ -238,7 +238,7 @@
   Integrated absolute spin density:                                 0.0000090726
   Ideal and single determinant S**2 :                    0.000000      -0.495591
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]             -7.518003195027199
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]             -7.518003195027200
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -287,30 +287,30 @@
  library                            296     0.000     0.000     0.014     0.014
  3d_local                           280     0.000     0.000     0.013     0.013
  3d_l_fw_i_36_36_36                  86     0.007     0.007     0.007     0.007
- 3d_l_bw_i_36_36_36                  92     0.004     0.004     0.004     0.004
+ 3d_l_bw_i_36_36_36                  92     0.005     0.005     0.005     0.005
  3d_l_fw_i_20_20_20                  18     0.001     0.001     0.001     0.001
  3d_l_bw_i_20_20_20                  16     0.001     0.001     0.001     0.001
  register_3d_local                   16     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_36_36_36          1     0.000     0.000     0.000     0.000
  3d_l_fw_i_12_12_12                  18     0.000     0.000     0.000     0.000
  3d_l_bw_i_12_12_12                  16     0.000     0.000     0.000     0.000
- 3d_l_bw_i_8_8_8                     16     0.000     0.000     0.000     0.000
  3d_l_fw_i_8_8_8                     18     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_20_20_20          1     0.000     0.000     0.000     0.000
+ 3d_l_bw_i_8_8_8                     16     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_36_36_36          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_36_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_20_20_20          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_20_20_20          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_36_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_36_36_36          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_20_20_20          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_12_12_12          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_8_8_8             1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_12_12_12          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_8_8_8             1     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_12_12_12          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_8_8_8             1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_8_8_8             1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_12_12_12          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_8_8_8             1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_12_12_12          1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -322,7 +322,7 @@
  Host                                                 11           1           1
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                1274
+ MEMORY| Estimated peak process memory [MiB]                                1190
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -448,47 +448,47 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.037    0.037    8.160    8.160
- qs_energies                          1  2.0    0.002    0.002    7.982    7.982
- scf_env_do_scf                       1  3.0    0.000    0.000    7.421    7.421
- scf_env_do_scf_inner_loop            4  4.0    0.002    0.002    7.421    7.421
- qs_ks_update_qs_env                  4  5.0    0.000    0.000    6.724    6.724
- rebuild_ks_matrix                    4  6.0    0.000    0.000    6.602    6.602
- qs_ks_build_kohn_sham_matrix         4  7.0    0.002    0.002    6.602    6.602
- admm_mo_merge_ks_matrix              4  8.0    0.000    0.000    3.251    3.251
- merge_ks_matrix_none_kp              4  9.0    2.354    2.354    3.251    3.251
- hfx_ks_matrix_kp                     4  8.0    0.007    0.007    1.049    1.049
- dbcsr_add_d                      41712  9.2    0.014    0.014    0.953    0.953
- dbcsr_add_anytype                41712 10.2    0.036    0.036    0.939    0.939
- dbcsr_scale_anytype              41712 11.2    0.202    0.202    0.903    0.903
- admm_mo_calc_rho_aux_kp              4  8.0    0.432    0.432    0.849    0.849
- hfx_admm_init                        4  8.0    0.367    0.367    0.798    0.798
- rskp_transform_prepare               8  9.2    0.733    0.733    0.737    0.737
- four_center_exchange_kp              4  9.0    0.539    0.539    0.564    0.564
- dbcsr_iterator_start             36134  9.8    0.511    0.511    0.517    0.517
- parallel_gemm_cfm               418500  9.4    0.101    0.101    0.484    0.484
- admm_update_ks_atom                  4  8.0    0.004    0.004    0.480    0.480
- qs_scf_new_mos_kp                    4  5.0    0.000    0.000    0.475    0.475
- do_general_diag_kp                   4  6.0    0.063    0.063    0.475    0.475
- parallel_gemm_cfm_gemm          418500 10.4    0.101    0.101    0.383    0.383
- scf_post_calculation_gpw             1  3.0    0.000    0.000    0.369    0.369
- write_available_results              1  4.0    0.000    0.000    0.369    0.369
- write_mo_dependent_results           1  5.0    0.000    0.000    0.369    0.369
- compute_s_square_kp                  1  6.0    0.213    0.213    0.368    0.368
+ CP2K                                 1  1.0    0.037    0.037    8.151    8.151
+ qs_energies                          1  2.0    0.002    0.002    8.001    8.001
+ scf_env_do_scf                       1  3.0    0.000    0.000    7.406    7.406
+ scf_env_do_scf_inner_loop            4  4.0    0.002    0.002    7.406    7.406
+ qs_ks_update_qs_env                  4  5.0    0.000    0.000    6.707    6.707
+ rebuild_ks_matrix                    4  6.0    0.000    0.000    6.599    6.599
+ qs_ks_build_kohn_sham_matrix         4  7.0    0.002    0.002    6.599    6.599
+ admm_mo_merge_ks_matrix              4  8.0    0.000    0.000    3.254    3.254
+ merge_ks_matrix_none_kp              4  9.0    2.358    2.358    3.254    3.254
+ hfx_ks_matrix_kp                     4  8.0    0.007    0.007    1.005    1.005
+ dbcsr_add_d                      41712  9.2    0.014    0.014    0.975    0.975
+ dbcsr_add_anytype                41712 10.2    0.037    0.037    0.961    0.961
+ dbcsr_scale_anytype              41712 11.2    0.210    0.210    0.923    0.923
+ hfx_admm_init                        4  8.0    0.417    0.417    0.837    0.837
+ admm_mo_calc_rho_aux_kp              4  8.0    0.431    0.431    0.836    0.836
+ rskp_transform_prepare               8  9.2    0.739    0.739    0.743    0.743
+ dbcsr_iterator_start             36134  9.8    0.513    0.513    0.519    0.519
+ four_center_exchange_kp              4  9.0    0.509    0.509    0.510    0.510
+ admm_update_ks_atom                  4  8.0    0.004    0.004    0.490    0.490
+ qs_scf_new_mos_kp                    4  5.0    0.000    0.000    0.480    0.480
+ do_general_diag_kp                   4  6.0    0.070    0.070    0.480    0.480
+ parallel_gemm_cfm               418500  9.4    0.101    0.101    0.477    0.477
+ scf_post_calculation_gpw             1  3.0    0.000    0.000    0.395    0.395
+ write_available_results              1  4.0    0.000    0.000    0.395    0.395
+ write_mo_dependent_results           1  5.0    0.000    0.000    0.395    0.395
+ compute_s_square_kp                  1  6.0    0.236    0.236    0.395    0.395
+ parallel_gemm_cfm_gemm          418500 10.4    0.101    0.101    0.376    0.376
  dbcsr_iterator_stop              36134  9.8    0.312    0.312    0.315    0.315
- cp_dbcsr_alloc_block_from_nbl    26951  8.4    0.275    0.275    0.301    0.301
- cp_cfm_gemm                     418500 11.4    0.282    0.282    0.282    0.282
+ cp_dbcsr_alloc_block_from_nbl    26951  8.4    0.282    0.282    0.308    0.308
+ cp_cfm_gemm                     418500 11.4    0.275    0.275    0.275    0.275
  kpoint_set_mo_occupation             4  7.0    0.228    0.228    0.228    0.228
- kpoint_density_transform            12  8.7    0.004    0.004    0.208    0.208
- kpoint_density_transform_batch      12  9.7    0.010    0.010    0.203    0.203
+ kpoint_density_transform            12  8.7    0.004    0.004    0.197    0.197
+ kpoint_density_transform_batch      12  9.7    0.010    0.010    0.193    0.193
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 2
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 02:47:35.177
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-10 20:14:08.530
  ***** ** ***  *** **   PROGRAM RAN ON                                     linux
  **    ****   ******    PROGRAM RAN BY                                      root
- ***** **    ** ** **   PROGRAM PROCESS ID                                911121
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3492637
   **** **  *******  **  PROGRAM STOPPED IN /root/CP2K/exp7/test-hfx-kp-4c/Li_pri
                                            m-gapw
