@@ -1,7 +1,7 @@
  # Version information for this restart file 
- # current date 2026-12-11 02:22:25.387
+ # current date 2026-12-15 00:17:50.613
  # current working dir /root/CP2K/exp7/test-hfx-kp-4c/Li-gapw/cell_opt
- # Program compiled at                                       2026-12-11 02:15:28
+ # Program compiled at                                       2026-12-15 00:17:09
  # Program compiled on                                                     linux
  # Program compiled for                                                   x86_64
  # Source code revision number                                           unknown
@@ -98,6 +98,7 @@
          &END HF_INFO
          &SCREENING
            EPS_SCHWARZ  9.9999999999999995E-007
+           EPS_SCHWARZ_FORCES  9.9999999999999995E-007
            SCREEN_ON_INITIAL_P F
          &END SCREENING
          &INTERACTION_POTENTIAL
@@ -120,15 +121,15 @@
    &END DFT
    &SUBSYS
      &CELL
-       A  3.2318630264376735E+000  0.0000000000000000E+000  0.0000000000000000E+000
-       B  4.1777991840792781E-014  3.2318630264376647E+000  0.0000000000000000E+000
-       C  4.7860871427601251E-014  3.3631056382539457E-014  3.2318630264376971E+000
+       A  3.2462392952380568E+000  0.0000000000000000E+000  0.0000000000000000E+000
+       B  4.0186201589482249E-014  3.2462392952380363E+000  0.0000000000000000E+000
+       C  2.5152718910379000E-014  1.8023350689883617E-014  3.2462392952380137E+000
        PERIODIC XYZ
        MULTIPLE_UNIT_CELL 1 1 1
      &END CELL
      &COORD
-       Li -9.8877623499409688E-010 -9.8878828380244923E-010 -9.8883295639207447E-010
-       Li  1.6159315099142242E+000  1.6159315099140219E+000  1.6159315099141460E+000
+       Li  1.5058847851485311E-009  1.5059755614546640E-009  1.5058948455471651E-009
+       Li  1.6231196530614855E+000  1.6231196530613454E+000  1.6231196530612644E+000
      &END COORD
      &KIND "Li"
        BASIS_SET "pob-DZVP-rev2"
@@ -145,6 +146,8 @@
      &TOPOLOGY
        NUMBER_OF_ATOMS 2
        MULTIPLE_UNIT_CELL 1 1 1
+       &CENTER_COORDINATES F
+       &END CENTER_COORDINATES
      &END TOPOLOGY
    &END SUBSYS
    &PRINT

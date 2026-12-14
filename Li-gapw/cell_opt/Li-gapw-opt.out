@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-11 02:22:08.090
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-15 00:17:29.151
  ***** ** ***  *** **   PROGRAM STARTED ON                                 linux
  **    ****   ******    PROGRAM STARTED BY                                  root
- ***** **    ** ** **   PROGRAM PROCESS ID                               1576199
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2212618
   **** **  *******  **  PROGRAM STARTED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
                                            w/cell_opt
 
@@ -31,7 +31,7 @@
  CP2K|            08 cosma libxs libxsmm spglib mkl libdftd4 s_dftd3 mctc-lib tb
  CP2K|            blite libvori libbqb hdf5 trexio libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-11 02:15:28
+ CP2K| Program compiled at                                   2026-12-15 00:17:09
  CP2K| Program compiled on                                                 linux
  CP2K| Program compiled with      GCC version 14.4.1 20260724 (Red Hat 14.4.1-5)
  CP2K| Program compiled for                                               x86_64
@@ -69,13 +69,13 @@
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal             32303768      32303768      32303768      32303768
- MEMORY| MemFree              23665924      23665924      23665924      23665924
- MEMORY| Buffers                297456        297456        297456        297456
- MEMORY| Cached                5142512       5142512       5142512       5142512
- MEMORY| Slab                   465516        465516        465516        465516
- MEMORY| SReclaimable           226248        226248        226248        226248
- MEMORY| MemLikelyFree        28787684      28787684      28787684      28787684
+ MEMORY| MemTotal             32303776      32303776      32303776      32303776
+ MEMORY| MemFree              12156352      12156352      12156352      12156352
+ MEMORY| Buffers                984248        984248        984248        984248
+ MEMORY| Cached                8978356       8978356       8978356       8978356
+ MEMORY| Slab                   810752        810752        810752        810752
+ MEMORY| SReclaimable           479732        479732        479732        479732
+ MEMORY| MemLikelyFree        21938140      21938140      21938140      21938140
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   F
@@ -149,6 +149,7 @@
   HFX_INFO| Interaction Potential:                                     TRUNCATED
   HFX_INFO| Cutoff Radius [angstrom]:                               6.0000000000
   HFX_INFO| EPS_SCHWARZ:                                                 1.0E-06
+  HFX_INFO| EPS_SCHWARZ_FORCES:                                          1.0E-06
 
 
  CELL_OPT| Pressure tolerance [bar]:                                       100.0
@@ -194,7 +195,7 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     336
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     337
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        461
   HFX_MEM_INFO| Number of density matrix images:                             495
@@ -206,7 +207,7 @@
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
   HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        702.025
   HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    702.025
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                     907
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                     897
 
      1 NoMix/Diag. 0.40E+00    1.0     2.62277333       -12.5331348588 -1.25E+01
      2 Broy./Diag. 0.40E+00    0.2     0.31651376       -14.1905154120 -1.66E+00
@@ -236,29 +237,29 @@
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.59548645969105
-  Hartree energy:                                               3.08717452153614
-  Exchange-correlation energy:                                 -1.66685133073314
-  Hartree-Fock Exchange energy:                                -0.89346817163097
+  Core Hamiltonian energy:                                      0.59548645968991
+  Hartree energy:                                               3.08717452154476
+  Exchange-correlation energy:                                 -1.66685133072951
+  Hartree-Fock Exchange energy:                                -0.89346817163074
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16447209171050
-  GAPW| local Eh = 1 center integrals:                         -2.26770151134080
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16447209170986
+  GAPW| local Eh = 1 center integrals:                         -2.26770151134192
 
-  Total energy:                                               -15.00409775401273
+  Total energy:                                               -15.00409775400188
 
  ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.004097808827106
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x       -9.83162453591E+04   6.67227346550E-07   6.67442219759E-07
- STRESS|      y        6.67227346550E-07  -9.83162453591E+04   6.67479686930E-07
- STRESS|      z        6.67442219759E-07   6.67479686930E-07  -9.83162453591E+04
- STRESS| 1/3 Trace                                            -9.83162453591E+04
- STRESS| Determinant                                          -9.50333096186E+14
+ STRESS|      x       -8.96900311565E+04   6.82664207038E-07   6.82672007362E-07
+ STRESS|      y        6.82664207038E-07  -8.96900311565E+04   6.82599908157E-07
+ STRESS|      z        6.82672007362E-07   6.82599908157E-07  -8.96900311565E+04
+ STRESS| 1/3 Trace                                            -8.96900311565E+04
+ STRESS| Determinant                                          -7.21493669105E+14
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -9.83162453591E+04  -9.83162453591E+04  -9.83162453591E+04
+ STRESS| Eigenvalues  -8.96900311565E+04  -8.96900311565E+04  -8.96900311565E+04
  STRESS|      x           0.000000000000      1.000000000000      0.000000000000
  STRESS|      y           1.000000000000      0.000000000000      0.000000000000
  STRESS|      z           0.000000000000      0.000000000000      1.000000000000
@@ -267,19 +268,19 @@
  OPT| Step number                                                              0
  OPT| Optimization method                                                   BFGS
  OPT| Total energy [hartree]                                      -15.0040978088
- OPT| Internal pressure [bar]                                  -98316.2453591087
- OPT| Used time [s]                                                        4.191
+ OPT| Internal pressure [bar]                                  -89690.0311564844
+ OPT| Used time [s]                                                        4.691
  OPT| **************************************************************************
- OPT| Estimated peak process memory [MiB]                                   1013
+ OPT| Estimated peak process memory [MiB]                                   1006
 
  --------------------------
  OPTIMIZATION STEP:      1
  --------------------------
 
- CELL| Volume [angstrom^3]:                                            42.264341
- CELL| Vector a [angstrom]:       3.483     0.000     0.000   |a| =     3.483304
- CELL| Vector b [angstrom]:       0.000     3.483     0.000   |b| =     3.483304
- CELL| Vector c [angstrom]:       0.000     0.000     3.483   |c| =     3.483304
+ CELL| Volume [angstrom^3]:                                            42.288924
+ CELL| Vector a [angstrom]:       3.484     0.000     0.000   |a| =     3.483979
+ CELL| Vector b [angstrom]:       0.000     3.484     0.000   |b| =     3.483979
+ CELL| Vector c [angstrom]:       0.000     0.000     3.484   |c| =     3.483979
  CELL| Angle (b,c), alpha [degree]:                                    90.000000
  CELL| Angle (a,c), beta  [degree]:                                    90.000000
  CELL| Angle (a,b), gamma [degree]:                                    90.000000
@@ -301,231 +302,231 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     951
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                     987
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        461
   HFX_MEM_INFO| Number of density matrix images:                             507
   HFX_MEM_INFO| Number of retained atom-pair images:                         226
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            181648890
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        43707164
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    43707164
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            181350218
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        43657364
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    43657364
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        720.364
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    720.364
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1151
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        709.506
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    709.506
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1154
 
-     1 Broy./Diag. 0.40E+00    0.9     0.00131331       -15.0046663467 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00004659       -15.0046357555  3.06E-05
-     3 Broy./Diag. 0.40E+00    0.2     0.00000580       -15.0046602836 -2.45E-05
-     4 Broy./Diag. 0.40E+00    0.2     0.00000016       -15.0046625202 -2.24E-06
+     1 Broy./Diag. 0.40E+00    0.9     0.00119939       -15.0046171939 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00004261       -15.0045891666  2.80E-05
+     3 Broy./Diag. 0.40E+00    0.2     0.00000531       -15.0046116201 -2.25E-05
+     4 Broy./Diag. 0.40E+00    0.2     0.00000015       -15.0046136567 -2.04E-06
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.8811211300        1.1188788700
+  Electronic density on regular grids:         -4.8811271890        1.1188728110
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.4409111546       -4.3220340521
-  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999982325
-  Total charge density (r-space):               0.0000017675
-  Total Rho_soft + Rho0_soft (g-space):         0.0000017126
+  Hard and soft densities (Lebedev):           -5.4408144239       -4.3219432276
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999983853
+  Total charge density (r-space):               0.0000016147
+  Total Rho_soft + Rho0_soft (g-space):         0.0000015602
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.59616343723980
-  Hartree energy:                                               3.08665845138825
-  Exchange-correlation energy:                                 -1.66742128012007
-  Hartree-Fock Exchange energy:                                -0.89366177027414
+  Core Hamiltonian energy:                                      0.59610270415933
+  Hartree energy:                                               3.08670419423794
+  Exchange-correlation energy:                                 -1.66737111349183
+  Hartree-Fock Exchange energy:                                -0.89364468738620
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16455756416430
-  GAPW| local Eh = 1 center integrals:                         -2.26757816448784
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16454998889168
+  GAPW| local Eh = 1 center integrals:                         -2.26758913547694
 
-  Total energy:                                               -15.00466252024283
+  Total energy:                                               -15.00461365667391
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.004666917028615
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.004617668945446
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x       -9.59003356301E+04  -2.01093892014E-09  -7.85246127694E-09
- STRESS|      y       -2.01093892014E-09  -9.59003356301E+04  -6.29122490378E-09
- STRESS|      z       -7.85246127694E-09  -6.29122490378E-09  -9.59003356301E+04
- STRESS| 1/3 Trace                                            -9.59003356301E+04
- STRESS| Determinant                                          -8.81983339212E+14
+ STRESS|      x       -8.74907472469E+04  -4.39035291881E-09  -5.42757977406E-09
+ STRESS|      y       -4.39035291881E-09  -8.74907472469E+04  -9.84906174348E-09
+ STRESS|      z       -5.42757977406E-09  -9.84906174348E-09  -8.74907472469E+04
+ STRESS| 1/3 Trace                                            -8.74907472469E+04
+ STRESS| Determinant                                          -6.69709373301E+14
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -9.59003356301E+04  -9.59003356301E+04  -9.59003356301E+04
+ STRESS| Eigenvalues  -8.74907472469E+04  -8.74907472469E+04  -8.74907472469E+04
+ STRESS|      x           0.000000000000      0.000000000000      1.000000000000
+ STRESS|      y           0.000000000000      1.000000000000      0.000000000000
+ STRESS|      z           1.000000000000      0.000000000000      0.000000000000
+
+ OPT| **************************************************************************
+ OPT| Step number                                                              1
+ OPT| Optimization method                                                   BFGS
+ OPT| Total energy [hartree]                                      -15.0046176689
+ OPT| Internal pressure [bar]                                  -87490.7472469257
+ OPT| Effective energy change [hartree]                            -0.0005198601
+ OPT| Predicted energy change [hartree]                            -0.0002640396
+ OPT| Scaling factor                                                1.0000000000
+ OPT| Step size                                                     0.0132674948
+ OPT| Trust radius                                                  0.3779452266
+ OPT| Decrease in energy                                                     YES
+ OPT| Used time [s]                                                        2.612
+ OPT|
+ OPT| Maximum step size                                             0.0132674948
+ OPT| Convergence limit for maximum step size                       0.0030000000
+ OPT| Maximum step size is converged                                          NO
+ OPT|
+ OPT| RMS step size                                                 0.0066337474
+ OPT| Convergence limit for RMS step size                           0.0015000000
+ OPT| RMS step size is converged                                              NO
+ OPT|
+ OPT| Maximum gradient                                              0.0128901626
+ OPT| Convergence limit for maximum gradient                        0.0004500000
+ OPT| Maximum gradient is converged                                           NO
+ OPT|
+ OPT| RMS gradient                                                  0.0064450813
+ OPT| Convergence limit for RMS gradient                            0.0003000000
+ OPT| RMS gradient is converged                                               NO
+ OPT|
+ OPT| Pressure deviation [bar]                                 -87491.7604969256
+ OPT| Pressure tolerance [bar]                                    100.0000000000
+ OPT| Pressure is converged                                                   NO
+ OPT| **************************************************************************
+ OPT| Estimated peak process memory after this step [MiB]                   1192
+
+ --------------------------
+ OPTIMIZATION STEP:      2
+ --------------------------
+ BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.0284 (threshold 0.2)
+
+ CELL| Volume [angstrom^3]:                                            41.059099
+ CELL| Vector a [angstrom]:       3.450     0.000     0.000   |a| =     3.449873
+ CELL| Vector b [angstrom]:       0.000     3.450     0.000   |b| =     3.449873
+ CELL| Vector c [angstrom]:       0.000     0.000     3.450   |c| =     3.449873
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ Extrapolation method: GEXT_PROJ
+
+ Number of electrons:                                                          6
+ Number of occupied orbitals:                                                  3
+ Number of molecular orbitals:                                                 3
+
+ Number of orbital functions:                                                 12
+ Number of independent orbital functions:                                     12
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1159
+  HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
+  HFX_MEM_INFO| Number of periodic image cells (bra):                        485
+  HFX_MEM_INFO| Number of density matrix images:                             507
+  HFX_MEM_INFO| Number of retained atom-pair images:                         226
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            203415698
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        48319580
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    48319580
+  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
+  HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        782.367
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    782.367
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1285
+
+     1 Broy./Diag. 0.40E+00    0.9     0.00682132       -15.0069142961 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00023082       -15.0067805034  1.34E-04
+     3 Broy./Diag. 0.40E+00    0.2     0.00002775       -15.0068939498 -1.13E-04
+     4 Broy./Diag. 0.40E+00    0.2     0.00000081       -15.0069069769 -1.30E-05
+
+  *** SCF run converged in     4 steps ***
+
+
+  Electronic density on regular grids:         -4.8808108941        1.1191891059
+  Core density on regular grids:                6.0000000000        0.0000000000
+  Hard and soft densities (Lebedev):           -5.4467163896       -4.3275361330
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999911508
+  Total charge density (r-space):               0.0000088492
+  Total Rho_soft + Rho0_soft (g-space):         0.0000088055
+
+  Overlap energy of the core charge distribution:               0.00000000000000
+  Self energy of the core charge distribution:                -12.69426562982452
+  Core Hamiltonian energy:                                      0.59949343333664
+  Hartree energy:                                               3.08428201696417
+  Exchange-correlation energy:                                 -1.66994465894513
+  Hartree-Fock Exchange energy:                                -0.89451914047466
+
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16494688868035
+  GAPW| local Eh = 1 center integrals:                         -2.26700610925695
+
+  Total energy:                                               -15.00690697688079
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.006930372870228
+
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x       -7.64798857398E+04  -5.41764065492E-09  -1.26814754685E-08
+ STRESS|      y       -5.41764065492E-09  -7.64798857398E+04  -1.40571707654E-09
+ STRESS|      z       -1.26814754685E-08  -1.40571707654E-09  -7.64798857398E+04
+ STRESS| 1/3 Trace                                            -7.64798857398E+04
+ STRESS| Determinant                                          -4.47344076805E+14
+
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues  -7.64798857398E+04  -7.64798857398E+04  -7.64798857398E+04
  STRESS|      x           1.000000000000      0.000000000000      0.000000000000
  STRESS|      y           0.000000000000      1.000000000000      0.000000000000
  STRESS|      z           0.000000000000      0.000000000000      1.000000000000
 
  OPT| **************************************************************************
- OPT| Step number                                                              1
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                      -15.0046669170
- OPT| Internal pressure [bar]                                  -95900.3356301402
- OPT| Effective energy change [hartree]                            -0.0005691082
- OPT| Predicted energy change [hartree]                            -0.0003172711
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0145435225
- OPT| Trust radius                                                  0.3779452266
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        2.065
- OPT|
- OPT| Maximum step size                                             0.0145435225
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0072717612
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0141236711
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0070618356
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT|
- OPT| Pressure deviation [bar]                                 -95901.3488801402
- OPT| Pressure tolerance [bar]                                    100.0000000000
- OPT| Pressure is converged                                                   NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                   1187
-
- --------------------------
- OPTIMIZATION STEP:      2
- --------------------------
- BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.0289 (threshold 0.2)
-
- CELL| Volume [angstrom^3]:                                            40.918619
- CELL| Vector a [angstrom]:       3.446     0.000     0.000   |a| =     3.445934
- CELL| Vector b [angstrom]:       0.000     3.446     0.000   |b| =     3.445934
- CELL| Vector c [angstrom]:       0.000     0.000     3.446   |c| =     3.445934
- CELL| Angle (b,c), alpha [degree]:                                    90.000000
- CELL| Angle (a,c), beta  [degree]:                                    90.000000
- CELL| Angle (a,b), gamma [degree]:                                    90.000000
- CELL| Numerically orthorhombic:                                              NO
- CELL| Periodicity                                                           XYZ
-
- Extrapolation method: GEXT_PROJ
-
- Number of electrons:                                                          6
- Number of occupied orbitals:                                                  3
- Number of molecular orbitals:                                                 3
-
- Number of orbital functions:                                                 12
- Number of independent orbital functions:                                     12
-
-
- SCF WAVEFUNCTION OPTIMIZATION
-
-  Step     Update method      Time    Convergence         Total energy    Change
-  ------------------------------------------------------------------------------
-
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1131
-  HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
-  HFX_MEM_INFO| Number of periodic image cells (bra):                        485
-  HFX_MEM_INFO| Number of density matrix images:                             507
-  HFX_MEM_INFO| Number of retained atom-pair images:                         226
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            206482974
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        48950812
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    48950812
-  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
-  HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                        800.734
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                    800.734
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1298
-
-     1 Broy./Diag. 0.40E+00    1.0     0.00607072       -15.0071626750 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00020315       -15.0070450420  1.18E-04
-     3 Broy./Diag. 0.40E+00    0.2     0.00002442       -15.0071424344 -9.74E-05
-     4 Broy./Diag. 0.40E+00    0.2     0.00000074       -15.0071544710 -1.20E-05
-
-  *** SCF run converged in     4 steps ***
-
-
-  Electronic density on regular grids:         -4.8807748763        1.1192251237
-  Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.4475385657       -4.3283212448
-  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999921973
-  Total charge density (r-space):               0.0000078027
-  Total Rho_soft + Rho0_soft (g-space):         0.0000077570
-
-  Overlap energy of the core charge distribution:               0.00000000000000
-  Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.59992674390327
-  Hartree energy:                                               3.08398564062364
-  Exchange-correlation energy:                                 -1.67024880622100
-  Hartree-Fock Exchange energy:                                -0.89462287378520
-
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16499455249274
-  GAPW| local Eh = 1 center integrals:                         -2.26693499319311
-
-  Total energy:                                               -15.00715447098966
-
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.007175621741254
-
- STRESS| Analytical stress tensor [bar]
- STRESS|                        x                   y                   z
- STRESS|      x       -8.38944934109E+04  -6.94941436171E-09  -5.62887757610E-09
- STRESS|      y       -6.94941436171E-09  -8.38944934109E+04  -7.78498097955E-09
- STRESS|      z       -5.62887757610E-09  -7.78498097955E-09  -8.38944934109E+04
- STRESS| 1/3 Trace                                            -8.38944934109E+04
- STRESS| Determinant                                          -5.90473440521E+14
-
- STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
- STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -8.38944934109E+04  -8.38944934109E+04  -8.38944934109E+04
- STRESS|      x           0.000000000000      0.000000000000      1.000000000000
- STRESS|      y           0.000000000000      1.000000000000      0.000000000000
- STRESS|      z           1.000000000000      0.000000000000      0.000000000000
-
- OPT| **************************************************************************
  OPT| Step number                                                              2
  OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                      -15.0071756217
- OPT| Internal pressure [bar]                                  -83894.4934109017
- OPT| Effective energy change [hartree]                            -0.0025087047
- OPT| Predicted energy change [hartree]                            -0.0014960856
+ OPT| Total energy [hartree]                                      -15.0069303729
+ OPT| Internal pressure [bar]                                  -76479.8857397706
+ OPT| Effective energy change [hartree]                            -0.0023127039
+ OPT| Predicted energy change [hartree]                            -0.0012461722
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0706183556
+ OPT| Step size                                                     0.0644508132
  OPT| Trust radius                                                  0.3779452266
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        2.195
+ OPT| Used time [s]                                                        2.737
  OPT|
- OPT| Maximum step size                                             0.0706183556
+ OPT| Maximum step size                                             0.0644508132
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                          NO
  OPT|
- OPT| RMS step size                                                 0.0353091778
+ OPT| RMS step size                                                 0.0322254066
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                              NO
  OPT|
- OPT| Maximum gradient                                              0.0120918522
+ OPT| Maximum gradient                                              0.0110484005
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                           NO
  OPT|
- OPT| RMS gradient                                                  0.0060459261
+ OPT| RMS gradient                                                  0.0055242003
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT|
- OPT| Pressure deviation [bar]                                 -83895.5066609017
+ OPT| Pressure deviation [bar]                                 -76480.8989897706
  OPT| Pressure tolerance [bar]                                    100.0000000000
  OPT| Pressure is converged                                                   NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                   1320
+ OPT| Estimated peak process memory after this step [MiB]                   1303
 
  --------------------------
  OPTIMIZATION STEP:      3
  --------------------------
- BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.1439 (threshold 0.2)
+ BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.1429 (threshold 0.2)
 
- CELL| Volume [angstrom^3]:                                            35.480455
- CELL| Vector a [angstrom]:       3.286     0.000     0.000   |a| =     3.285966
- CELL| Vector b [angstrom]:       0.000     3.286     0.000   |b| =     3.285966
- CELL| Vector c [angstrom]:       0.000     0.000     3.286   |c| =     3.285966
+ CELL| Volume [angstrom^3]:                                            36.058316
+ CELL| Vector a [angstrom]:       3.304     0.000     0.000   |a| =     3.303709
+ CELL| Vector b [angstrom]:       0.000     3.304     0.000   |b| =     3.303709
+ CELL| Vector c [angstrom]:       0.000     0.000     3.304   |c| =     3.303709
  CELL| Angle (b,c), alpha [degree]:                                    90.000000
  CELL| Angle (a,c), beta  [degree]:                                    90.000000
  CELL| Angle (a,b), gamma [degree]:                                    90.000000
@@ -547,108 +548,108 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1156
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1148
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        485
-  HFX_MEM_INFO| Number of density matrix images:                             588
+  HFX_MEM_INFO| Number of density matrix images:                             546
   HFX_MEM_INFO| Number of retained atom-pair images:                         226
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            305924222
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        80090872
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    80090872
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            293477062
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        75608636
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    75608636
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1305.177
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1305.177
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1610
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1205.430
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1205.430
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1536
 
-     1 NoMix/Diag. 0.40E+00    1.3     0.00434337       -15.0130583373 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00019688       -15.0133926170 -3.34E-04
-     3 Broy./Diag. 0.40E+00    0.2     0.00002065       -15.0130947235  2.98E-04
-     4 Broy./Diag. 0.40E+00    0.2     0.00000152       -15.0130650179  2.97E-05
-     5 Broy./Diag. 0.40E+00    0.2     0.00000018       -15.0130646337  3.84E-07
+     1 NoMix/Diag. 0.40E+00    1.3     0.00395759       -15.0127950524 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00018872       -15.0130790497 -2.84E-04
+     3 Broy./Diag. 0.40E+00    0.2     0.00001807       -15.0128238607  2.55E-04
+     4 Broy./Diag. 0.40E+00    0.2     0.00000154       -15.0128002673  2.36E-05
+     5 Broy./Diag. 0.40E+00    0.2     0.00000016       -15.0127999053  3.62E-07
 
   *** SCF run converged in     5 steps ***
 
 
-  Electronic density on regular grids:         -4.8790379330        1.1209620670
+  Electronic density on regular grids:         -4.8792543199        1.1207456801
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5083489201       -4.3873852211
-  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000016320
-  Total charge density (r-space):              -0.0000016320
-  Total Rho_soft + Rho0_soft (g-space):        -0.0000016836
+  Hard and soft densities (Lebedev):           -5.4988159772       -4.3780690956
+  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000012016
+  Total charge density (r-space):              -0.0000012016
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000012443
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.62508994826563
-  Hartree energy:                                               3.06931440744572
-  Exchange-correlation energy:                                 -1.68350510077719
-  Hartree-Fock Exchange energy:                                -0.89907190252027
+  Core Hamiltonian energy:                                      0.62156565740925
+  Hartree energy:                                               3.07120186736809
+  Exchange-correlation energy:                                 -1.68194412920692
+  Hartree-Fock Exchange energy:                                -0.89855169719984
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16725154071862
-  GAPW| local Eh = 1 center integrals:                         -2.26337481558822
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16697036082083
+  GAPW| local Eh = 1 center integrals:                         -2.26383561304871
 
-  Total energy:                                               -15.01306463371748
+  Total energy:                                               -15.01279990532347
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013064770537941
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.012800021990389
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x       -2.35508763726E+04  -5.36504945522E-08   2.06282887481E-08
- STRESS|      y       -5.36504945522E-08  -2.35508763726E+04   4.99653768470E-08
- STRESS|      z        2.06282887481E-08   4.99653768470E-08  -2.35508763726E+04
- STRESS| 1/3 Trace                                            -2.35508763726E+04
- STRESS| Determinant                                          -1.30623470445E+13
+ STRESS|      x       -2.35249439027E+04   4.94840241975E-08   1.31206273348E-07
+ STRESS|      y        4.94840241975E-08  -2.35249439030E+04  -8.50635007765E-08
+ STRESS|      z        1.31206273348E-07  -8.50635007765E-08  -2.35249439029E+04
+ STRESS| 1/3 Trace                                            -2.35249439029E+04
+ STRESS| Determinant                                          -1.30192446916E+13
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues  -2.35508763726E+04  -2.35508763726E+04  -2.35508763726E+04
+ STRESS| Eigenvalues  -2.35249439030E+04  -2.35249439029E+04  -2.35249439027E+04
  STRESS|      x           0.000000000000      0.000000000000      1.000000000000
- STRESS|      y           0.000000000000      1.000000000000      0.000000000000
- STRESS|      z           1.000000000000      0.000000000000      0.000000000000
+ STRESS|      y           1.000000000000      0.000000000000      0.000000000000
+ STRESS|      z           0.000000000000      1.000000000000      0.000000000000
 
  OPT| **************************************************************************
  OPT| Step number                                                              3
  OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                      -15.0130647705
- OPT| Internal pressure [bar]                                  -23550.8763725671
- OPT| Effective energy change [hartree]                            -0.0058891488
- OPT| Predicted energy change [hartree]                            -0.0054829833
+ OPT| Total energy [hartree]                                      -15.0128000220
+ OPT| Internal pressure [bar]                                  -23524.9439028740
+ OPT| Effective energy change [hartree]                            -0.0058696491
+ OPT| Predicted energy change [hartree]                            -0.0045775183
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.3022963044
+ OPT| Step size                                                     0.2762100127
  OPT| Trust radius                                                  0.3779452266
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        2.979
+ OPT| Used time [s]                                                        3.634
  OPT|
- OPT| Maximum step size                                             0.3022963044
+ OPT| Maximum step size                                             0.2762100127
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                          NO
  OPT|
- OPT| RMS step size                                                 0.1511481522
+ OPT| RMS step size                                                 0.1381050063
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                              NO
  OPT|
- OPT| Maximum gradient                                              0.0030866830
+ OPT| Maximum gradient                                              0.0031166718
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                           NO
  OPT|
- OPT| RMS gradient                                                  0.0015433415
+ OPT| RMS gradient                                                  0.0015583359
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT|
- OPT| Pressure deviation [bar]                                 -23551.8896225671
+ OPT| Pressure deviation [bar]                                 -23525.9571528740
  OPT| Pressure tolerance [bar]                                    100.0000000000
  OPT| Pressure is converged                                                   NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                   1672
+ OPT| Estimated peak process memory after this step [MiB]                   1606
 
  --------------------------
  OPTIMIZATION STEP:      4
  --------------------------
 
- CELL| Volume [angstrom^3]:                                            33.733771
- CELL| Vector a [angstrom]:       3.231     0.000     0.000   |a| =     3.231134
- CELL| Vector b [angstrom]:       0.000     3.231     0.000   |b| =     3.231134
- CELL| Vector c [angstrom]:       0.000     0.000     3.231   |c| =     3.231134
+ CELL| Volume [angstrom^3]:                                            34.210253
+ CELL| Vector a [angstrom]:       3.246     0.000     0.000   |a| =     3.246276
+ CELL| Vector b [angstrom]:       0.000     3.246     0.000   |b| =     3.246276
+ CELL| Vector c [angstrom]:       0.000     0.000     3.246   |c| =     3.246276
  CELL| Angle (b,c), alpha [degree]:                                    90.000000
  CELL| Angle (a,c), beta  [degree]:                                    90.000000
  CELL| Angle (a,b), gamma [degree]:                                    90.000000
@@ -670,107 +671,107 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1413
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1396
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        565
   HFX_MEM_INFO| Number of density matrix images:                             603
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            343468852
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        94877660
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    94877660
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            331502236
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        90619236
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    90619236
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1575.124
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1575.124
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1888
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1490.938
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1490.938
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1847
 
-     1 Broy./Diag. 0.40E+00    1.5     0.00051104       -15.0132728028 -1.50E+01
-     2 Broy./Diag. 0.40E+00    0.2     0.00004880       -15.0132924031 -1.96E-05
-     3 Broy./Diag. 0.40E+00    0.2     0.00000398       -15.0132748958  1.75E-05
-     4 Broy./Diag. 0.40E+00    0.2     0.00000034       -15.0132730104  1.89E-06
+     1 Broy./Diag. 0.40E+00    1.4     0.00131621       -15.0133070377 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00004989       -15.0134548862 -1.48E-04
+     3 Broy./Diag. 0.40E+00    0.2     0.00000866       -15.0133225860  1.32E-04
+     4 Broy./Diag. 0.40E+00    0.2     0.00000038       -15.0133080956  1.45E-05
 
   *** SCF run converged in     4 steps ***
 
 
-  Electronic density on regular grids:         -4.8783318210        1.1216681790
+  Electronic density on regular grids:         -4.8785368778        1.1214631222
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5397398994       -4.4180711702
-  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000005501
-  Total charge density (r-space):              -0.0000005501
-  Total Rho_soft + Rho0_soft (g-space):        -0.0000005976
+  Hard and soft densities (Lebedev):           -5.5297416250       -4.4082733629
+  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000051398
+  Total charge density (r-space):              -0.0000051398
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000051836
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.63715036122890
-  Hartree energy:                                               3.06305943781701
-  Exchange-correlation energy:                                 -1.68847853017733
-  Hartree-Fock Exchange energy:                                -0.90072469352209
+  Core Hamiltonian energy:                                      0.63364149357361
+  Hartree energy:                                               3.06485296156504
+  Exchange-correlation energy:                                 -1.68708313089569
+  Hartree-Fock Exchange energy:                                -0.90026155770856
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16816733378395
-  GAPW| local Eh = 1 center integrals:                         -2.26184662218460
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16790673297427
+  GAPW| local Eh = 1 center integrals:                         -2.26228549938281
 
-  Total energy:                                               -15.01327301044658
+  Total energy:                                               -15.01330809564719
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013272928010743
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013307969578074
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x        3.29252277715E+02   3.43038176380E-08   2.04182480954E-07
- STRESS|      y        3.43038176380E-08   3.29252277570E+02  -8.76143082126E-08
- STRESS|      z        2.04182480954E-07  -8.76143082126E-08   3.29252277731E+02
- STRESS| 1/3 Trace                                             3.29252277672E+02
- STRESS| Determinant                                           3.56932721953E+07
+ STRESS|      x       -1.45056804223E+01  -8.08536414197E-08  -3.32295137338E-07
+ STRESS|      y       -8.08536414197E-08  -1.45056803680E+01  -6.22609821132E-08
+ STRESS|      z       -3.32295137338E-07  -6.22609821132E-08  -1.45056803770E+01
+ STRESS| 1/3 Trace                                            -1.45056803891E+01
+ STRESS| Determinant                                          -3.05220930923E+03
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues   3.29252277454E+02   3.29252277631E+02   3.29252277932E+02
- STRESS|      x          -0.537135384067      0.510639507555      0.671366421940
- STRESS|      y           0.606092634791      0.787206074622     -0.113834591101
- STRESS|      z           0.586632165191     -0.345765656772      0.732331081794
+ STRESS| Eigenvalues  -1.45056807591E+01  -1.45056803419E+01  -1.45056800663E+01
+ STRESS|      x           0.709839612022     -0.159733895583     -0.686012250478
+ STRESS|      y           0.250454912499      0.967535645107      0.033869045623
+ STRESS|      z           0.658331270721     -0.195856728372      0.726801265782
 
  OPT| **************************************************************************
  OPT| Step number                                                              4
  OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                      -15.0132729280
- OPT| Internal pressure [bar]                                     329.2522776723
- OPT| Effective energy change [hartree]                            -0.0002081575
- OPT| Predicted energy change [hartree]                            -0.0004797514
+ OPT| Total energy [hartree]                                      -15.0133079696
+ OPT| Internal pressure [bar]                                     -14.5056803891
+ OPT| Effective energy change [hartree]                            -0.0005079476
+ OPT| Predicted energy change [hartree]                            -0.0005073936
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.1036174706
+ OPT| Step size                                                     0.1085332089
  OPT| Trust radius                                                  0.3779452266
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        3.032
+ OPT| Used time [s]                                                        3.926
  OPT|
- OPT| Maximum step size                                             0.1036174706
+ OPT| Maximum step size                                             0.1085332089
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                          NO
  OPT|
- OPT| RMS step size                                                 0.0518087353
+ OPT| RMS step size                                                 0.0542666044
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                              NO
  OPT|
- OPT| Maximum gradient                                              0.0000415949
+ OPT| Maximum gradient                                              0.0000019851
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                          YES
  OPT|
- OPT| RMS gradient                                                  0.0000207975
+ OPT| RMS gradient                                                  0.0000009925
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                              YES
  OPT|
- OPT| Pressure deviation [bar]                                    328.2390276723
+ OPT| Pressure deviation [bar]                                    -15.5189303891
  OPT| Pressure tolerance [bar]                                    100.0000000000
- OPT| Pressure is converged                                                   NO
+ OPT| Pressure is converged                                                  YES
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                   1964
+ OPT| Estimated peak process memory after this step [MiB]                   1861
 
  --------------------------
  OPTIMIZATION STEP:      5
  --------------------------
 
- CELL| Volume [angstrom^3]:                                            33.756611
- CELL| Vector a [angstrom]:       3.232     0.000     0.000   |a| =     3.231863
- CELL| Vector b [angstrom]:       0.000     3.232     0.000   |b| =     3.231863
- CELL| Vector c [angstrom]:       0.000     0.000     3.232   |c| =     3.231863
+ CELL| Volume [angstrom^3]:                                            34.209096
+ CELL| Vector a [angstrom]:       3.246     0.000     0.000   |a| =     3.246239
+ CELL| Vector b [angstrom]:       0.000     3.246     0.000   |b| =     3.246239
+ CELL| Vector c [angstrom]:       0.000     0.000     3.246   |c| =     3.246239
  CELL| Angle (b,c), alpha [degree]:                                    90.000000
  CELL| Angle (a,c), beta  [degree]:                                    90.000000
  CELL| Angle (a,b), gamma [degree]:                                    90.000000
@@ -792,95 +793,96 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1678
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1542
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        565
   HFX_MEM_INFO| Number of density matrix images:                             603
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            343129044
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        94749884
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    94749884
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            331523740
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        90620196
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    90620196
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1545.650
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1545.650
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2056
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1488.897
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1488.897
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    1879
 
-     1 Broy./Diag. 0.40E+00    1.5     0.00000083       -15.0132761775 -1.50E+01
+     1 Broy./Diag. 0.40E+00    1.4     0.00000105       -15.0133078595 -1.50E+01
+     2 Broy./Diag. 0.40E+00    0.2     0.00000006       -15.0133078450  1.45E-08
 
-  *** SCF run converged in     1 steps ***
+  *** SCF run converged in     2 steps ***
 
 
-  Electronic density on regular grids:         -4.8783410400        1.1216589600
+  Electronic density on regular grids:         -4.8785311139        1.1214688861
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5392444004       -4.4175854360
-  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000044
-  Total charge density (r-space):              -0.0000000044
-  Total Rho_soft + Rho0_soft (g-space):        -0.0000000515
+  Hard and soft densities (Lebedev):           -5.5297649400       -4.4082960770
+  Total Rho_soft + Rho1_hard - Rho1_soft       -5.9999999768
+  Total charge density (r-space):               0.0000000232
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000000206
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.63697820720483
-  Hartree energy:                                               3.06314694589155
-  Exchange-correlation energy:                                 -1.68841076890900
-  Hartree-Fock Exchange energy:                                -0.90070220605095
+  Core Hamiltonian energy:                                      0.63365019837916
+  Hartree energy:                                               3.06484731670770
+  Exchange-correlation energy:                                 -1.68708545047869
+  Hartree-Fock Exchange energy:                                -0.90026263033666
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16815463404366
-  GAPW| local Eh = 1 center integrals:                         -2.26186809178969
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16790751497292
+  GAPW| local Eh = 1 center integrals:                         -2.26228413447783
 
-  Total energy:                                               -15.01327617752144
+  Total energy:                                               -15.01330784500376
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013276177523450
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013307859503378
 
  STRESS| Analytical stress tensor [bar]
  STRESS|                        x                   y                   z
- STRESS|      x        4.66391422869E+01  -1.63185201006E-08  -2.73638489352E-08
- STRESS|      y       -1.63185201006E-08   4.66391423248E+01  -1.73744681053E-08
- STRESS|      z       -2.73638489352E-08  -1.73744681053E-08   4.66391422250E+01
- STRESS| 1/3 Trace                                             4.66391422789E+01
- STRESS| Determinant                                           1.01449909672E+05
+ STRESS|      x        7.27456788683E-01  -1.38852973438E-07  -5.04883579546E-08
+ STRESS|      y       -1.38852973438E-07   7.27456807925E-01  -3.94550348485E-08
+ STRESS|      z       -5.04883579546E-08  -3.94550348485E-08   7.27456734350E-01
+ STRESS| 1/3 Trace                                             7.27456776986E-01
+ STRESS| Determinant                                           3.84965297802E-01
 
  STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
  STRESS|                        1                   2                   3
- STRESS| Eigenvalues   4.66391422104E+01   4.66391422952E+01   4.66391423312E+01
- STRESS|      x           0.367537554619      0.854302480312     -0.367536961512
- STRESS|      y           0.191005315606      0.317432477357      0.928845300214
- STRESS|      z           0.910183012012     -0.411587043590     -0.046507958391
+ STRESS| Eigenvalues   7.27456622619E-01   7.27456770683E-01   7.27456937656E-01
+ STRESS|      x           0.640698259064     -0.343072580718     -0.686882046054
+ STRESS|      y           0.585770339367     -0.359943584374      0.726163704399
+ STRESS|      z           0.496365641791      0.867606950426      0.029653485835
 
  OPT| **************************************************************************
  OPT| Step number                                                              5
  OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                      -15.0132761775
- OPT| Internal pressure [bar]                                      46.6391422789
- OPT| Effective energy change [hartree]                            -0.0000032495
- OPT| Predicted energy change [hartree]                            -0.0000000860
+ OPT| Total energy [hartree]                                      -15.0133078595
+ OPT| Internal pressure [bar]                                       0.7274567770
+ OPT| Effective energy change [hartree]                             0.0000001101
+ OPT| Predicted energy change [hartree]                            -0.0000000002
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0013777422
+ OPT| Step size                                                     0.0000691705
  OPT| Trust radius                                                  0.3779452266
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        2.348
+ OPT| Decrease in energy                                                      NO
+ OPT| Used time [s]                                                        3.456
  OPT|
- OPT| Maximum step size                                             0.0013777422
+ OPT| Maximum step size                                             0.0000691705
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                         YES
  OPT|
- OPT| RMS step size                                                 0.0006888711
+ OPT| RMS step size                                                 0.0000345853
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                             YES
  OPT|
- OPT| Maximum gradient                                              0.0000057844
+ OPT| Maximum gradient                                              0.0000000366
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                          YES
  OPT|
- OPT| RMS gradient                                                  0.0000028922
+ OPT| RMS gradient                                                  0.0000000183
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                              YES
  OPT|
- OPT| Pressure deviation [bar]                                     45.6258922789
+ OPT| Pressure deviation [bar]                                     -0.2857932230
  OPT| Pressure tolerance [bar]                                    100.0000000000
  OPT| Pressure is converged                                                  YES
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                   2059
+ OPT| Estimated peak process memory after this step [MiB]                   1941
 
  *******************************************************************************
  ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***
@@ -896,10 +898,10 @@
 
                     Reevaluating energy at the minimum
 
- CELL| Volume [angstrom^3]:                                            33.756611
- CELL| Vector a [angstrom]:       3.232     0.000     0.000   |a| =     3.231863
- CELL| Vector b [angstrom]:       0.000     3.232     0.000   |b| =     3.231863
- CELL| Vector c [angstrom]:       0.000     0.000     3.232   |c| =     3.231863
+ CELL| Volume [angstrom^3]:                                            34.209096
+ CELL| Vector a [angstrom]:       3.246     0.000     0.000   |a| =     3.246239
+ CELL| Vector b [angstrom]:       0.000     3.246     0.000   |b| =     3.246239
+ CELL| Vector c [angstrom]:       0.000     0.000     3.246   |c| =     3.246239
  CELL| Angle (b,c), alpha [degree]:                                    90.000000
  CELL| Angle (a,c), beta  [degree]:                                    90.000000
  CELL| Angle (a,b), gamma [degree]:                                    90.000000
@@ -921,45 +923,45 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
 
-  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1831
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    1679
   HFX_MEM_INFO| HFX memory limit per MPI rank [MiB]:                       30000
   HFX_MEM_INFO| Number of periodic image cells (bra):                        565
   HFX_MEM_INFO| Number of density matrix images:                             603
   HFX_MEM_INFO| Number of retained atom-pair images:                         274
-  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            343129044
-  HFX_MEM_INFO| Number of sph. ERI's calculated:                        94749884
-  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    94749884
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:            331523740
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                        90620196
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                    90620196
   HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
   HFX_MEM_INFO| ERI storage mode:                                        IN-CORE
-  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1545.650
-  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1545.650
-  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2103
+  HFX_MEM_INFO| Total ERI cache allocation [MiB]:                       1488.897
+  HFX_MEM_INFO| Largest ERI cache per MPI rank [MiB]:                   1488.897
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2016
 
-     1 Broy./Diag. 0.40E+00    1.5     0.00000009       -15.0132761775 -1.50E+01
+     1 Broy./Diag. 0.40E+00    1.4     4.3280E-09       -15.0133078595 -1.50E+01
 
   *** SCF run converged in     1 steps ***
 
 
-  Electronic density on regular grids:         -4.8783410303        1.1216589697
+  Electronic density on regular grids:         -4.8785311374        1.1214688626
   Core density on regular grids:                6.0000000000        0.0000000000
-  Hard and soft densities (Lebedev):           -5.5392447677       -4.4175857936
-  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000044
-  Total charge density (r-space):              -0.0000000044
-  Total Rho_soft + Rho0_soft (g-space):        -0.0000000515
+  Hard and soft densities (Lebedev):           -5.5297649213       -4.4082960545
+  Total Rho_soft + Rho1_hard - Rho1_soft       -6.0000000043
+  Total charge density (r-space):              -0.0000000043
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000000481
 
   Overlap energy of the core charge distribution:               0.00000000000000
   Self energy of the core charge distribution:                -12.69426562982452
-  Core Hamiltonian energy:                                      0.63697831849666
-  Hartree energy:                                               3.06314683080890
-  Exchange-correlation energy:                                 -1.68841078679189
-  Hartree-Fock Exchange energy:                                -0.90070222114097
+  Core Hamiltonian energy:                                      0.63365020731725
+  Hartree energy:                                               3.06484729718487
+  Exchange-correlation energy:                                 -1.68708545604791
+  Hartree-Fock Exchange energy:                                -0.90026263178640
 
-  GAPW| Exc from hard and soft atomic rho1:                    -1.16815464938075
-  GAPW| local Eh = 1 center integrals:                         -2.26186803968982
+  GAPW| Exc from hard and soft atomic rho1:                    -1.16790751989564
+  GAPW| local Eh = 1 center integrals:                         -2.26228412645106
 
-  Total energy:                                               -15.01327617752239
+  Total energy:                                               -15.01330785950340
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013276177522387
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -15.013307859503398
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -979,7 +981,7 @@
  marketing flops                     3.456000E+03
  -------------------------------------------------------------------------------
  # multiplications                              4
- max memory usage/rank              39.438070E+09
+ max memory usage/rank              39.440851E+09
  # max total images/rank                        1
  # max 3D layers                                1
  # MPI messages exchanged                       0
@@ -999,23 +1001,23 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  LP    KERNEL             BACKEND                              COUNT     PERCENT
- 0     collocate general  CPU                                  77012      15.89%
- 1     collocate general  CPU                                  66704      13.77%
- 0     integrate general  CPU                                  59352      12.25%
- 1     integrate general  CPU                                  51472      10.62%
- 0     collocate ortho    CPU                                  40704       8.40%
- 1     collocate ortho    CPU                                  38656       7.98%
- 0     integrate ortho    CPU                                  38160       7.87%
- 1     integrate ortho    CPU                                  36240       7.48%
- 3     integrate general  CPU                                  15832       3.27%
- 4     integrate general  CPU                                  13712       2.83%
- 2     collocate general  CPU                                  13026       2.69%
- 2     integrate general  CPU                                  10096       2.08%
- 2     collocate ortho    CPU                                   8000       1.65%
- 2     integrate ortho    CPU                                   7500       1.55%
- 5     integrate general  CPU                                   2656       0.55%
- 3     integrate ortho    CPU                                   2544       0.52%
- 4     integrate ortho    CPU                                   2416       0.50%
+ 0     collocate general  CPU                                  79452      16.00%
+ 1     collocate general  CPU                                  69744      14.04%
+ 0     integrate general  CPU                                  62112      12.50%
+ 1     integrate general  CPU                                  54512      10.97%
+ 0     collocate ortho    CPU                                  40704       8.19%
+ 1     collocate ortho    CPU                                  38656       7.78%
+ 0     integrate ortho    CPU                                  38160       7.68%
+ 1     integrate ortho    CPU                                  36240       7.30%
+ 3     integrate general  CPU                                  15576       3.14%
+ 4     integrate general  CPU                                  13712       2.76%
+ 2     collocate general  CPU                                  13576       2.73%
+ 2     integrate general  CPU                                  10646       2.14%
+ 2     collocate ortho    CPU                                   8000       1.61%
+ 2     integrate ortho    CPU                                   7500       1.51%
+ 5     integrate general  CPU                                   2656       0.53%
+ 3     integrate ortho    CPU                                   2544       0.51%
+ 4     integrate ortho    CPU                                   2416       0.49%
  5     integrate ortho    CPU                                    500       0.10%
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
@@ -1025,51 +1027,51 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           1488     0.000     0.000     0.089     0.089
- 3d_local                          1392     0.001     0.001     0.088     0.088
- 3d_l_bw_i_45_45_45                 306     0.025     0.025     0.025     0.025
- 3d_l_fw_i_45_45_45                 286     0.025     0.025     0.025     0.025
- 3d_l_bw_i_40_40_40                 162     0.015     0.015     0.015     0.015
- 3d_l_fw_i_40_40_40                 155     0.012     0.012     0.012     0.012
- 3d_l_fw_i_25_25_25                  42     0.003     0.003     0.003     0.003
- 3d_l_fw_i_24_24_24                  39     0.002     0.002     0.002     0.002
+ library                           1523     0.000     0.000     0.082     0.082
+ 3d_local                          1427     0.001     0.001     0.081     0.081
+ 3d_l_fw_i_45_45_45                 286     0.027     0.027     0.027     0.027
+ 3d_l_bw_i_45_45_45                 306     0.020     0.020     0.020     0.020
+ 3d_l_fw_i_40_40_40                 166     0.014     0.014     0.014     0.014
+ 3d_l_bw_i_40_40_40                 174     0.011     0.011     0.011     0.011
+ 3d_l_fw_i_24_24_24                  41     0.002     0.002     0.002     0.002
+ 3d_l_bw_i_24_24_24                  40     0.001     0.001     0.001     0.001
  3d_l_bw_i_25_25_25                  42     0.001     0.001     0.001     0.001
- 3d_l_bw_i_24_24_24                  38     0.001     0.001     0.001     0.001
- 3d_l_bw_i_15_15_15                  80     0.001     0.001     0.001     0.001
- 3d_l_fw_i_15_15_15                  81     0.001     0.001     0.001     0.001
- register_3d_local                   96     0.000     0.000     0.000     0.000
+ 3d_l_fw_i_25_25_25                  42     0.001     0.001     0.001     0.001
+ 3d_l_bw_i_15_15_15                  82     0.001     0.001     0.001     0.001
+ 3d_l_fw_i_15_15_15                  83     0.001     0.001     0.001     0.001
+ register_3d_local                   96     0.000     0.000     0.001     0.001
  register_3d_l_fw_i_45_45_45          3     0.000     0.000     0.000     0.000
  3d_l_bw_i_9_9_9                     42     0.000     0.000     0.000     0.000
  3d_l_fw_i_9_9_9                     42     0.000     0.000     0.000     0.000
- 3d_l_fw_i_8_8_8                     39     0.000     0.000     0.000     0.000
- 3d_l_bw_i_8_8_8                     38     0.000     0.000     0.000     0.000
+ 3d_l_fw_i_8_8_8                     41     0.000     0.000     0.000     0.000
+ 3d_l_bw_i_8_8_8                     40     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_45_45_45          3     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_45_45_45          3     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_40_40_40          3     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_24_24_24          4     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_45_45_45          3     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_45_45_45          3     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_45_45_45          3     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_40_40_40          3     0.000     0.000     0.000     0.000
- register_3d_l_fw_i_25_25_25          2     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_24_24_24          4     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_24_24_24          4     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_24_24_24          4     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_40_40_40          3     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_40_40_40          3     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_25_25_25          2     0.000     0.000     0.000     0.000
+ register_3d_l_fw_i_25_25_25          2     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_25_25_25          2     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_25_25_25          2     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_25_25_25          2     0.000     0.000     0.000     0.000
- register_3d_l_fw_i_8_8_8             4     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_24_24_24          4     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_24_24_24          4     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_40_40_40          3     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_24_24_24          4     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_40_40_40          3     0.000     0.000     0.000     0.000
  register_3d_l_fw_i_15_15_15          6     0.000     0.000     0.000     0.000
- register_3d_l_bw_i_8_8_8             4     0.000     0.000     0.000     0.000
- register_3d_l_fw_o_8_8_8             4     0.000     0.000     0.000     0.000
+ register_3d_l_fw_i_9_9_9             2     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_15_15_15          6     0.000     0.000     0.000     0.000
+ register_3d_l_fw_i_8_8_8             4     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_15_15_15          6     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_15_15_15          6     0.000     0.000     0.000     0.000
- register_3d_l_fw_i_9_9_9             2     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_8_8_8             4     0.000     0.000     0.000     0.000
  register_3d_l_bw_i_9_9_9             2     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_9_9_9             2     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_9_9_9             2     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_8_8_8             4     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_8_8_8             4     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_8_8_8             4     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -1081,7 +1083,7 @@
  Host                                                 28           2           3
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                2113
+ MEMORY| Estimated peak process memory [MiB]                                2057
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1090,11 +1092,11 @@
  -------------------------------------------------------------------------------
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
- MP_Group              104
- MP_Bcast               53                  37000.
- MP_Allreduce        27120                    970.
+ MP_Group              109
+ MP_Bcast               54                  36314.
+ MP_Allreduce        28319                    953.
  MP_Sync                24
- MP_Alltoall           107                     32.
+ MP_Alltoall           109                     32.
  -------------------------------------------------------------------------------
 
 
@@ -1208,52 +1210,45 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.013    0.013   18.438   18.438
- cp_cell_opt                          1  2.0    0.000    0.000   18.383   18.383
- geoopt_bfgs                          1  3.0    0.001    0.001   18.383   18.383
- cp_eval_at                           7  4.0    0.001    0.001   18.378   18.378
- qs_forces                            6  5.0    0.001    0.001   16.805   16.805
- rebuild_ks_matrix                   40  9.5    0.000    0.000   16.300   16.300
- qs_ks_build_kohn_sham_matrix        40 10.5    0.009    0.009   16.300   16.300
- qs_energies                          7  5.9    0.005    0.005   14.488   14.488
- scf_env_do_scf                       7  6.9    0.000    0.000   13.865   13.865
- scf_env_do_scf_inner_loop           34  8.0    0.006    0.006   13.865   13.865
- qs_ks_update_qs_env                 34  9.0    0.000    0.000   12.985   12.985
- hfx_ks_matrix_kp                    40 11.5    0.022    0.022   10.376   10.376
- four_center_exchange_kp             40 12.5    7.123    7.123    8.844    8.844
- qs_ks_update_qs_env_forces           6  6.0    0.000    0.000    3.718    3.718
- dbcsr_scale_anytype             134659 14.5    0.759    0.759    3.297    3.297
- dbcsr_add_d                     128052 12.7    0.043    0.043    3.008    3.008
- dbcsr_add_anytype               128052 13.7    0.114    0.114    2.965    2.965
- dbcsr_iterator_start            110064 13.4    1.827    1.827    1.846    1.846
- four_center_derivatives_kp           6 11.0    1.712    1.712    1.718    1.718
- admm_update_ks_atom                 40 11.5    0.011    0.011    1.570    1.570
- cp_dbcsr_alloc_block_from_nbl    92679 11.5    1.368    1.368    1.464    1.464
- admm_mo_merge_ks_matrix             40 11.5    0.000    0.000    1.229    1.229
- merge_ks_matrix_none_kp             40 12.5    0.518    0.518    1.229    1.229
- dbcsr_iterator_stop             110064 13.4    1.092    1.092    1.101    1.101
- hfx_admm_init                       40 11.5    0.100    0.100    0.784    0.784
- calc_admm_ovlp_forces_kp             6  9.0    0.091    0.091    0.723    0.723
- admm_mo_calc_rho_aux_kp             40 11.5    0.005    0.005    0.465    0.465
- calculate_rho_elec                  81 11.4    0.013    0.013    0.459    0.459
- sum_up_and_integrate                40 11.5    0.011    0.011    0.453    0.453
- qs_vxc_create                       80 11.5    0.001    0.001    0.451    0.451
- xc_vxc_pw_create                    80 12.5    0.040    0.040    0.450    0.450
- dbcsr_scale_d                     6607 10.0    0.002    0.002    0.448    0.448
- self_consistency_check              34  9.0    0.009    0.009    0.414    0.414
- evaluate_core_matrix_traces         40  9.5    0.000    0.000    0.402    0.402
- calculate_ptrace_kp                 80 10.5    0.000    0.000    0.402    0.402
- dbcsr_dot_batch                     81 11.5    0.043    0.043    0.402    0.402
- cp_sm_mix                        18039 10.0    0.311    0.311    0.396    0.396
- integrate_v_rspace                  80 12.5    0.002    0.002    0.386    0.386
+ CP2K                                 1  1.0    0.017    0.017   22.652   22.652
+ cp_cell_opt                          1  2.0    0.000    0.000   22.598   22.598
+ geoopt_bfgs                          1  3.0    0.001    0.001   22.598   22.598
+ cp_eval_at                           7  4.0    0.001    0.001   22.594   22.594
+ qs_forces                            6  5.0    0.001    0.001   21.052   21.052
+ rebuild_ks_matrix                   41  9.5    0.000    0.000   20.550   20.550
+ qs_ks_build_kohn_sham_matrix        41 10.5    0.009    0.009   20.550   20.550
+ hfx_ks_matrix_kp                    41 11.5    0.023    0.023   14.571   14.571
+ qs_energies                          7  5.9    0.005    0.005   14.341   14.341
+ scf_env_do_scf                       7  6.9    0.000    0.000   13.731   13.731
+ scf_env_do_scf_inner_loop           35  8.0    0.006    0.006   13.731   13.731
+ four_center_exchange_kp             41 12.5    6.900    6.900   13.018   13.018
+ qs_ks_update_qs_env                 35  9.0    0.000    0.000   12.861   12.861
+ qs_ks_update_qs_env_forces           6  6.0    0.000    0.000    8.091    8.091
+ four_center_derivatives_kp           6 11.0    6.108    6.108    6.115    6.115
+ dbcsr_scale_anytype             136681 14.5    0.758    0.758    3.325    3.325
+ dbcsr_add_d                     130158 12.7    0.047    0.047    3.059    3.059
+ dbcsr_add_anytype               130158 13.7    0.123    0.123    3.013    3.013
+ dbcsr_iterator_start            111777 13.4    1.839    1.839    1.860    1.860
+ admm_update_ks_atom                 41 11.5    0.012    0.012    1.611    1.611
+ cp_dbcsr_alloc_block_from_nbl    92235 11.5    1.359    1.359    1.453    1.453
+ admm_mo_merge_ks_matrix             41 11.5    0.000    0.000    1.229    1.229
+ merge_ks_matrix_none_kp             41 12.5    0.520    0.520    1.229    1.229
+ dbcsr_iterator_stop             111777 13.4    1.105    1.105    1.114    1.114
+ hfx_admm_init                       41 11.5    0.104    0.104    0.781    0.781
+ calc_admm_ovlp_forces_kp             6  9.0    0.086    0.086    0.704    0.704
+ admm_mo_calc_rho_aux_kp             41 11.5    0.005    0.005    0.472    0.472
+ sum_up_and_integrate                41 11.5    0.012    0.012    0.467    0.467
+ calculate_rho_elec                  83 11.4    0.014    0.014    0.467    0.467
+ qs_vxc_create                       82 11.5    0.001    0.001    0.456    0.456
+ xc_vxc_pw_create                    82 12.5    0.039    0.039    0.455    0.455
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-11 02:22:26.973
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-15 00:17:52.169
  ***** ** ***  *** **   PROGRAM RAN ON                                     linux
  **    ****   ******    PROGRAM RAN BY                                      root
- ***** **    ** ** **   PROGRAM PROCESS ID                               1576199
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2212618
   **** **  *******  **  PROGRAM STOPPED IN /root/CP2K/exp7/test-hfx-kp-4c/Li-gap
                                            w/cell_opt

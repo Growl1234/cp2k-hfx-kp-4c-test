@@ -64,6 +64,7 @@
         &END HF_INFO
         &SCREENING
           EPS_SCHWARZ 1E-6 #The larger the value, the lower the cost and lower the accuracy
+          EPS_SCHWARZ_FORCES 1E-6
           SCREEN_ON_INITIAL_P F #Screening ERI based on initial density matrix, need to provide wavefunction restart file
         &END SCREENING
         &INTERACTION_POTENTIAL
